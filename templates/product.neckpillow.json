@@ -694,16 +694,72 @@
             "q": "Who should check with a doctor first?",
             "a": "<p>Anyone with a neck or spine condition, people who are pregnant, and anyone with a pacemaker or other medical implant. It is designed for relaxation and is not a medical device.</p>"
           }
+        },
+        "q7": {
+          "type": "qa",
+          "settings": {
+            "q": "I've tried heating pads. Why is this different?",
+            "a": "<p>A heating pad usually sits on your shoulders while your neck still holds up your head, and it tends to slip out of place. This pillow cradles your head in a contoured shape, keeps the warmth right at the back of your neck and upper shoulders, and adds gentle vibration and a slow air lift.</p>"
+          }
+        },
+        "q8": {
+          "type": "qa",
+          "settings": {
+            "q": "How is it different from other neck massagers?",
+            "a": "<p>Many neck massagers knead, pound or press hard with rotating nodes. This pillow takes a gentler approach: you lie back and let your head rest while soft warmth, light vibration and a slow lift do the work. There are no hard rotating nodes.</p>"
+          }
+        },
+        "q9": {
+          "type": "qa",
+          "settings": {
+            "q": "Is it too intense if my neck already feels sore?",
+            "a": "<p>Heat and vibration each start on a low setting, and the lift rises slowly and gradually, never a pull or a crack. Start on the lowest settings for a short session and stop if anything feels uncomfortable.</p>"
+          }
+        },
+        "q10": {
+          "type": "qa",
+          "settings": {
+            "q": "How soon will I notice it?",
+            "a": "<p>You will feel the warmth within a few minutes, and most people find the first session relaxing. Everyone is different, so we suggest using it regularly for a week or two to see how it fits into your routine.</p>"
+          }
+        },
+        "q11": {
+          "type": "qa",
+          "settings": {
+            "q": "How often can I use it?",
+            "a": "<p>Once or twice a day, for example in the morning and in the evening, for 10 to 20 minutes per session. It works best as part of a regular routine.</p>"
+          }
+        },
+        "q12": {
+          "type": "qa",
+          "settings": {
+            "q": "I have arthritis, a disc problem or a past neck surgery. Can I use it?",
+            "a": "<p>Please check with your doctor before using it. This pillow is designed for relaxation and comfort. It is not a medical device and is not intended to diagnose, treat or cure any condition.</p>"
+          }
+        },
+        "q13": {
+          "type": "qa",
+          "settings": {
+            "q": "What if it's not right for me?",
+            "a": "<p>You can return it within 30 days of delivery. Email us and we will help you with the return. See our <a href=\"/policies/refund-policy\">refund policy</a> for the details.</p>"
+          }
         }
       },
       "block_order": [
         "q0",
-        "q1",
-        "q2",
+        "q7",
+        "q8",
+        "q9",
+        "q10",
+        "q11",
         "q3",
+        "q2",
+        "q1",
         "q4",
         "q5",
-        "q6"
+        "q12",
+        "q6",
+        "q13"
       ],
       "settings": {
         "eyebrow": "FAQ",
