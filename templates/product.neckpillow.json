@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "np_overrides": {
@@ -63,7 +72,8 @@
           "settings": {
             "heading": "What's in the box",
             "icon": "box",
-            "content": "<p>1 neck pillow, 1 USB cable and a user manual. The 2-pillow package includes two of each.</p>"
+            "content": "<p>1 neck pillow, 1 USB cable and a user manual. The 2-pillow package includes two of each.</p>",
+            "page": ""
           }
         },
         "t_use": {
@@ -71,7 +81,8 @@
           "settings": {
             "heading": "How to use",
             "icon": "question_mark",
-            "content": "<p>Plug the USB cable into a USB power adapter or power bank (5V). Lie on your back with your neck resting in the contoured centre. Press and hold the power button to start, then press to switch between vibration, gentle lift and heat. Most people enjoy a 10 to 20 minute session. The pillow switches off automatically at the end of a session.</p>"
+            "content": "<p>Plug the USB cable into a USB power adapter or power bank (5V). Lie on your back with your neck resting in the contoured centre. Press and hold the power button to start, then press to switch between vibration, gentle lift and heat. Most people enjoy a 10 to 20 minute session. The pillow switches off automatically at the end of a session.</p>",
+            "page": ""
           }
         },
         "t_safety": {
@@ -79,7 +90,8 @@
           "settings": {
             "heading": "Safety",
             "icon": "shield",
-            "content": "<p>Designed for relaxation and comfort. It is not a medical device and is not intended to diagnose, treat or cure any condition. Do not use while sleeping, on broken or numb skin, or for longer than 20 minutes at a time. Check with your doctor first if you have a neck or spine condition, are pregnant, or have a pacemaker or other medical implant. Not for children.</p>"
+            "content": "<p>Designed for relaxation and comfort. It is not a medical device and is not intended to diagnose, treat or cure any condition. Do not use while sleeping, on broken or numb skin, or for longer than 20 minutes at a time. Check with your doctor first if you have a neck or spine condition, are pregnant, or have a pacemaker or other medical implant. Not for children.</p>",
+            "page": ""
           }
         },
         "t_ship": {
@@ -87,7 +99,8 @@
           "settings": {
             "heading": "Shipping & returns",
             "icon": "truck",
-            "content": "<p><strong>Free U.S. shipping</strong> with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> contact us within 30 days of delivery. See our <a href=\"/policies/refund-policy\">refund policy</a> for the details.</p>"
+            "content": "<p><strong>Free U.S. shipping</strong> with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> contact us within 30 days of delivery. See our <a href=\"/policies/refund-policy\">refund policy</a> for the details.</p>",
+            "page": ""
           }
         }
       },
@@ -123,12 +136,6 @@
     },
     "marquee": {
       "type": "ns-kz-marquee",
-      "settings": {
-        "eyebrow": "Made for the end of a long day",
-        "heading": "Lie back.",
-        "accent": "Let your neck rest.",
-        "sub": "Contoured support, steady warmth and a slow, gentle lift in one pillow."
-      },
       "blocks": {
         "w0": {
           "type": "item",
@@ -174,25 +181,22 @@
         "w3",
         "w4",
         "w5"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "Made for the end of a long day",
+        "heading": "Lie back.",
+        "accent": "Let your neck rest.",
+        "sub": "Contoured support, steady warmth and a slow, gentle lift in one pillow."
+      }
     },
     "problems": {
       "type": "ns-kz-cards",
-      "settings": {
-        "bg": "grey",
-        "eyebrow": "Sound familiar?",
-        "heading": "Your neck works hard",
-        "accent": "all day long.",
-        "sub": "It holds up your head through every email, every scroll and every drive.",
-        "columns": "3",
-        "show_numbers": true,
-        "note": "Fifteen minutes of warmth and support can be the best part of your evening."
-      },
       "blocks": {
         "p0": {
           "type": "card",
           "settings": {
             "icon": "eye",
+            "label": "",
             "title": "Looking down all day?",
             "text": "Phones, laptops and paperwork keep your head tipped forward for hours.",
             "label2": "How it helps",
@@ -204,6 +208,7 @@
           "type": "card",
           "settings": {
             "icon": "sun",
+            "label": "",
             "title": "Heating pads keep slipping?",
             "text": "A pad on your shoulders slides off and never reaches the back of your neck.",
             "label2": "How it helps",
@@ -215,6 +220,7 @@
           "type": "card",
           "settings": {
             "icon": "clock",
+            "label": "",
             "title": "No time for a massage?",
             "text": "Booking appointments every week is hard to keep up with.",
             "label2": "How it helps",
@@ -227,10 +233,80 @@
         "p0",
         "p1",
         "p2"
-      ]
+      ],
+      "settings": {
+        "bg": "grey",
+        "eyebrow": "Sound familiar?",
+        "heading": "Your neck works hard",
+        "accent": "all day long.",
+        "sub": "It holds up your head through every email, every scroll and every drive.",
+        "columns": "3",
+        "show_numbers": true,
+        "note": "Fifteen minutes of warmth and support can be the best part of your evening."
+      }
     },
     "features": {
       "type": "ns-kz-cards",
+      "blocks": {
+        "a0": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/S4b64182f731044b7b5bd87bb840667e25.webp",
+            "icon": "",
+            "label": "Gentle lift",
+            "title": "A slow rise and release.",
+            "text": "An air cushion inflates and deflates beneath your neck for a soft, rhythmic lift. Never a pull or a crack.",
+            "label2": "",
+            "title2": "",
+            "text2": ""
+          }
+        },
+        "a1": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Sd1038b80ac9c4fe189f801d03dce974ei.webp",
+            "icon": "",
+            "label": "Soothing heat",
+            "title": "Steady warmth that stays put.",
+            "text": "The built-in heating zone warms the back of your neck and upper shoulders for a cosy, relaxing session.",
+            "label2": "",
+            "title2": "",
+            "text2": ""
+          }
+        },
+        "a2": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Sc421091c429248ddb12d322eb2e5c8f0b.webp",
+            "icon": "",
+            "label": "Gentle vibration",
+            "title": "Choose your intensity.",
+            "text": "Three vibration levels, from a soft hum to a firmer buzz, so you can start gentle.",
+            "label2": "",
+            "title2": "",
+            "text2": ""
+          }
+        },
+        "a3": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Se5acf28ea2bc4daba1aaa1408000cf56r.webp",
+            "icon": "",
+            "label": "Slow rebound memory foam",
+            "title": "Soft where it touches you.",
+            "text": "Memory foam under a breathable cover moulds to your neck and slowly returns to shape.",
+            "label2": "",
+            "title2": "",
+            "text2": ""
+          }
+        }
+      },
+      "block_order": [
+        "a0",
+        "a1",
+        "a2",
+        "a3"
+      ],
       "settings": {
         "bg": "white",
         "eyebrow": "Three modes, one pillow",
@@ -240,51 +316,7 @@
         "columns": "2",
         "show_numbers": false,
         "note": ""
-      },
-      "blocks": {
-        "a0": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/S4b64182f731044b7b5bd87bb840667e25.webp",
-            "label": "Gentle lift",
-            "title": "A slow rise and release.",
-            "text": "An air cushion inflates and deflates beneath your neck for a soft, rhythmic lift. Never a pull or a crack."
-          }
-        },
-        "a1": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/Sd1038b80ac9c4fe189f801d03dce974ei.webp",
-            "label": "Soothing heat",
-            "title": "Steady warmth that stays put.",
-            "text": "The built-in heating zone warms the back of your neck and upper shoulders for a cosy, relaxing session."
-          }
-        },
-        "a2": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/Sc421091c429248ddb12d322eb2e5c8f0b.webp",
-            "label": "Gentle vibration",
-            "title": "Choose your intensity.",
-            "text": "Three vibration levels, from a soft hum to a firmer buzz, so you can start gentle."
-          }
-        },
-        "a3": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/Se5acf28ea2bc4daba1aaa1408000cf56r.webp",
-            "label": "Slow rebound memory foam",
-            "title": "Soft where it touches you.",
-            "text": "Memory foam under a breathable cover moulds to your neck and slowly returns to shape."
-          }
-        }
-      },
-      "block_order": [
-        "a0",
-        "a1",
-        "a2",
-        "a3"
-      ]
+      }
     },
     "contour": {
       "type": "ns-kz-split",
@@ -306,12 +338,6 @@
     },
     "steps": {
       "type": "ns-kz-steps",
-      "settings": {
-        "eyebrow": "Your evening routine",
-        "heading": "Relax in",
-        "accent": "3 simple steps.",
-        "sub": "No assembly. Just plug in and lie back."
-      },
       "blocks": {
         "s0": {
           "type": "step",
@@ -342,17 +368,16 @@
         "s0",
         "s1",
         "s2"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "Your evening routine",
+        "heading": "Relax in",
+        "accent": "3 simple steps.",
+        "sub": "No assembly. Just plug in and lie back."
+      }
     },
     "compare": {
       "type": "ns-ks-compare",
-      "settings": {
-        "eyebrow": "The difference",
-        "heading": "Why a neck relief pillow?",
-        "text": "How it compares with the heating pads and handheld massagers most people already own.",
-        "cols": "Neck Relief Pillow|Heating pad|Handheld massager",
-        "col1_img": "shopify://shop_images/S3fc8c9c462244c55afae090b5c9ef2acB.webp"
-      },
       "blocks": {
         "r0": {
           "type": "row",
@@ -404,44 +429,69 @@
         "r3",
         "r4",
         "r5"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "The difference",
+        "heading": "Why a neck relief pillow?",
+        "text": "How it compares with the heating pads and handheld massagers most people already own.",
+        "cols": "Neck Relief Pillow|Heating pad|Handheld massager",
+        "col1_img": "shopify://shop_images/S3fc8c9c462244c55afae090b5c9ef2acB.webp",
+        "note": ""
+      }
     },
     "reviews_flow": {
       "type": "ns-kz-flow",
-      "settings": {
-        "eyebrow": "Nestlyday customers",
-        "heading": "Real people. Real evenings.",
-        "intro": "Reviews from customers who bought this pillow.",
-        "speed": 30,
-        "swipe": "Swipe to see more"
-      },
       "blocks": {
         "r1": {
           "type": "review",
           "settings": {
-            "show_stars": false,
-            "rating": 5
+            "image": "shopify://shop_images/hf_20261129_105831_caa29b7c-bfc7-4055-9e3f-c13b99468c55.png",
+            "badge": "Verified Buyer",
+            "show_stars": true,
+            "rating": 5,
+            "title": "Finally, Something That Targets the Right Spot!",
+            "text": "I've tried several neck massagers before, but I really like how this one is designed. It sits right at the base of my skull and provides soothing warmth exactly where I tend to hold tension. The gentle vibration is a great bonus, and just 15 minutes feels like a nice way to unwind after a long day!",
+            "name": "Jennifer M.",
+            "location": "Dallas, TX"
           }
         },
         "r2": {
           "type": "review",
           "settings": {
-            "show_stars": false,
-            "rating": 5
+            "image": "shopify://shop_images/hf_20261129_105929_0eb4411c-d9fc-4df5-b236-c3fb6cab0435.png",
+            "badge": "Verified Buyer",
+            "show_stars": true,
+            "rating": 5,
+            "title": "So Much Better Than a Regular Heating Pad!",
+            "text": "What I love most about this device is the design. Unlike a regular heating pad that keeps slipping out of place, this one comfortably cradles my neck and stays where I need it. The combination of warmth and gentle vibration makes the experience even better. Simple, convenient, and thoughtfully designed!",
+            "name": "Amanda K.",
+            "location": "Phoenix, AZ"
           }
         },
         "r3": {
           "type": "review",
           "settings": {
-            "show_stars": false,
-            "rating": 5
+            "image": "shopify://shop_images/hf_20261129_110120_dca17866-c883-46de-89e2-079bce7dbfcf.png",
+            "badge": "Verified Buyer",
+            "show_stars": true,
+            "rating": 5,
+            "title": "Surprisingly Comfortable and Easy to Use!",
+            "text": "I wasn't sure what to expect when I first saw this, but I really appreciate how easy it is to use. Just lie back, choose your preferred settings, and relax. The adjustable heat and vibration are nice features, and the supportive shape makes it comfortable to use during a short break. A lovely addition to my self-care routine!",
+            "name": "Robert T.",
+            "location": "Tampa, FL"
           }
         },
         "r4": {
           "type": "review",
           "settings": {
-            "show_stars": false,
-            "rating": 5
+            "image": "shopify://shop_images/hf_20261129_110800_0f9a0e1e-aa2b-49e2-817d-710d4121e316.png",
+            "badge": "Verified Buyer",
+            "show_stars": true,
+            "rating": 5,
+            "title": "A Little Relaxation I Look Forward To Every Day!",
+            "text": "This has become one of my favorite ways to relax at home. I especially enjoy the gentle traction feature combined with the soothing heat. It's cordless, convenient, and doesn't require any complicated setup. After a busy day, taking 15 minutes to relax with this feels like a little treat. Definitely love the overall design!",
+            "name": "Stephanie L.",
+            "location": "Seattle, WA"
           }
         }
       },
@@ -450,7 +500,14 @@
         "r2",
         "r3",
         "r4"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "Nestlyday customers",
+        "heading": "Real people. Real evenings.",
+        "intro": "Reviews from customers who bought this pillow.",
+        "speed": 30,
+        "swipe": "Swipe to see more"
+      }
     },
     "jdgm": {
       "type": "apps",
@@ -474,7 +531,6 @@
     },
     "strip": {
       "type": "ns-kz-strip",
-      "settings": {},
       "blocks": {
         "s0": {
           "type": "item",
@@ -514,19 +570,11 @@
         "s1",
         "s2",
         "s3"
-      ]
+      ],
+      "settings": {}
     },
     "guarantee": {
       "type": "ns-kz-guarantee",
-      "settings": {
-        "eyebrow": "",
-        "heading": "Try it for",
-        "accent": "30 days.",
-        "sub": "",
-        "badge_top": "30-DAY",
-        "badge_mid": "RETURNS",
-        "badge_bottom": "POLICY"
-      },
       "blocks": {
         "g0": {
           "type": "item",
@@ -584,18 +632,19 @@
         "g3",
         "g4",
         "g5"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "",
+        "heading": "Try it for",
+        "accent": "30 days.",
+        "sub": "",
+        "badge_top": "30-DAY",
+        "badge_mid": "RETURNS",
+        "badge_bottom": "POLICY"
+      }
     },
     "faq": {
       "type": "ns-kz-faq",
-      "settings": {
-        "eyebrow": "FAQ",
-        "heading": "Questions?",
-        "accent": "We have answers.",
-        "sub": "Everything you want to know before you order.",
-        "contact_label": "Contact Nestlyday",
-        "contact_link": ""
-      },
       "blocks": {
         "q0": {
           "type": "qa",
@@ -655,7 +704,15 @@
         "q4",
         "q5",
         "q6"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "FAQ",
+        "heading": "Questions?",
+        "accent": "We have answers.",
+        "sub": "Everything you want to know before you order.",
+        "contact_label": "Contact Nestlyday",
+        "contact_link": ""
+      }
     },
     "final": {
       "type": "ns-kz-split",
