@@ -1,0 +1,721 @@
+{
+  "sections": {
+    "np_overrides": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% render 'ns-kz-head' %}<style>\nhtml body .kz{--kz-navy:#2B2330;--kz-navy2:#342B3A;--kz-card:#3A3040;--kz-line:#4D4254;--kz-lime:#C06AAE;--kz-lime-d:#A4559A;--kz-grey:#F7F2F4}\n.kz--navy{background:radial-gradient(120% 90% at 50% 0,#43354A 0,#2B2330 60%)!important}\n.kz--navy .kz__sub,.kz--navy .kz__p,.kz--navy .kz-card__t{color:#DCCFD8}\n.kz-btn{color:#fff!important}.kz-btn:hover{color:#fff!important}\n.kz-fl{background:radial-gradient(80% 70% at 30% 0,#4A3A50 0,#33293A 50%,#241D29 100%)!important}\nhtml body .kz-fl__card{background:#F7F2F4;border:1px solid #E3D7DF;box-shadow:0 14px 30px -18px rgba(0,0,0,.6)}\nhtml body .kz-fl__photo{background:#ECE2E9}\nhtml body .kz-fl__panel{color:#2B2330}\nhtml body .kz-fl__badge{background:#F3E1EE;border-color:#E2BDD8;color:#8A3F80}\nhtml body .kz-fl__stars{color:#C06AAE}html body .kz-fl__stars .is-off{color:#DCCDD7}\nhtml body .kz-fl__title{color:#2B2330}\nhtml body .kz-fl__text{color:#5E525B}\nhtml body .kz-fl__who{border-top-color:#E3D7DF}\nhtml body .kz-fl__who strong{color:#2B2330}html body .kz-fl__who small{color:#8A7C86}\nhtml body .kz-fl__av{border-color:#C06AAE}\nhtml body .kz-fl__swipe{color:#DCCFD8}html body .kz-fl__swipe span{color:#C06AAE}\n.ks-cmp-sec{background:radial-gradient(120% 90% at 50% 0,#43354A 0,#2B2330 60%)!important}\n.ks-cmp-sec__art{display:none}\n.ks-cmp-sec .ks__eyebrow{color:#C06AAE}\n.ks-cmp-sec .ks__h{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(30px,3.2vw,46px);word-break:normal;overflow-wrap:normal;hyphens:none}\n.ks-cmp-sec .ks__p{color:#DCCFD8}\n.ks-cmp-sec .ks-cmp__head{background:#3A3040!important;border-color:#4D4254!important;border-radius:14px 14px 0 0!important}\n.ks-cmp-sec thead .ks-cmp__head.is-us{background:#C06AAE!important;color:#fff!important;border-color:#C06AAE!important;border-radius:14px 14px 0 0!important}\n.ks-cmp-sec tbody td{background:#3A3040!important;border-color:#4D4254!important;color:#DCCFD8}\n.ks-cmp-sec tbody td.is-us{background:#4A2F48!important;border-left-color:#C06AAE!important;border-right-color:#C06AAE!important;color:#fff}\n.ks-cmp-sec tbody tr:last-child td.is-us{border-bottom-color:#C06AAE!important}\n.ks-cmp-sec .ks-cmp__ic--yes{color:#C06AAE}\n.kz-badge{filter:hue-rotate(220deg) saturate(.9)}\n\nhtml body .kz-btn,html body .kz-step__n{color:#fff!important}\nhtml body .kz-card__lbl{color:#83407A}\nhtml body .kz--navy .kz-card__lbl{color:#C06AAE}\nhtml body .kz-faq details,html body .kz-faq details:first-child{border-color:#E3D7DF}\nhtml body .kz-faq summary::after{background:#F3E1EE;color:#83407A}\nhtml body .kz-contact{background:#2B2330!important;color:#fff!important}\nhtml body .kz-strip{background:#2B2330!important;border-color:#4D4254!important}\nhtml body .kz-grid6>div{border-color:rgba(192,106,174,.45)!important}\nhtml body .kz-grid6 p{color:#DCCFD8}\nhtml body .kz-step__t,html body .kz-strip div{color:#DCCFD8}\nhtml body .kz [style*='#2A3E5C']{border-color:#4D4254!important}\n\nhtml body .kz-cards .kz-card__media img,html body .kz-steps .kz-step img{aspect-ratio:1/1;height:auto;object-fit:contain;background:#fff;display:block}\nhtml body .kz-card__media{background:#fff}\n</style>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "npstyle": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'ns-kz-head' %}<span id=\"kz-buy\" style=\"position:relative;top:-90px;display:block\"></span><style>\n[id^=\"shopify-section-template\"][id$=\"__main\"]{background:#F7F2F4}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__title h1{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(30px,3.4vw,46px);line-height:1.02;letter-spacing:-.01em;color:#2B2330}\n[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects fieldset:nth-of-type(2),[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects .product-form__input:nth-of-type(2){display:none!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects .form__label{font-family:'Archivo',sans-serif;font-weight:900;text-transform:uppercase;font-size:14px;color:#2B2330}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price{display:none}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit{background:#9B4F8F!important;border-color:#9B4F8F!important;color:#fff!important;box-shadow:0 10px 24px -12px rgba(130,60,120,.6)!important;border-radius:10px;font-weight:800;font-size:16px;letter-spacing:.04em}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover{background:#83407A!important}\n.np-sub{font-weight:700;font-size:18px;color:#2B2330;margin:-4px 0 6px;line-height:1.35}\n.np-intro{font-size:14.5px;line-height:1.6;color:#6B5F68;margin:0 0 14px}\n.np-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 16px}\n.np-tiles div{background:#fff;border:1px solid #E6DCE3;border-radius:12px;padding:12px 8px;text-align:center}\n.np-tiles svg{color:#9B4F8F;margin:0 auto 6px;display:block}\n.np-tiles b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#2B2330}\n.np-tiles span{font-size:12px;color:#6B5F68}\n.kz-pk-h{font-family:'Archivo',sans-serif;font-weight:900;font-size:16px;text-transform:uppercase;color:#2B2330;margin:6px 0 10px}\n.kzp{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid #E6DCE3;border-radius:14px;padding:14px;margin-bottom:10px;cursor:pointer;position:relative;transition:border-color .15s,background .15s}\n.kzp:focus-visible{outline:2px solid #9B4F8F;outline-offset:2px}\n.kzp.is-on{border-color:#9B4F8F;background:#F9EEF6}\n.kzp__r{flex:0 0 18px;height:18px;border-radius:50%;border:2px solid #B4A6B0}\n.kzp.is-on .kzp__r{border-color:#9B4F8F;box-shadow:inset 0 0 0 4px #fff;background:#9B4F8F}\n.kzp img{width:72px;height:72px;object-fit:cover;border-radius:10px;flex:0 0 72px}\n.kzp__n{font-family:'Archivo',sans-serif;font-weight:900;font-size:16px;text-transform:uppercase;color:#2B2330;display:block}\n.kzp__badge{display:inline-block;background:#2B2330;color:#fff;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin:2px 0 4px}\n.kzp ul{list-style:none;margin:2px 0 6px;padding:0;font-size:12.5px;color:#4A3F47;line-height:1.5}\n.kzp__p{font-family:'Archivo',sans-serif;font-weight:900;font-size:22px;color:#2B2330}\n.kzp__each{font-family:Inter,sans-serif;font-weight:600;font-size:12.5px;color:#6B5F68;margin-left:6px}\n.kz-trust{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #E6DCE3;margin-top:8px}\n.kz-trust div{display:flex;gap:10px;align-items:flex-start;padding:14px 6px;border-bottom:1px solid #E6DCE3}\n.kz-trust div:nth-child(odd){border-right:1px solid #E6DCE3}\n.kz-trust svg{color:#9B4F8F;flex:0 0 auto}\n.kz-trust b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#2B2330}\n.kz-trust span{font-size:12px;color:#6B5F68}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .accordion__title,[id^=\"shopify-section-template\"][id$=\"__main\"] summary{color:#2B2330}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .accordion summary svg{color:#9B4F8F}\n</style>"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "intro": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"np-sub\">A spike mat and pillow you lie back on for 10 to 20 minutes.</p><p class=\"np-intro\">Thousands of small pressure points from your neck to your lower back, on your bed, your couch or your recliner. The first few minutes feel sharp, then many people describe a warm, tingly feeling as they settle in.</p>\n<div class=\"np-tiles\"><div>{% render 'vr-icon', name: 'sparkle', size: 24 %}<b>Spike mat</b><span>Neck to lower back</span></div><div>{% render 'vr-icon', name: 'heart', size: 24 %}<b>Spike pillow</b><span>Neck or lower back</span></div><div>{% render 'vr-icon', name: 'box', size: 24 %}<b>Carry bag</b><span>Rolls up & stores</span></div></div>"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "packages": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"kz-pk-h\" id=\"np-pk-label\">Choose your package</p><div class=\"kzp-wrap\" role=\"radiogroup\" aria-labelledby=\"np-pk-label\">\n{%- assign np_sel = product.selected_or_first_available_variant -%}\n{%- assign np_opt = product.options_with_values | where: 'name', 'Package' | first -%}\n{%- for val in np_opt.values -%}\n{%- assign pv = product.variants | where: 'option2', val | first -%}\n{%- assign on = false -%}{%- if np_sel.option2 == val -%}{%- assign on = true -%}{%- endif -%}\n<div class=\"kzp{% if on %} is-on{% endif %}\" data-val=\"{{ val | escape }}\" data-price=\"{{ pv.price | money | escape }}\" role=\"radio\" tabindex=\"{% if on %}0{% else %}-1{% endif %}\" aria-checked=\"{{ on }}\">\n<span class=\"kzp__r\" aria-hidden=\"true\"></span>{%- if pv.featured_image -%}<img src=\"{{ pv.featured_image | image_url: width: 200 }}\" alt=\"\" width=\"72\" height=\"72\" loading=\"lazy\">{%- endif -%}\n<span><span class=\"kzp__n\">{% if forloop.first %}1 Set{% else %}2 Sets{% endif %}</span>\n{%- unless forloop.first -%}<span class=\"kzp__badge\">One for you, one to gift</span>{%- endunless -%}\n<ul>{% if forloop.first %}<li>1 mat + 1 pillow + carry bag</li><li>Free U.S. shipping</li>{% else %}<li>2 mats + 2 pillows + 2 carry bags</li><li>Free U.S. shipping</li>{% endif %}</ul>\n<span class=\"kzp__p\">{{ pv.price | money }}{%- unless forloop.first -%}<span class=\"kzp__each\">{{ pv.price | divided_by: 2 | money }} per set</span>{%- endunless -%}</span></span>\n</div>\n{%- endfor -%}</div>\n<script>(function(){var VALS=[].map.call(document.querySelectorAll('.kzp'),function(k){return k.getAttribute('data-val')});\nfunction inputs(){return [].filter.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return VALS.indexOf(x.value)>-1})}\nfunction sync(){var c=inputs().filter(function(x){return x.checked})[0];if(!c)return;document.querySelectorAll('.kzp').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false');k.tabIndex=on?0:-1;if(on){var sp=document.querySelector('#VrStickyAtc .vr-sticky-atc__price');if(sp)sp.innerHTML='<strong>'+k.getAttribute('data-price')+'</strong>'}});}\nfunction pick(k){var v=k.getAttribute('data-val');var i=inputs().filter(function(x){return x.value===v})[0];if(i&&!i.checked){i.click();}setTimeout(sync,80);}\ndocument.addEventListener('click',function(e){var k=e.target.closest&&e.target.closest('.kzp');if(k)pick(k)});document.addEventListener('keydown',function(e){var k=e.target.closest&&e.target.closest('.kzp');if(k&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(k)}});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,120)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();</script>"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "trust": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"kz-trust\"><div>{% render 'vr-icon', name: 'lock', size: 22 %}<span><b>Secure checkout</b>Encrypted payments</span></div><div>{% render 'vr-icon', name: 'truck', size: 22 %}<span><b>Free U.S. shipping</b>Tracked delivery</span></div><div>{% render 'vr-icon', name: 'chat', size: 22 %}<span><b>Real support</b>We're here to help</span></div><div>{% render 'vr-icon', name: 'return', size: 22 %}<span><b>30-day returns</b>See our refund policy</span></div></div>"
+          }
+        },
+        "t_box": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What's in the box",
+            "icon": "box",
+            "content": "<p>1 acupressure mat (about 66 x 40 x 2 cm), 1 acupressure pillow (about 37 x 15 x 10 cm) and 1 carry bag. The 2-set package includes two of each.</p>"
+          }
+        },
+        "t_use": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How to use",
+            "icon": "question_mark",
+            "content": "<p>Lay the mat on your bed, couch or recliner and place the pillow under your neck or lower back. Start with a thin T-shirt on and lie down slowly so your weight spreads evenly. Stay 10 to 20 minutes. The first few minutes can feel sharp before it settles into a warm, tingly feeling. Build up gradually, and go bare-skinned only when it feels comfortable.</p>"
+          }
+        },
+        "t_safety": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Safety",
+            "icon": "shield",
+            "content": "<p>Designed for relaxation. It is not a medical device and is not intended to diagnose, treat or cure any condition. Do not use on broken, irritated or sensitive skin, or if you are pregnant. Check with your doctor first if you have diabetes, a bleeding disorder, take blood thinners, have low blood pressure or any medical condition. Stop if you feel sharp pain or dizziness. Not for children.</p>"
+          }
+        },
+        "t_ship": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & returns",
+            "icon": "truck",
+            "content": "<p><strong>Free U.S. shipping</strong> with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> contact us within 30 days of delivery. See our <a href=\"/policies/refund-policy\">refund policy</a> for the details.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "npstyle",
+        "title",
+        "intro",
+        "price",
+        "variant_picker",
+        "packages",
+        "buy_buttons",
+        "trust",
+        "t_box",
+        "t_use",
+        "t_safety",
+        "t_ship"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "marquee": {
+      "type": "ns-kz-marquee",
+      "blocks": {
+        "w0": {
+          "type": "item",
+          "settings": {
+            "text": "6,000+ pressure points"
+          }
+        },
+        "w1": {
+          "type": "item",
+          "settings": {
+            "text": "Spike pillow included"
+          }
+        },
+        "w2": {
+          "type": "item",
+          "settings": {
+            "text": "Carry bag included"
+          }
+        },
+        "w3": {
+          "type": "item",
+          "settings": {
+            "text": "Bed, couch or recliner"
+          }
+        },
+        "w4": {
+          "type": "item",
+          "settings": {
+            "text": "10-20 minute sessions"
+          }
+        },
+        "w5": {
+          "type": "item",
+          "settings": {
+            "text": "4 colors"
+          }
+        }
+      },
+      "block_order": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ],
+      "settings": {
+        "eyebrow": "Twenty minutes, every day",
+        "heading": "Lie back.",
+        "accent": "Let it press for you.",
+        "sub": "Thousands of small pressure points from your neck to your lower back, wherever you relax."
+      }
+    },
+    "problems": {
+      "type": "ns-kz-cards",
+      "blocks": {
+        "p0": {
+          "type": "card",
+          "settings": {
+            "icon": "clock",
+            "title": "No time for a massage?",
+            "text": "Booking appointments every week is hard to keep up with.",
+            "label2": "How it helps",
+            "title2": "A routine at home.",
+            "text2": "Lie back for 10 to 20 minutes, whenever it suits you."
+          }
+        },
+        "p1": {
+          "type": "card",
+          "settings": {
+            "icon": "hand",
+            "title": "Can't reach your own back?",
+            "text": "Rubbing your shoulders or lower back on your own only goes so far.",
+            "label2": "How it helps",
+            "title2": "Pressure, neck to lower back.",
+            "text2": "Thousands of points press evenly along your back while you just lie still."
+          }
+        },
+        "p2": {
+          "type": "card",
+          "settings": {
+            "icon": "sun",
+            "title": "Hard to switch off at night?",
+            "text": "Your mind keeps racing long after the day is done.",
+            "label2": "How it helps",
+            "title2": "Twenty minutes of stillness.",
+            "text2": "Put on a show or a podcast, lie back and give yourself time to unwind."
+          }
+        }
+      },
+      "block_order": [
+        "p0",
+        "p1",
+        "p2"
+      ],
+      "settings": {
+        "bg": "grey",
+        "eyebrow": "Sound familiar?",
+        "heading": "Tight shoulders",
+        "accent": "by the end of the day?",
+        "sub": "Desks, phones and long drives keep your back and neck tense for hours.",
+        "columns": "3",
+        "show_numbers": true,
+        "note": "Twenty quiet minutes can become the favorite part of your evening."
+      }
+    },
+    "features": {
+      "type": "ns-kz-cards",
+      "blocks": {
+        "a0": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/acu-closeup.png",
+            "label": "Spike discs",
+            "title": "Thousands of pressure points.",
+            "text": "Round discs covered in small, blunt spikes press gently and evenly as your body weight settles in."
+          }
+        },
+        "a1": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/S4bc40df3ce1a4d55aef0ed618014f01cJ.webp",
+            "label": "Mat + pillow",
+            "title": "Neck to lower back.",
+            "text": "A full-length mat for your back and a pillow you can place under your neck or your lower back."
+          }
+        },
+        "a2": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/S04e9840c917a4ed58058059bdaed6587D.webp",
+            "label": "Four colors",
+            "title": "Pick the one you love.",
+            "text": "Choose purple, blue, gray or green, with a removable cotton cover over a foam base."
+          }
+        },
+        "a3": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/acu-bag.png",
+            "label": "Carry bag included",
+            "title": "Rolls up in seconds.",
+            "text": "Roll the mat and pillow into the drawstring bag to store it or take it with you."
+          }
+        }
+      },
+      "block_order": [
+        "a0",
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "settings": {
+        "bg": "white",
+        "eyebrow": "What's in the set",
+        "heading": "Everything you need to unwind.",
+        "accent": "",
+        "sub": "A full mat, a matching pillow and a bag to keep it all together.",
+        "columns": "2",
+        "show_numbers": false,
+        "note": ""
+      }
+    },
+    "contour": {
+      "type": "ns-kz-split",
+      "settings": {
+        "bg": "grey",
+        "eyebrow": "Use it anywhere",
+        "heading": "Not a floor person?",
+        "accent": "Use your recliner.",
+        "sub": "",
+        "text": "<p>Lay the mat on your bed or couch, or drape it over your recliner and lean back. Put the pillow under your neck or behind your lower back. Put on a show and let the next 20 minutes be yours.</p>",
+        "image": "shopify://shop_images/acu-recliner.png",
+        "tag": "Bed · couch · recliner",
+        "media_right": true,
+        "show_price": false,
+        "button_label": "Choose your package",
+        "button_link": "#kz-buy",
+        "small": ""
+      }
+    },
+    "steps": {
+      "type": "ns-kz-steps",
+      "blocks": {
+        "s0": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/S970998ddb48b49b5a59209180294efb7x.webp",
+            "title": "Lay it out.",
+            "text": "Place the mat on your bed, couch or recliner, with the pillow at your neck."
+          }
+        },
+        "s1": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/acu-bed.png",
+            "title": "Lie back slowly.",
+            "text": "Keep a thin T-shirt on at first and lower yourself gently so your weight spreads out."
+          }
+        },
+        "s2": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/S8cd5670d892842f99666ecf573c673fcw.webp",
+            "title": "Stay 10-20 minutes.",
+            "text": "The first few minutes feel sharp, then many people feel warm and tingly. Breathe and relax."
+          }
+        }
+      },
+      "block_order": [
+        "s0",
+        "s1",
+        "s2"
+      ],
+      "settings": {
+        "eyebrow": "Your first session",
+        "heading": "Start in",
+        "accent": "3 easy steps.",
+        "sub": "Go slowly the first week. It gets easier every day."
+      }
+    },
+    "compare": {
+      "type": "ns-ks-compare",
+      "blocks": {
+        "r0": {
+          "type": "row",
+          "settings": {
+            "label": "Use it any time at home",
+            "values": "y:|n:|y:"
+          }
+        },
+        "r1": {
+          "type": "row",
+          "settings": {
+            "label": "Covers neck to lower back at once",
+            "values": "y:|y:|n:"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "label": "Hands-free",
+            "values": "y:|y:|n:"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "label": "No batteries or charging",
+            "values": "y:|y:|n:"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "label": "One-time cost",
+            "values": "y:|n:|y:"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "label": "Packs into a carry bag",
+            "values": "y:|n:|w:Some models"
+          }
+        }
+      },
+      "block_order": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "settings": {
+        "eyebrow": "The difference",
+        "heading": "Why an acupressure set?",
+        "text": "How it compares with the options most people try first.",
+        "cols": "Acupressure set|Massage appointment|Handheld massager",
+        "col1_img": "shopify://shop_images/S28e7c7d7bfba4d5a99ebf9f67e870c87H.webp",
+        "note": ""
+      }
+    },
+    "reviews_flow": {
+      "type": "ns-kz-flow",
+      "blocks": {
+        "r1": {
+          "type": "review",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        },
+        "r2": {
+          "type": "review",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        },
+        "r3": {
+          "type": "review",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        },
+        "r4": {
+          "type": "review",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "settings": {
+        "eyebrow": "Nestlyday customers",
+        "heading": "Real people. Real evenings.",
+        "intro": "Reviews from customers who bought this set.",
+        "speed": 30,
+        "swipe": "Swipe to see more"
+      }
+    },
+    "jdgm": {
+      "type": "apps",
+      "blocks": {
+        "jdgm_widget": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "no_reviews",
+            "max_width": 1100,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "jdgm_widget"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "strip": {
+      "type": "ns-kz-strip",
+      "blocks": {
+        "s0": {
+          "type": "item",
+          "settings": {
+            "icon": "lock",
+            "title": "Secure checkout",
+            "text": "Encrypted payments"
+          }
+        },
+        "s1": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free U.S. shipping",
+            "text": "Track your order"
+          }
+        },
+        "s2": {
+          "type": "item",
+          "settings": {
+            "icon": "chat",
+            "title": "Real support",
+            "text": "We're here to help"
+          }
+        },
+        "s3": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "Terms apply"
+          }
+        }
+      },
+      "block_order": [
+        "s0",
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "settings": {}
+    },
+    "guarantee": {
+      "type": "ns-kz-guarantee",
+      "blocks": {
+        "g0": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "Contact us within 30 days of delivery. See our refund policy for the details."
+          }
+        },
+        "g1": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free U.S. shipping",
+            "text": "Free standard shipping with tracking on this set."
+          }
+        },
+        "g2": {
+          "type": "item",
+          "settings": {
+            "icon": "lock",
+            "title": "Secure payment",
+            "text": "Checkout is processed securely by Shopify and the payment providers shown at checkout."
+          }
+        },
+        "g3": {
+          "type": "item",
+          "settings": {
+            "icon": "chat",
+            "title": "Real human support",
+            "text": "Questions about your order or how to use it? Email us and a person replies."
+          }
+        },
+        "g4": {
+          "type": "item",
+          "settings": {
+            "icon": "gift",
+            "title": "Easy to gift",
+            "text": "A thoughtful gift for parents, partners and anyone who works at a desk."
+          }
+        },
+        "g5": {
+          "type": "item",
+          "settings": {
+            "icon": "leaf",
+            "title": "No batteries needed",
+            "text": "No cords, no charging. Just roll it out and lie back."
+          }
+        }
+      },
+      "block_order": [
+        "g0",
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5"
+      ],
+      "settings": {
+        "eyebrow": "",
+        "heading": "Try it for",
+        "accent": "30 days.",
+        "sub": "",
+        "badge_top": "30-DAY",
+        "badge_mid": "RETURNS",
+        "badge_bottom": "POLICY"
+      }
+    },
+    "faq": {
+      "type": "ns-kz-faq",
+      "blocks": {
+        "q0": {
+          "type": "qa",
+          "settings": {
+            "q": "Will the spikes hurt?",
+            "a": "<p>The first few minutes can feel sharp. Then many people describe a warm, tingly feeling. Start with a thin T-shirt on, lie down slowly so your weight spreads out, and stop if you feel sharp pain.</p>"
+          }
+        },
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "q": "How long should I lie on it?",
+            "a": "<p>10 to 20 minutes. Start with shorter sessions and build up. Many people use it every day, often before bed.</p>"
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "q": "Can I use it without lying on the floor?",
+            "a": "<p>Yes. Use it on your bed or couch, or drape it over a recliner and lean back. The pillow works under your neck or behind your lower back.</p>"
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "q": "Should I use it on bare skin?",
+            "a": "<p>Start with a thin T-shirt for the first week. Once you are used to the feeling, you can try it on bare skin if it feels comfortable.</p>"
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "q": "Is it different from a massage?",
+            "a": "<p>It is not a replacement for a massage therapist. It gives you steady, even pressure along your back at home, whenever you want 20 quiet minutes.</p>"
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "q": "How do I clean it?",
+            "a": "<p>Remove the foam insert and hand wash the cotton cover in cold water, then let it air dry completely. Do not machine wash or tumble dry.</p>"
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "q": "What size is it?",
+            "a": "<p>The mat is about 66 x 40 x 2 cm (26 x 15.7 x 0.8 in). The pillow is about 37 x 15 x 10 cm (14.6 x 5.9 x 3.9 in).</p>"
+          }
+        },
+        "q7": {
+          "type": "qa",
+          "settings": {
+            "q": "Who should check with a doctor first?",
+            "a": "<p>Anyone who is pregnant, has diabetes, a skin condition, a bleeding disorder, takes blood thinners, has low blood pressure or any medical condition. It is designed for relaxation and is not a medical device.</p>"
+          }
+        },
+        "q8": {
+          "type": "qa",
+          "settings": {
+            "q": "What if it's not right for me?",
+            "a": "<p>You can return it within 30 days of delivery. Email us and we will help you with the return. See our <a href=\"/policies/refund-policy\">refund policy</a> for the details.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q0",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7",
+        "q8"
+      ],
+      "settings": {
+        "eyebrow": "FAQ",
+        "heading": "Questions?",
+        "accent": "We have answers.",
+        "sub": "Everything you want to know before you order.",
+        "contact_label": "Contact Nestlyday",
+        "contact_link": ""
+      }
+    },
+    "final": {
+      "type": "ns-kz-split",
+      "settings": {
+        "bg": "navy",
+        "eyebrow": "Your evening ritual",
+        "heading": "Twenty minutes",
+        "accent": "just for you.",
+        "sub": "",
+        "text": "<p>Roll it out, lie back and let thousands of small points press along your back. Put on a show and give yourself 20 quiet minutes.</p>",
+        "image": "shopify://shop_images/acu-bed.png",
+        "tag": "Mat · pillow · carry bag",
+        "media_right": true,
+        "show_price": true,
+        "button_label": "Choose your package",
+        "button_link": "#kz-buy",
+        "small": "Free U.S. shipping and 30-day returns."
+      }
+    },
+    "sticky": {
+      "type": "vr-sticky-atc",
+      "settings": {
+        "enable": true,
+        "label": "Add to cart"
+      }
+    }
+  },
+  "order": [
+    "np_overrides",
+    "main",
+    "marquee",
+    "problems",
+    "features",
+    "contour",
+    "steps",
+    "compare",
+    "reviews_flow",
+    "jdgm",
+    "strip",
+    "guarantee",
+    "faq",
+    "final",
+    "sticky"
+  ]
+}
