@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "np_overrides": {
@@ -22,6 +31,12 @@
           "type": "title",
           "settings": {}
         },
+        "rating": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'ns-ks-rating', product: product %}"
+          }
+        },
         "intro": {
           "type": "custom_liquid",
           "settings": {
@@ -32,17 +47,17 @@
           "type": "price",
           "settings": {}
         },
-        "packages": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{%- liquid\n  assign sel = product.selected_or_first_available_variant\n  assign unit = sel.price\n  assign off2 = 1500\n  assign off3 = 2333\n  assign p2 = unit | minus: off2 | times: 2\n  assign p3 = unit | minus: off3 | times: 3\n  assign r2 = unit | times: 2\n  assign r3 = unit | times: 3\n-%}\n<div class=\"acb\" id=\"acb\">\n  <p class=\"acb-h\"><b>Bundle &amp; save</b><span>Mix any colors</span></p>\n  <div class=\"acb-opts\" role=\"radiogroup\" aria-label=\"Choose how many sets\">\n    <button type=\"button\" class=\"acb-o is-on\" data-n=\"1\" role=\"radio\" aria-checked=\"true\">\n      <span class=\"acb-r\" aria-hidden=\"true\"></span><span class=\"acb-stack\" aria-hidden=\"true\"></span>\n      <span><span class=\"acb-n\">1 Set</span><span class=\"acb-d\">Mat + pillow + carry bag</span></span>\n      <span class=\"acb-p\"><b>{{ unit | money }}</b></span>\n    </button>\n    <button type=\"button\" class=\"acb-o\" data-n=\"2\" role=\"radio\" aria-checked=\"false\">\n      <span class=\"acb-b\">Most popular</span>\n      <span class=\"acb-r\" aria-hidden=\"true\"></span><span class=\"acb-stack\" aria-hidden=\"true\"></span>\n      <span><span class=\"acb-n\">2 Sets</span><span class=\"acb-d\">One for you, one to gift</span><span class=\"acb-save\">Save {{ r2 | minus: p2 | money_without_trailing_zeros }}</span></span>\n      <span class=\"acb-p\"><b>{{ p2 | money }}</b><s>{{ r2 | money }}</s><small>{{ unit | minus: off2 | money }} / set</small></span>\n    </button>\n    <button type=\"button\" class=\"acb-o\" data-n=\"3\" role=\"radio\" aria-checked=\"false\">\n      <span class=\"acb-b acb-b--dark\">Best value</span>\n      <span class=\"acb-r\" aria-hidden=\"true\"></span><span class=\"acb-stack\" aria-hidden=\"true\"></span>\n      <span><span class=\"acb-n\">3 Sets</span><span class=\"acb-d\">For the whole family</span><span class=\"acb-save\">Save {{ r3 | minus: p3 | money_without_trailing_zeros }}</span></span>\n      <span class=\"acb-p\"><b>{{ p3 | money }}</b><s>{{ r3 | money }}</s><small>{{ unit | minus: off3 | money }} / set</small></span>\n    </button>\n  </div>\n  <div class=\"acb-colors\"><p class=\"acb-colors__h\">Choose your colors</p><div class=\"acb-rows\"></div></div>\n  <div class=\"acb-total\" aria-live=\"polite\"><span>Total</span><div><b class=\"acb-total__v\">{{ unit | money }}</b><s class=\"acb-total__r\" hidden></s><em class=\"acb-total__s\" hidden></em></div></div>\n  <ul class=\"acb-perks\"><li>{% render 'vr-icon', name: 'box', size: 20 %}Carry bag with every set</li><li>{% render 'vr-icon', name: 'truck', size: 20 %}Free U.S. shipping</li><li>{% render 'vr-icon', name: 'return', size: 20 %}30-day returns</li></ul>\n  <p class=\"acb-msg\" role=\"alert\"></p>\n</div>\n<script>\n(function(){\n  var V=[{%- for v in product.variants -%}{\"c\":{{ v.option1 | json }},\"id\":{{ v.id }},\"ok\":{{ v.available }},\"img\":{{ v.featured_image | image_url: width: 160 | json }}}{% unless forloop.last %},{% endunless %}{%- endfor -%}];\n  var HEX={\"Purple\":\"#7B2D7E\",\"Blue\":\"#23346E\",\"Gray\":\"#8E8C90\",\"Green\":\"#1E8A4A\"};\n  var UNIT={{ unit }},OFF={1:0,2:{{ off2 }},3:{{ off3 }}};\n  var root=document.getElementById('acb');if(!root)return;\n  var first=V.filter(function(v){return v.c==={{ sel.option1 | json }}})[0]||V[0];\n  var S={n:1,c:[first.c,first.c,first.c]};\n  function money(c){return '$'+(c/100).toFixed(2)}\n  function vByC(c){return V.filter(function(v){return v.c===c})[0]}\n  function stack(n){return S.c.slice(0,n).map(function(c){return '<img src=\"'+vByC(c).img+'\" alt=\"\" width=\"54\" height=\"54\">'}).join('')}\n  function render(){\n    root.querySelectorAll('.acb-o').forEach(function(b){var n=+b.getAttribute('data-n'),on=n===S.n;b.classList.toggle('is-on',on);b.setAttribute('aria-checked',on?'true':'false');b.querySelector('.acb-stack').innerHTML=stack(n)});\n    var rows='';for(var i=0;i<S.n;i++){rows+='<div class=\"acb-row\"><span class=\"acb-row__l\">'+(S.n>1?'Set '+(i+1):'Color')+'</span><div class=\"acb-sw\" role=\"radiogroup\" aria-label=\"Color for set '+(i+1)+'\">'+V.map(function(v){var on=S.c[i]===v.c;return '<button type=\"button\" role=\"radio\" aria-checked=\"'+on+'\" aria-label=\"'+v.c+'\" data-i=\"'+i+'\" data-c=\"'+v.c+'\" class=\"'+(on?'is-on':'')+'\" style=\"background:'+(HEX[v.c]||'#ccc')+'\"'+(v.ok?'':' disabled')+'></button>'}).join('')+'</div><span class=\"acb-row__c\">'+S.c[i]+'</span></div>'}\n    root.querySelector('.acb-rows').innerHTML=rows;\n    var tot=(UNIT-OFF[S.n])*S.n,reg=UNIT*S.n;\n    root.querySelector('.acb-total__v').textContent=money(tot);\n    var r=root.querySelector('.acb-total__r'),s=root.querySelector('.acb-total__s');\n    r.hidden=s.hidden=S.n===1;r.textContent=money(reg);s.textContent='You save '+money(reg-tot).replace('.00','');\n    var sp=document.querySelector('#VrStickyAtc .vr-sticky-atc__price');if(sp)sp.innerHTML='<strong>'+money(tot)+'</strong>'+(S.n>1?' <s>'+money(reg)+'</s>':'');\n    var st=document.querySelector('#VrStickyAtc .vr-sticky-atc__info img');if(st)st.src=vByC(S.c[0]).img;\n  }\n  root.addEventListener('click',function(e){\n    var o=e.target.closest('.acb-o');if(o){S.n=+o.getAttribute('data-n');render();return}\n    var w=e.target.closest('.acb-sw button');if(w){S.c[+w.getAttribute('data-i')]=w.getAttribute('data-c');render()}\n  });\n  root.addEventListener('keydown',function(e){var o=e.target.closest('.acb-o');if(o&&(e.key==='ArrowDown'||e.key==='ArrowUp')){e.preventDefault();S.n=Math.min(3,Math.max(1,S.n+(e.key==='ArrowDown'?1:-1)));render();root.querySelector('.acb-o[data-n=\"'+S.n+'\"]').focus()}});\n  var busy=false;\n  document.addEventListener('submit',function(e){\n    var f=e.target;if(!f.closest||!f.closest('product-form'))return;\n    e.preventDefault();e.stopPropagation();if(busy)return;busy=true;\n    var q={};S.c.slice(0,S.n).forEach(function(c){var id=vByC(c).id;q[id]=(q[id]||0)+1});\n    var items=Object.keys(q).map(function(id){return {id:+id,quantity:q[id]}});\n    var btn=f.querySelector('[name=add]');if(btn){btn.setAttribute('aria-disabled','true');btn.classList.add('loading')}\n    fetch((window.Shopify&&Shopify.routes?Shopify.routes.root:'/')+'cart/add.js',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({items:items})})\n      .then(function(r){return r.json().then(function(j){if(!r.ok)throw j;return j})})\n      .then(function(){window.location.href=(window.Shopify&&Shopify.routes?Shopify.routes.root:'/')+'cart'})\n      .catch(function(err){busy=false;if(btn){btn.removeAttribute('aria-disabled');btn.classList.remove('loading')}root.querySelector('.acb-msg').textContent=(err&&(err.description||err.message))||'Something went wrong. Please try again.'});\n  },true);\n  render();\n})();\n</script>"
-          }
-        },
         "variant_picker": {
           "type": "variant_picker",
           "settings": {
             "picker_type": "button",
             "swatch_shape": "circle"
+          }
+        },
+        "packages": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- liquid\n  assign sel = product.selected_or_first_available_variant\n  assign unit = sel.price\n  assign off2 = 1500\n  assign off3 = 2333\n  assign p2 = unit | minus: off2 | times: 2\n  assign p3 = unit | minus: off3 | times: 3\n  assign r2 = unit | times: 2\n  assign r3 = unit | times: 3\n-%}\n<div class=\"acb\" id=\"acb\">\n  <p class=\"acb-h\"><b>Bundle &amp; save</b><span>Mix any colors</span></p>\n  <div class=\"acb-opts\" role=\"radiogroup\" aria-label=\"Choose how many sets\">\n    <button type=\"button\" class=\"acb-o is-on\" data-n=\"1\" role=\"radio\" aria-checked=\"true\">\n      <span class=\"acb-r\" aria-hidden=\"true\"></span><span class=\"acb-stack\" aria-hidden=\"true\"></span>\n      <span><span class=\"acb-n\">1 Set</span><span class=\"acb-d\">Mat + pillow + carry bag</span></span>\n      <span class=\"acb-p\"><b>{{ unit | money }}</b></span>\n    </button>\n    <button type=\"button\" class=\"acb-o\" data-n=\"2\" role=\"radio\" aria-checked=\"false\">\n      <span class=\"acb-b\">Most popular</span>\n      <span class=\"acb-r\" aria-hidden=\"true\"></span><span class=\"acb-stack\" aria-hidden=\"true\"></span>\n      <span><span class=\"acb-n\">2 Sets</span><span class=\"acb-d\">One for you, one to gift</span><span class=\"acb-save\">Save {{ r2 | minus: p2 | money_without_trailing_zeros }}</span></span>\n      <span class=\"acb-p\"><b>{{ p2 | money }}</b><s>{{ r2 | money }}</s><small>{{ unit | minus: off2 | money }} / set</small></span>\n    </button>\n    <button type=\"button\" class=\"acb-o\" data-n=\"3\" role=\"radio\" aria-checked=\"false\">\n      <span class=\"acb-b acb-b--dark\">Best value</span>\n      <span class=\"acb-r\" aria-hidden=\"true\"></span><span class=\"acb-stack\" aria-hidden=\"true\"></span>\n      <span><span class=\"acb-n\">3 Sets</span><span class=\"acb-d\">For the whole family</span><span class=\"acb-save\">Save {{ r3 | minus: p3 | money_without_trailing_zeros }}</span></span>\n      <span class=\"acb-p\"><b>{{ p3 | money }}</b><s>{{ r3 | money }}</s><small>{{ unit | minus: off3 | money }} / set</small></span>\n    </button>\n  </div>\n  <div class=\"acb-colors\"><p class=\"acb-colors__h\">Choose your colors</p><div class=\"acb-rows\"></div></div>\n  <div class=\"acb-total\" aria-live=\"polite\"><span>Total</span><div><b class=\"acb-total__v\">{{ unit | money }}</b><s class=\"acb-total__r\" hidden></s><em class=\"acb-total__s\" hidden></em></div></div>\n  <ul class=\"acb-perks\"><li>{% render 'vr-icon', name: 'box', size: 20 %}Carry bag with every set</li><li>{% render 'vr-icon', name: 'truck', size: 20 %}Free U.S. shipping</li><li>{% render 'vr-icon', name: 'return', size: 20 %}30-day returns</li></ul>\n  <p class=\"acb-msg\" role=\"alert\"></p>\n</div>\n<script>\n(function(){\n  var V=[{%- for v in product.variants -%}{\"c\":{{ v.option1 | json }},\"id\":{{ v.id }},\"ok\":{{ v.available }},\"img\":{{ v.featured_image | image_url: width: 160 | json }}}{% unless forloop.last %},{% endunless %}{%- endfor -%}];\n  var HEX={\"Purple\":\"#7B2D7E\",\"Blue\":\"#23346E\",\"Gray\":\"#8E8C90\",\"Green\":\"#1E8A4A\"};\n  var UNIT={{ unit }},OFF={1:0,2:{{ off2 }},3:{{ off3 }}};\n  var root=document.getElementById('acb');if(!root)return;\n  var first=V.filter(function(v){return v.c==={{ sel.option1 | json }}})[0]||V[0];\n  var S={n:1,c:[first.c,first.c,first.c]};\n  function money(c){return '$'+(c/100).toFixed(2)}\n  function vByC(c){return V.filter(function(v){return v.c===c})[0]}\n  function stack(n){return S.c.slice(0,n).map(function(c){return '<img src=\"'+vByC(c).img+'\" alt=\"\" width=\"54\" height=\"54\">'}).join('')}\n  function render(){\n    root.querySelectorAll('.acb-o').forEach(function(b){var n=+b.getAttribute('data-n'),on=n===S.n;b.classList.toggle('is-on',on);b.setAttribute('aria-checked',on?'true':'false');b.querySelector('.acb-stack').innerHTML=stack(n)});\n    var rows='';for(var i=0;i<S.n;i++){rows+='<div class=\"acb-row\"><span class=\"acb-row__l\">'+(S.n>1?'Set '+(i+1):'Color')+'</span><div class=\"acb-sw\" role=\"radiogroup\" aria-label=\"Color for set '+(i+1)+'\">'+V.map(function(v){var on=S.c[i]===v.c;return '<button type=\"button\" role=\"radio\" aria-checked=\"'+on+'\" aria-label=\"'+v.c+'\" data-i=\"'+i+'\" data-c=\"'+v.c+'\" class=\"'+(on?'is-on':'')+'\" style=\"background:'+(HEX[v.c]||'#ccc')+'\"'+(v.ok?'':' disabled')+'></button>'}).join('')+'</div><span class=\"acb-row__c\">'+S.c[i]+'</span></div>'}\n    root.querySelector('.acb-rows').innerHTML=rows;\n    var tot=(UNIT-OFF[S.n])*S.n,reg=UNIT*S.n;\n    root.querySelector('.acb-total__v').textContent=money(tot);\n    var r=root.querySelector('.acb-total__r'),s=root.querySelector('.acb-total__s');\n    r.hidden=s.hidden=S.n===1;r.textContent=money(reg);s.textContent='You save '+money(reg-tot).replace('.00','');\n    var sp=document.querySelector('#VrStickyAtc .vr-sticky-atc__price');if(sp)sp.innerHTML='<strong>'+money(tot)+'</strong>'+(S.n>1?' <s>'+money(reg)+'</s>':'');\n    var st=document.querySelector('#VrStickyAtc .vr-sticky-atc__info img');if(st)st.src=vByC(S.c[0]).img;\n  }\n  root.addEventListener('click',function(e){\n    var o=e.target.closest('.acb-o');if(o){S.n=+o.getAttribute('data-n');render();return}\n    var w=e.target.closest('.acb-sw button');if(w){S.c[+w.getAttribute('data-i')]=w.getAttribute('data-c');render()}\n  });\n  root.addEventListener('keydown',function(e){var o=e.target.closest('.acb-o');if(o&&(e.key==='ArrowDown'||e.key==='ArrowUp')){e.preventDefault();S.n=Math.min(3,Math.max(1,S.n+(e.key==='ArrowDown'?1:-1)));render();root.querySelector('.acb-o[data-n=\"'+S.n+'\"]').focus()}});\n  var busy=false;\n  document.addEventListener('submit',function(e){\n    var f=e.target;if(!f.closest||!f.closest('product-form'))return;\n    e.preventDefault();e.stopPropagation();if(busy)return;busy=true;\n    var q={};S.c.slice(0,S.n).forEach(function(c){var id=vByC(c).id;q[id]=(q[id]||0)+1});\n    var items=Object.keys(q).map(function(id){return {id:+id,quantity:q[id]}});\n    var btn=f.querySelector('[name=add]');if(btn){btn.setAttribute('aria-disabled','true');btn.classList.add('loading')}\n    fetch((window.Shopify&&Shopify.routes?Shopify.routes.root:'/')+'cart/add.js',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({items:items})})\n      .then(function(r){return r.json().then(function(j){if(!r.ok)throw j;return j})})\n      .then(function(){window.location.href=(window.Shopify&&Shopify.routes?Shopify.routes.root:'/')+'cart'})\n      .catch(function(err){busy=false;if(btn){btn.removeAttribute('aria-disabled');btn.classList.remove('loading')}root.querySelector('.acb-msg').textContent=(err&&(err.description||err.message))||'Something went wrong. Please try again.'});\n  },true);\n  render();\n})();\n</script>"
           }
         },
         "buy_buttons": {
@@ -63,7 +78,8 @@
           "settings": {
             "heading": "What's in the box",
             "icon": "box",
-            "content": "<p>1 acupressure mat (about 66 x 40 x 2 cm), 1 acupressure pillow (about 37 x 15 x 10 cm) and 1 carry bag. The 2-set package includes two of each.</p>"
+            "content": "<p>1 acupressure mat (about 66 x 40 x 2 cm), 1 acupressure pillow (about 37 x 15 x 10 cm) and 1 carry bag. The 2-set package includes two of each.</p>",
+            "page": ""
           }
         },
         "t_use": {
@@ -71,7 +87,8 @@
           "settings": {
             "heading": "How to use",
             "icon": "question_mark",
-            "content": "<p>Lay the mat on your bed, couch or recliner and place the pillow under your neck or lower back. Start with a thin T-shirt on and lie down slowly so your weight spreads evenly. Stay 10 to 20 minutes. The first few minutes can feel sharp before it settles into a warm, tingly feeling. Build up gradually, and go bare-skinned only when it feels comfortable.</p>"
+            "content": "<p>Lay the mat on your bed, couch or recliner and place the pillow under your neck or lower back. Start with a thin T-shirt on and lie down slowly so your weight spreads evenly. Stay 10 to 20 minutes. The first few minutes can feel sharp before it settles into a warm, tingly feeling. Build up gradually, and go bare-skinned only when it feels comfortable.</p>",
+            "page": ""
           }
         },
         "t_safety": {
@@ -79,7 +96,8 @@
           "settings": {
             "heading": "Safety",
             "icon": "shield",
-            "content": "<p>Designed for relaxation. It is not a medical device and is not intended to diagnose, treat or cure any condition. Do not use on broken, irritated or sensitive skin, or if you are pregnant. Check with your doctor first if you have diabetes, a bleeding disorder, take blood thinners, have low blood pressure or any medical condition. Stop if you feel sharp pain or dizziness. Not for children.</p>"
+            "content": "<p>Designed for relaxation. It is not a medical device and is not intended to diagnose, treat or cure any condition. Do not use on broken, irritated or sensitive skin, or if you are pregnant. Check with your doctor first if you have diabetes, a bleeding disorder, take blood thinners, have low blood pressure or any medical condition. Stop if you feel sharp pain or dizziness. Not for children.</p>",
+            "page": ""
           }
         },
         "t_ship": {
@@ -89,12 +107,6 @@
             "icon": "truck",
             "content": "<p><strong>Free U.S. shipping</strong> with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> contact us within 30 days of delivery. See our <a href=\"/policies/refund-policy\">refund policy</a> for the details.</p>",
             "page": ""
-          }
-        },
-        "rating": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{% render 'ns-ks-rating', product: product %}"
           }
         }
       },
@@ -191,6 +203,7 @@
           "type": "card",
           "settings": {
             "icon": "clock",
+            "label": "",
             "title": "No time for a massage?",
             "text": "Booking appointments every week is hard to keep up with.",
             "label2": "How it helps",
@@ -202,6 +215,7 @@
           "type": "card",
           "settings": {
             "icon": "hand",
+            "label": "",
             "title": "Can't reach your own back?",
             "text": "Rubbing your shoulders or lower back on your own only goes so far.",
             "label2": "How it helps",
@@ -213,6 +227,7 @@
           "type": "card",
           "settings": {
             "icon": "sun",
+            "label": "",
             "title": "Hard to switch off at night?",
             "text": "Your mind keeps racing long after the day is done.",
             "label2": "How it helps",
@@ -244,36 +259,52 @@
           "type": "card",
           "settings": {
             "image": "shopify://shop_images/acu-closeup.png",
+            "icon": "",
             "label": "Spike discs",
             "title": "Thousands of pressure points.",
-            "text": "Round discs covered in small, blunt spikes press gently and evenly as your body weight settles in."
+            "text": "Round discs covered in small, blunt spikes press gently and evenly as your body weight settles in.",
+            "label2": "",
+            "title2": "",
+            "text2": ""
           }
         },
         "a1": {
           "type": "card",
           "settings": {
             "image": "shopify://shop_images/S4bc40df3ce1a4d55aef0ed618014f01cJ.webp",
+            "icon": "",
             "label": "Mat + pillow",
             "title": "Neck to lower back.",
-            "text": "A full-length mat for your back and a pillow you can place under your neck or your lower back."
+            "text": "A full-length mat for your back and a pillow you can place under your neck or your lower back.",
+            "label2": "",
+            "title2": "",
+            "text2": ""
           }
         },
         "a2": {
           "type": "card",
           "settings": {
             "image": "shopify://shop_images/S04e9840c917a4ed58058059bdaed6587D.webp",
+            "icon": "",
             "label": "Four colors",
             "title": "Pick the one you love.",
-            "text": "Choose purple, blue, gray or green, with a removable cotton cover over a foam base."
+            "text": "Choose purple, blue, gray or green, with a removable cotton cover over a foam base.",
+            "label2": "",
+            "title2": "",
+            "text2": ""
           }
         },
         "a3": {
           "type": "card",
           "settings": {
             "image": "shopify://shop_images/acu-bag.png",
+            "icon": "",
             "label": "Carry bag included",
             "title": "Rolls up in seconds.",
-            "text": "Roll the mat and pillow into the drawstring bag to store it or take it with you."
+            "text": "Roll the mat and pillow into the drawstring bag to store it or take it with you.",
+            "label2": "",
+            "title2": "",
+            "text2": ""
           }
         }
       },
@@ -418,36 +449,74 @@
     "reviews_flow": {
       "type": "ns-kz-flow",
       "blocks": {
+        "review_DqwjNR": {
+          "type": "review",
+          "settings": {
+            "image": "shopify://shop_images/Acupressure_Mat_7.png",
+            "badge": "Verified Buyer",
+            "show_stars": true,
+            "rating": 5,
+            "title": "Such a Nice Way to Unplug!",
+            "text": "I love having this set as part of my nighttime routine. I put on some relaxing music, lie down on the mat, and take a little time for myself. The pillow is especially nice for adding pressure around the neck area. It's a simple way to slow down and unwind after a busy day!",
+            "name": "Jessica B.",
+            "location": "Nashville, TN"
+          }
+        },
         "r1": {
           "type": "review",
           "settings": {
-            "show_stars": false,
-            "rating": 5
+            "image": "shopify://shop_images/hf_20261129_173602_4f141895-cfd0-4621-b04c-308ef1d753ac.png",
+            "badge": "Verified Buyer",
+            "show_stars": true,
+            "rating": 5,
+            "title": "My New Favorite Way to Relax!",
+            "text": "I never realized how much I needed something like this until I tried it! I love lying on the mat after a long day and letting the pressure points work across my back. The pillow is a great addition for my neck, too. It takes a little getting used to at first, but now it's a relaxing part of my evening routine!",
+            "name": "Emily R.",
+            "location": "Portland, OR"
           }
         },
         "r2": {
           "type": "review",
           "settings": {
-            "show_stars": false,
-            "rating": 5
+            "image": "shopify://shop_images/hf_20261129_173648_91ca701b-47b5-4119-8f03-e479617ef6cf.png",
+            "badge": "Verified Buyer",
+            "show_stars": true,
+            "rating": 5,
+            "title": "Surprisingly Relaxing Once You Get Used to It!",
+            "text": "At first, the little pressure points felt pretty intense, but after giving myself some time to adjust, I started enjoying the experience. I love the gentle pressure across my back, and the matching pillow makes the set feel complete. It's become one of my favorite ways to take a break and relax!",
+            "name": "Sarah K.",
+            "location": "Austin, TX"
           }
         },
         "r3": {
           "type": "review",
           "settings": {
-            "show_stars": false,
-            "rating": 5
+            "image": "shopify://shop_images/hf_20261129_173632_0d1e26e8-46c5-4309-9697-0666877cee6c.png",
+            "badge": "Verified Buyer",
+            "show_stars": true,
+            "rating": 5,
+            "title": "A Must-Have for My Self-Care Routine!",
+            "text": "I've been looking for an easy way to add more relaxation to my daily routine, and this set is exactly the kind of product I wanted. The mat is comfortable to lay on once you get familiar with the sensation, and the neck pillow is a thoughtful extra. No complicated setup, just a simple way to enjoy some quiet time at home.",
+            "name": "Kim T.",
+            "location": "Denver, CO"
           }
         },
         "r4": {
           "type": "review",
           "settings": {
-            "show_stars": false,
-            "rating": 5
+            "image": "shopify://shop_images/hf_20261129_173744_216ac4d6-1cf8-441e-be9f-1bc26f00641b.png",
+            "badge": "Verified Buyer",
+            "show_stars": true,
+            "rating": 5,
+            "title": "Great Quality and Easy to Store!",
+            "text": "I really like that this set comes with both a full mat and a matching pillow. It's lightweight, easy to roll up, and doesn't take up much storage space. I usually use it when I'm winding down in the evening or taking a little break during the day. A simple but enjoyable addition to my wellness routine!",
+            "name": "Amanda L.",
+            "location": "Tampa, FL"
           }
         }
       },
       "block_order": [
+        "review_DqwjNR",
         "r1",
         "r2",
         "r3",
