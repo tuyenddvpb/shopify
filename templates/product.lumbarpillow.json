@@ -1,0 +1,729 @@
+{
+  "sections": {
+    "np_overrides": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% render 'ns-kz-head' %}<style>\nhtml body .kz{--kz-navy:#2A2623;--kz-navy2:#34302C;--kz-card:#36312C;--kz-line:#4B443D;--kz-lime:#E8893F;--kz-lime-d:#D27426;--kz-grey:#F6F1EA}\n.kz--navy{background:radial-gradient(120% 90% at 50% 0,#3D3630 0,#2A2623 60%)!important}\n.kz--navy .kz__sub,.kz--navy .kz__p,.kz--navy .kz-card__t{color:#D9CFC4}\n.kz-btn{color:#fff!important}.kz-btn:hover{color:#fff!important}\n.kz-fl{background:radial-gradient(80% 70% at 30% 0,#4A4038 0,#332D28 50%,#26221F 100%)!important}\nhtml body .kz-fl__card{background:#F6F1EA;border:1px solid #E2D6C8;box-shadow:0 14px 30px -18px rgba(0,0,0,.6)}\nhtml body .kz-fl__photo{background:#E9E0D5}\nhtml body .kz-fl__panel{color:#2A2623}\nhtml body .kz-fl__badge{background:#FBE7D6;border-color:#F2C9A6;color:#B85F22}\nhtml body .kz-fl__stars{color:#E8893F}html body .kz-fl__stars .is-off{color:#D9CCBE}\nhtml body .kz-fl__title{color:#2A2623}\nhtml body .kz-fl__text{color:#5E554D}\nhtml body .kz-fl__who{border-top-color:#E2D6C8}\nhtml body .kz-fl__who strong{color:#2A2623}html body .kz-fl__who small{color:#8A7F74}\nhtml body .kz-fl__av{border-color:#E8893F}\nhtml body .kz-fl__swipe{color:#D9CFC4}html body .kz-fl__swipe span{color:#E8893F}\n.ks-cmp-sec{background:radial-gradient(120% 90% at 50% 0,#3D3630 0,#2A2623 60%)!important}\n.ks-cmp-sec__art{display:none}\n.ks-cmp-sec .ks__eyebrow{color:#E8893F}\n.ks-cmp-sec .ks__h{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(30px,3.2vw,46px);word-break:normal;overflow-wrap:normal;hyphens:none}\n.ks-cmp-sec .ks__p{color:#D9CFC4}\n.ks-cmp-sec .ks-cmp__head{background:#36312C!important;border-color:#4B443D!important;border-radius:14px 14px 0 0!important}\n.ks-cmp-sec thead .ks-cmp__head.is-us{background:#E8893F!important;color:#fff!important;border-color:#E8893F!important;border-radius:14px 14px 0 0!important}\n.ks-cmp-sec tbody td{background:#36312C!important;border-color:#4B443D!important;color:#D9CFC4}\n.ks-cmp-sec tbody td.is-us{background:#4A3628!important;border-left-color:#E8893F!important;border-right-color:#E8893F!important;color:#fff}\n.ks-cmp-sec tbody tr:last-child td.is-us{border-bottom-color:#E8893F!important}\n.ks-cmp-sec .ks-cmp__ic--yes{color:#E8893F}\nhtml body .kz-badge{filter:hue-rotate(-50deg) saturate(1.1) drop-shadow(0 0 24px rgba(232,137,63,.35))}\n\nhtml body .kz-btn,html body .kz-step__n{color:#fff!important}\nhtml body .kz-card__lbl{color:#C9682A}\nhtml body .kz--navy .kz-card__lbl{color:#E8893F}\nhtml body .kz-faq details,html body .kz-faq details:first-child{border-color:#E2D8CC}\nhtml body .kz-faq summary::after{background:#FBE7D6;color:#C9682A}\nhtml body .kz-contact{background:#2A2623!important;color:#fff!important}\nhtml body .kz-strip{background:#2A2623!important;border-color:#4B443D!important}\nhtml body .kz-grid6>div{border-color:rgba(232,137,63,.45)!important}\nhtml body .kz-grid6 p{color:#D9CFC4}\nhtml body .kz-step__t,html body .kz-strip div{color:#D9CFC4}\nhtml body .kz [style*='#2A3E5C']{border-color:#4B443D!important}\n\nhtml body .kz-cards .kz-card__media img,html body .kz-steps .kz-step img{aspect-ratio:1/1;height:auto;object-fit:contain;background:#fff;display:block}\nhtml body .kz-card__media{background:#fff}\n</style>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "npstyle": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'ns-kz-head' %}<span id=\"kz-buy\" style=\"position:relative;top:-90px;display:block\"></span><style>\n[id^=\"shopify-section-template\"][id$=\"__main\"]{background:#F6F1EA}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__title h1{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(30px,3.4vw,46px);line-height:1.02;letter-spacing:-.01em;color:#2A2623}\n[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects{display:none!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price{display:none}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit{background:#E07B39!important;border-color:#E07B39!important;color:#fff!important;box-shadow:0 10px 24px -12px rgba(180,90,30,.7)!important;border-radius:10px;font-weight:800;font-size:16px;letter-spacing:.04em}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover{background:#C9682A!important}\n.np-sub{font-weight:700;font-size:18px;color:#2A2623;margin:-4px 0 6px;line-height:1.35}\n.np-intro{font-size:14.5px;line-height:1.6;color:#6B625A;margin:0 0 14px}\n.np-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 16px}\n.np-tiles div{background:#fff;border:1px solid #E7DED3;border-radius:12px;padding:12px 8px;text-align:center}\n.np-tiles svg{color:#E07B39;margin:0 auto 6px;display:block}\n.np-tiles b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#2A2623}\n.np-tiles span{font-size:12px;color:#6B625A}\n.kz-pk-h{font-family:'Archivo',sans-serif;font-weight:900;font-size:16px;text-transform:uppercase;color:#2A2623;margin:6px 0 10px}\n.kzp{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid #E7DED3;border-radius:14px;padding:14px;margin-bottom:10px;cursor:pointer;position:relative;transition:border-color .15s,background .15s}\n.kzp:focus-visible{outline:2px solid #E07B39;outline-offset:2px}\n.kzp.is-on{border-color:#E07B39;background:#FFF5EC}\n.kzp__r{flex:0 0 18px;height:18px;border-radius:50%;border:2px solid #B5AA9E}\n.kzp.is-on .kzp__r{border-color:#E07B39;box-shadow:inset 0 0 0 4px #fff;background:#E07B39}\n.kzp img{width:72px;height:72px;object-fit:cover;border-radius:10px;flex:0 0 72px}\n.kzp__n{font-family:'Archivo',sans-serif;font-weight:900;font-size:16px;text-transform:uppercase;color:#2A2623;display:block}\n.kzp__badge{display:inline-block;background:#2A2623;color:#fff;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin:2px 0 4px}\n.kzp ul{list-style:none;margin:2px 0 6px;padding:0;font-size:12.5px;color:#4A433D;line-height:1.5}\n.kzp__p{font-family:'Archivo',sans-serif;font-weight:900;font-size:22px;color:#2A2623}\n.kzp__each{font-family:Inter,sans-serif;font-weight:600;font-size:12.5px;color:#6B625A;margin-left:6px}\n.kz-trust{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #E7DED3;margin-top:8px}\n.kz-trust div{display:flex;gap:10px;align-items:flex-start;padding:14px 6px;border-bottom:1px solid #E7DED3}\n.kz-trust div:nth-child(odd){border-right:1px solid #E7DED3}\n.kz-trust svg{color:#E07B39;flex:0 0 auto}\n.kz-trust b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#2A2623}\n.kz-trust span{font-size:12px;color:#6B625A}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .accordion__title,[id^=\"shopify-section-template\"][id$=\"__main\"] summary{color:#2A2623}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .accordion summary svg{color:#E07B39}\n</style>"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "intro": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"np-sub\">Warmth, gentle vibration and a slow lift for your lower back.</p><p class=\"np-intro\">Place the contoured pillow under or behind your lower back and unwind for 15 to 30 minutes. The air cushion gently rises and lowers while steady warmth and soft vibration help you relax after a long day of sitting.</p>\n<div class=\"np-tiles\"><div>{% render 'vr-icon', name: 'sun', size: 24 %}<b>Soothing heat</b><span>3 heat levels</span></div><div>{% render 'vr-icon', name: 'bolt', size: 24 %}<b>Vibration</b><span>Massage nodes</span></div><div>{% render 'vr-icon', name: 'arrow', size: 24 %}<b>Gentle lift</b><span>Slow air cushion</span></div></div>"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "packages": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"kz-pk-h\" id=\"np-pk-label\">Choose your package</p><div class=\"kzp-wrap\" role=\"radiogroup\" aria-labelledby=\"np-pk-label\">\n{%- assign np_sel = product.selected_or_first_available_variant -%}\n{%- for v in product.variants -%}\n{%- assign on = false -%}{%- if v.id == np_sel.id -%}{%- assign on = true -%}{%- endif -%}\n<div class=\"kzp{% if on %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" data-price=\"{{ v.price | money | escape }}\" role=\"radio\" tabindex=\"{% if on %}0{% else %}-1{% endif %}\" aria-checked=\"{{ on }}\">\n<span class=\"kzp__r\" aria-hidden=\"true\"></span>{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 200 }}\" alt=\"\" width=\"72\" height=\"72\" loading=\"lazy\">{%- endif -%}\n<span><span class=\"kzp__n\">{% if forloop.first %}1 Lumbar Pillow{% else %}2 Lumbar Pillows{% endif %}</span>\n{%- unless forloop.first -%}<span class=\"kzp__badge\">One for you, one to gift</span>{%- endunless -%}\n<ul>{% if forloop.first %}<li>Heat, vibration and gentle lift</li><li>Power cable included</li><li>Free U.S. shipping</li>{% else %}<li>2 complete lumbar pillows</li><li>2 power cables included</li><li>Free U.S. shipping</li>{% endif %}</ul>\n<span class=\"kzp__p\">{{ v.price | money }}{%- unless forloop.first -%}<span class=\"kzp__each\">{{ v.price | divided_by: 2 | money }} each</span>{%- endunless -%}</span></span>\n</div>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.kzp').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false');k.tabIndex=on?0:-1;if(on){var sp=document.querySelector('#VrStickyAtc .vr-sticky-atc__price');if(sp)sp.innerHTML='<strong>'+k.getAttribute('data-price')+'</strong>'}});}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click();}setTimeout(sync,80);}\ndocument.addEventListener('click',function(e){var k=e.target.closest&&e.target.closest('.kzp');if(k)pick(k)});document.addEventListener('keydown',function(e){var k=e.target.closest&&e.target.closest('.kzp');if(k&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(k)}});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,80)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();</script>"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "trust": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"kz-trust\"><div>{% render 'vr-icon', name: 'lock', size: 22 %}<span><b>Secure checkout</b>Encrypted payments</span></div><div>{% render 'vr-icon', name: 'truck', size: 22 %}<span><b>Free U.S. shipping</b>Tracked delivery</span></div><div>{% render 'vr-icon', name: 'chat', size: 22 %}<span><b>Real support</b>We're here to help</span></div><div>{% render 'vr-icon', name: 'return', size: 22 %}<span><b>30-day returns</b>See our refund policy</span></div></div>"
+          }
+        },
+        "t_box": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What's in the box",
+            "icon": "box",
+            "content": "<p>1 lumbar pillow (about 59 x 23 x 8 cm / 23.2 x 9 x 3.1 in), 1 power cable and a user manual. The 2-pillow package includes two of each.</p>"
+          }
+        },
+        "t_use": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How to use",
+            "icon": "question_mark",
+            "content": "<p>Plug in the power cable. Lie on your back with the pillow under your lower back, or place it behind your lower back in a recliner or chair. Press and hold a button for 3 seconds to start. Choose vibration, gentle lift or heat, or use auto mode to cycle through all three. Most people enjoy a 15 to 30 minute session.</p>"
+          }
+        },
+        "t_safety": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Safety",
+            "icon": "shield",
+            "content": "<p>Designed for relaxation and comfort. It is not a medical device and is not intended to diagnose, treat or cure any condition. Do not use while sleeping, on broken or numb skin, or for longer than 30 minutes at a time. Check with your doctor first if you have a back or spine condition, are pregnant, or have a pacemaker or other medical implant. Not for children.</p>"
+          }
+        },
+        "t_ship": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & returns",
+            "icon": "truck",
+            "content": "<p><strong>Free U.S. shipping</strong> with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> contact us within 30 days of delivery. See our <a href=\"/policies/refund-policy\">refund policy</a> for the details.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "npstyle",
+        "title",
+        "intro",
+        "price",
+        "packages",
+        "variant_picker",
+        "buy_buttons",
+        "trust",
+        "t_box",
+        "t_use",
+        "t_safety",
+        "t_ship"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "marquee": {
+      "type": "ns-kz-marquee",
+      "blocks": {
+        "w0": {
+          "type": "item",
+          "settings": {
+            "text": "Soothing heat"
+          }
+        },
+        "w1": {
+          "type": "item",
+          "settings": {
+            "text": "Gentle vibration"
+          }
+        },
+        "w2": {
+          "type": "item",
+          "settings": {
+            "text": "Slow air lift"
+          }
+        },
+        "w3": {
+          "type": "item",
+          "settings": {
+            "text": "Contoured support"
+          }
+        },
+        "w4": {
+          "type": "item",
+          "settings": {
+            "text": "15-30 minute sessions"
+          }
+        },
+        "w5": {
+          "type": "item",
+          "settings": {
+            "text": "Bed · couch · recliner"
+          }
+        }
+      },
+      "block_order": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ],
+      "settings": {
+        "eyebrow": "Made for the end of a long day",
+        "heading": "Sit less tense.",
+        "accent": "Let your lower back rest.",
+        "sub": "Contoured support, steady warmth and a slow, gentle lift in one pillow."
+      }
+    },
+    "problems": {
+      "type": "ns-kz-cards",
+      "blocks": {
+        "p0": {
+          "type": "card",
+          "settings": {
+            "icon": "clock",
+            "title": "Sitting all day?",
+            "text": "Work, commutes and screens keep you in a chair for hours.",
+            "label2": "How it helps",
+            "title2": "Support for the curve of your back.",
+            "text2": "The contoured shape fills the gap under your lower back while you lie or lean back."
+          }
+        },
+        "p1": {
+          "type": "card",
+          "settings": {
+            "icon": "sun",
+            "title": "Heating pads that slide around?",
+            "text": "A flat pad shifts every time you move and cools down fast.",
+            "label2": "How it helps",
+            "title2": "Warmth right where you rest.",
+            "text2": "Steady heat with 3 levels across your lower back, built into the pillow."
+          }
+        },
+        "p2": {
+          "type": "card",
+          "settings": {
+            "icon": "heart",
+            "title": "No time for a massage?",
+            "text": "Booking appointments every week is hard to keep up with.",
+            "label2": "How it helps",
+            "title2": "A calm routine at home.",
+            "text2": "Lie back or lean back for 15 to 30 minutes, whenever you need it."
+          }
+        }
+      },
+      "block_order": [
+        "p0",
+        "p1",
+        "p2"
+      ],
+      "settings": {
+        "bg": "grey",
+        "eyebrow": "Sound familiar?",
+        "heading": "Hours in a chair",
+        "accent": "add up.",
+        "sub": "Desk days, long drives and the couch at night leave your lower back feeling tight.",
+        "columns": "3",
+        "show_numbers": true,
+        "note": "Twenty quiet minutes can become the favorite part of your evening."
+      }
+    },
+    "features": {
+      "type": "ns-kz-cards",
+      "blocks": {
+        "a0": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Sbdfa0389d82442359592041db9ef41c40.webp",
+            "label": "Gentle lift",
+            "title": "A slow rise and release.",
+            "text": "An air cushion inflates and deflates under your lower back for a soft, rhythmic lift. Never a pull or a crack."
+          }
+        },
+        "a1": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/S67a6ba136f6e4c3c89f50413cd30c0fbS.webp",
+            "label": "Soothing heat",
+            "title": "Steady warmth, 3 levels.",
+            "text": "Built-in heat warms your lower back for a cozy, relaxing session at the end of the day."
+          }
+        },
+        "a2": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Sa03a590dda7e4d948c5e863f3a7ee93eG.webp",
+            "label": "Contoured shape",
+            "title": "Fits the curve of your back.",
+            "text": "A raised center and soft sides follow the natural curve of your lower back, whether you lie down or lean back."
+          }
+        },
+        "a3": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/S760253f5b5e94425b63723322992cebaJ.webp",
+            "label": "Simple controls",
+            "title": "Two buttons. Auto mode.",
+            "text": "Choose vibration, lift or heat, or let auto mode cycle through all three on its own."
+          }
+        }
+      },
+      "block_order": [
+        "a0",
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "settings": {
+        "bg": "white",
+        "eyebrow": "Three modes, one pillow",
+        "heading": "Designed to help you unwind.",
+        "accent": "",
+        "sub": "Use one mode or let auto mode cycle through all three.",
+        "columns": "2",
+        "show_numbers": false,
+        "note": ""
+      }
+    },
+    "contour": {
+      "type": "ns-kz-split",
+      "settings": {
+        "bg": "grey",
+        "eyebrow": "Use it anywhere",
+        "heading": "Bed, couch",
+        "accent": "or recliner.",
+        "sub": "",
+        "text": "<p>Lie back with the pillow under your lower back, or place it behind you in a recliner or desk chair. Plug it in, press a button and let the next 20 minutes be yours.</p>",
+        "image": "shopify://shop_images/lumbar-recliner.png",
+        "tag": "Lie down or lean back",
+        "media_right": true,
+        "show_price": false,
+        "button_label": "Choose your package",
+        "button_link": "#kz-buy",
+        "small": ""
+      }
+    },
+    "steps": {
+      "type": "ns-kz-steps",
+      "blocks": {
+        "s0": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/S5b74cc88e7b348f882f2137e26d7b51d1.webp",
+            "title": "Plug in.",
+            "text": "Connect the power cable and place the pillow on your bed, couch or chair."
+          }
+        },
+        "s1": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/lumbar-bed.png",
+            "title": "Lie or lean back.",
+            "text": "Rest your lower back on the contoured center and choose vibration, lift or heat."
+          }
+        },
+        "s2": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/lumbar-sofa.png",
+            "title": "Unwind.",
+            "text": "Enjoy 15 to 30 minutes of warmth, gentle movement and support."
+          }
+        }
+      },
+      "block_order": [
+        "s0",
+        "s1",
+        "s2"
+      ],
+      "settings": {
+        "eyebrow": "Your evening routine",
+        "heading": "Relax in",
+        "accent": "3 simple steps.",
+        "sub": "No assembly. Just plug in and lie back."
+      }
+    },
+    "compare": {
+      "type": "ns-ks-compare",
+      "blocks": {
+        "r0": {
+          "type": "row",
+          "settings": {
+            "label": "Supports the curve of your lower back",
+            "values": "y:|n:|n:"
+          }
+        },
+        "r1": {
+          "type": "row",
+          "settings": {
+            "label": "Steady warmth that stays in place",
+            "values": "y:|w:Slips off|w:Some models"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "label": "Gentle air lift",
+            "values": "y:|n:|n:"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "label": "Vibration",
+            "values": "y:|n:|y:"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "label": "Hands-free",
+            "values": "y:|y:|n:"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "label": "Works in a recliner or chair",
+            "values": "y:|w:Slips off|n:"
+          }
+        }
+      },
+      "block_order": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "settings": {
+        "eyebrow": "The difference",
+        "heading": "Why a lumbar relief pillow?",
+        "text": "How it compares with the heating pads and handheld massagers most people already own.",
+        "cols": "Lumbar Relief Pillow|Heating pad|Handheld massager",
+        "col1_img": "shopify://shop_images/S5b74cc88e7b348f882f2137e26d7b51d1.webp",
+        "note": ""
+      }
+    },
+    "reviews_flow": {
+      "type": "ns-kz-flow",
+      "blocks": {
+        "r1": {
+          "type": "review",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        },
+        "r2": {
+          "type": "review",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        },
+        "r3": {
+          "type": "review",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        },
+        "r4": {
+          "type": "review",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "settings": {
+        "eyebrow": "Nestlyday customers",
+        "heading": "Real people. Real evenings.",
+        "intro": "Reviews from customers who bought this pillow.",
+        "speed": 30,
+        "swipe": "Swipe to see more"
+      }
+    },
+    "jdgm": {
+      "type": "apps",
+      "blocks": {
+        "jdgm_widget": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "no_reviews",
+            "max_width": 1100,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "jdgm_widget"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "strip": {
+      "type": "ns-kz-strip",
+      "blocks": {
+        "s0": {
+          "type": "item",
+          "settings": {
+            "icon": "lock",
+            "title": "Secure checkout",
+            "text": "Encrypted payments"
+          }
+        },
+        "s1": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free U.S. shipping",
+            "text": "Track your order"
+          }
+        },
+        "s2": {
+          "type": "item",
+          "settings": {
+            "icon": "chat",
+            "title": "Real support",
+            "text": "We're here to help"
+          }
+        },
+        "s3": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "Terms apply"
+          }
+        }
+      },
+      "block_order": [
+        "s0",
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "settings": {}
+    },
+    "guarantee": {
+      "type": "ns-kz-guarantee",
+      "blocks": {
+        "g0": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "Contact us within 30 days of delivery. See our refund policy for the details."
+          }
+        },
+        "g1": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free U.S. shipping",
+            "text": "Free standard shipping with tracking on this pillow."
+          }
+        },
+        "g2": {
+          "type": "item",
+          "settings": {
+            "icon": "lock",
+            "title": "Secure payment",
+            "text": "Checkout is processed securely by Shopify and the payment providers shown at checkout."
+          }
+        },
+        "g3": {
+          "type": "item",
+          "settings": {
+            "icon": "chat",
+            "title": "Real human support",
+            "text": "Questions about your order or how to use it? Email us and a person replies."
+          }
+        },
+        "g4": {
+          "type": "item",
+          "settings": {
+            "icon": "gift",
+            "title": "Easy to gift",
+            "text": "A thoughtful gift for parents, partners and anyone who works at a desk."
+          }
+        },
+        "g5": {
+          "type": "item",
+          "settings": {
+            "icon": "shield",
+            "title": "Auto shut-off",
+            "text": "Each session switches off on its own, so you can relax without watching the clock."
+          }
+        }
+      },
+      "block_order": [
+        "g0",
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5"
+      ],
+      "settings": {
+        "eyebrow": "",
+        "heading": "Try it for",
+        "accent": "30 days.",
+        "sub": "",
+        "badge_top": "30-DAY",
+        "badge_mid": "RETURNS",
+        "badge_bottom": "POLICY"
+      }
+    },
+    "faq": {
+      "type": "ns-kz-faq",
+      "blocks": {
+        "q0": {
+          "type": "qa",
+          "settings": {
+            "q": "How does the gentle lift work?",
+            "a": "<p>An air cushion inside the pillow slowly inflates and deflates under your lower back, creating a soft, rhythmic lift and release. It is gradual and gentle, never a pull or a crack.</p>"
+          }
+        },
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "q": "Can I use it in a chair or recliner?",
+            "a": "<p>Yes. Place it behind your lower back in a recliner, sofa or desk chair, or lie down with it under your lower back on a bed or couch.</p>"
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "q": "Is it cordless?",
+            "a": "<p>No. It plugs in with the included power cable, so it is always ready without waiting for a battery to charge.</p>"
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "q": "How hot does it get?",
+            "a": "<p>It provides a comfortable, gentle warmth with 3 heat levels. Start on the lowest level and stop if it ever feels too warm.</p>"
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "q": "How long should I use it?",
+            "a": "<p>15 to 30 minutes per session, once or twice a day. Many people use it in the evening as part of their wind-down routine.</p>"
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "q": "I've tried heating pads. Why is this different?",
+            "a": "<p>A heating pad lies flat and tends to slide when you move. This pillow follows the curve of your lower back and adds gentle vibration and a slow air lift along with the warmth.</p>"
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "q": "Is it too intense if my back already feels sore?",
+            "a": "<p>Each mode starts gentle and the lift rises slowly. Begin with short sessions on low settings and stop if anything feels uncomfortable.</p>"
+          }
+        },
+        "q7": {
+          "type": "qa",
+          "settings": {
+            "q": "Can I sleep on it?",
+            "a": "<p>Please do not use it while sleeping. Use it while you are awake and relaxing.</p>"
+          }
+        },
+        "q8": {
+          "type": "qa",
+          "settings": {
+            "q": "Who should check with a doctor first?",
+            "a": "<p>Anyone with a back or spine condition, people who are pregnant, and anyone with a pacemaker or other medical implant. It is designed for relaxation and is not a medical device.</p>"
+          }
+        },
+        "q9": {
+          "type": "qa",
+          "settings": {
+            "q": "What if it's not right for me?",
+            "a": "<p>You can return it within 30 days of delivery. Email us and we will help you with the return. See our <a href=\"/policies/refund-policy\">refund policy</a> for the details.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q0",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7",
+        "q8",
+        "q9"
+      ],
+      "settings": {
+        "eyebrow": "FAQ",
+        "heading": "Questions?",
+        "accent": "We have answers.",
+        "sub": "Everything you want to know before you order.",
+        "contact_label": "Contact Nestlyday",
+        "contact_link": ""
+      }
+    },
+    "final": {
+      "type": "ns-kz-split",
+      "settings": {
+        "bg": "navy",
+        "eyebrow": "Your evening ritual",
+        "heading": "Twenty minutes",
+        "accent": "just for you.",
+        "sub": "",
+        "text": "<p>Warmth, a gentle lift and soft vibration at the end of a long day of sitting. Lie back and let your lower back rest.</p>",
+        "image": "shopify://shop_images/lumbar-desk.png",
+        "tag": "Heat · Vibration · Lift",
+        "media_right": true,
+        "show_price": true,
+        "button_label": "Choose your package",
+        "button_link": "#kz-buy",
+        "small": "Free U.S. shipping and 30-day returns."
+      }
+    },
+    "sticky": {
+      "type": "vr-sticky-atc",
+      "settings": {
+        "enable": true,
+        "label": "Add to cart"
+      }
+    }
+  },
+  "order": [
+    "np_overrides",
+    "main",
+    "marquee",
+    "problems",
+    "features",
+    "contour",
+    "steps",
+    "compare",
+    "reviews_flow",
+    "jdgm",
+    "strip",
+    "guarantee",
+    "faq",
+    "final",
+    "sticky"
+  ]
+}
