@@ -44,7 +44,7 @@
         "packages": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<p class=\"kz-pk-h\">Choose your package</p><div class=\"kzp-wrap\">\n{%- for v in product.variants -%}\n<div class=\"kzp{% if forloop.first %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" role=\"radio\" tabindex=\"0\" aria-checked=\"{% if forloop.first %}true{% else %}false{% endif %}\">\n<span class=\"kzp__r\"></span>{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 200 }}\" alt=\"\" width=\"76\" height=\"76\" loading=\"lazy\">{%- endif -%}\n<span><span class=\"kzp__n\">{% if forloop.first %}Core Trainer{% else %}Couple Set{% endif %}</span>\n{%- unless forloop.first -%}<span class=\"kzp__badge\">Train together</span>{%- endunless -%}\n<ul>{% if forloop.first %}<li>1 × 2-in-1 Ab Roller</li><li>+ Knee mat included</li><li>+ Free U.S. shipping</li>{% else %}<li>2 × 2-in-1 Ab Rollers</li><li>+ 2 knee mats</li><li>+ Free U.S. shipping</li>{% endif %}</ul>\n<span class=\"kzp__p\">{{ v.price | money }}{%- if v.compare_at_price > v.price -%}<s>{{ v.compare_at_price | money }}</s><span class=\"kzp__save\">Save {{ v.compare_at_price | minus: v.price | money_without_trailing_zeros }}</span>{%- endif -%}</span></span>\n</div>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.kzp').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false')});}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click();}setTimeout(sync,60);}\ndocument.addEventListener('click',function(e){var k=e.target.closest('.kzp');if(k)pick(k)});document.addEventListener('keydown',function(e){var k=e.target.closest&&e.target.closest('.kzp');if(k&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(k)}});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,60)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();</script>"
+            "custom_liquid": "<p class=\"kz-pk-h\">Choose your package</p><div class=\"kzp-wrap\">\n{%- assign kz_sel = product.selected_or_first_available_variant -%}\n{%- for v in product.variants -%}\n{%- liquid\n  assign kz_kind = 'core'\n  if v.option1 contains 'Smart'\n    assign kz_kind = 'smart'\n  elsif v.option1 contains 'Couple'\n    assign kz_kind = 'couple'\n  endif\n  assign on = false\n  if v.id == kz_sel.id\n    assign on = true\n  endif\n-%}\n<div class=\"kzp{% if on %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" role=\"radio\" tabindex=\"0\" aria-checked=\"{{ on }}\">\n<span class=\"kzp__r\"></span>{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 200 }}\" alt=\"\" width=\"76\" height=\"76\" loading=\"lazy\">{%- endif -%}\n<span><span class=\"kzp__n\">{% case kz_kind %}{% when 'smart' %}Smart Core Trainer{% when 'couple' %}Couple Set{% else %}Core Trainer{% endcase %}</span>\n{%- if kz_kind == 'smart' -%}<span class=\"kzp__badge\">New · Timer &amp; counter</span>{%- elsif kz_kind == 'couple' -%}<span class=\"kzp__badge\">Train together</span>{%- endif -%}\n<ul>{% case kz_kind %}{% when 'smart' %}<li>1 × 4-wheel trainer, 6 elbow pads</li><li>+ Timer &amp; rep counter, phone holder</li><li>+ Knee mat · Free U.S. shipping</li>{% when 'couple' %}<li>2 × 2-in-1 Ab Rollers</li><li>+ 2 knee mats</li><li>+ Free U.S. shipping</li>{% else %}<li>1 × 2-in-1 Ab Roller</li><li>+ Knee mat included</li><li>+ Free U.S. shipping</li>{% endcase %}</ul>\n<span class=\"kzp__p\">{{ v.price | money }}{%- if v.compare_at_price > v.price -%}<s>{{ v.compare_at_price | money }}</s><span class=\"kzp__save\">Save {{ v.compare_at_price | minus: v.price | money_without_trailing_zeros }}</span>{%- endif -%}</span></span>\n</div>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.kzp').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false')});}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click();}setTimeout(sync,60);}\ndocument.addEventListener('click',function(e){var k=e.target.closest('.kzp');if(k)pick(k)});document.addEventListener('keydown',function(e){var k=e.target.closest&&e.target.closest('.kzp');if(k&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(k)}});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,60)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();</script>"
           }
         },
         "variant_picker": {
@@ -87,7 +87,7 @@
           "settings": {
             "heading": "Designed around controlled core work",
             "icon": "check_mark",
-            "content": "<p>A broad four-wheel base, padded forearm rests and a built-in phone rest bring practical details to your home workout. Internal springs assist the return phase of each rollout, and the handle adjusts to 3 positions.</p><p><strong>In the box:</strong> Core Trainer = 1 RELIFE ab roller + 1 knee mat. Couple Set = 2 rollers + 2 mats.</p>",
+            "content": "<p>A broad four-wheel base, padded forearm rests and a built-in phone rest bring practical details to your home workout. Internal springs assist the return phase of each rollout, and the handle adjusts to 3 positions.</p><p><strong>In the box:</strong> Core Trainer = 1 four-wheel ab roller + 1 knee mat. Smart Core Trainer = 1 four-wheel trainer with 6 elbow pads, built-in timer and rep counter, phone holder + 1 knee mat. Couple Set = 2 Core Trainers + 2 mats.</p>",
             "page": ""
           }
         },
@@ -380,7 +380,7 @@
       ],
       "settings": {
         "eyebrow": "The difference",
-        "heading": "Why choose the RELIFE trainer?",
+        "heading": "Why choose a 4-wheel trainer?",
         "text": "How the four-wheel design, forearm support and assisted return compare with the classic ab wheels most people start with.",
         "cols": "4-wheel trainer|Classic ab wheel|Wide dual-wheel",
         "col1_img": "shopify://shop_images/S66c783d425eb4b2e82f50dc109c7bf13d.webp",
@@ -408,7 +408,7 @@
         "sub": "",
         "text": "<p>From the compact frame to the padded forearm rests, it is built to live in your living room and come out whenever you have a few minutes.</p>",
         "image": "shopify://shop_images/KORZIVO_R1_Garage_40s_Square.webp",
-        "tag": "Core training / RELIFE",
+        "tag": "Core training",
         "media_right": false,
         "show_price": false,
         "button_label": "Start your home routine",
@@ -539,7 +539,7 @@
       ],
       "settings": {
         "bg": "white",
-        "eyebrow": "The RELIFE advantage",
+        "eyebrow": "The 4-wheel advantage",
         "heading": "Designed for controlled core work.",
         "accent": "",
         "sub": "Four practical design choices in one compact trainer.",
@@ -709,7 +709,7 @@
         "r4"
       ],
       "settings": {
-        "eyebrow": "RELIFE community",
+        "eyebrow": "Nestlyday community",
         "heading": "Real people. Real routines.",
         "intro": "Reviews from Nestlyday customers who bought this trainer.",
         "speed": 30,
