@@ -1,0 +1,891 @@
+{
+  "sections": {
+    "kz_overrides": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% render 'ns-kz-head' %}<style>\n.ks-cmp-sec,.ks-rv-sec{background:radial-gradient(120% 90% at 50% 0,#17304F 0,#0E1A2B 60%)!important}\n.ks-cmp-sec__art{display:none}\n.ks-cmp-sec .ks__eyebrow,.ks-rv-sec .ks__eyebrow{color:#C8F03C}\n.ks-cmp-sec .ks__h,.ks-rv-sec .ks__h{font-family:'Archivo',sans-serif;font-weight:900}\n.ks-cmp-sec .ks__p,.ks-rv-sec .ks__p{color:#C9D3E1}\n.ks-cmp-sec .ks-cmp__head{background:#13233A!important;border-color:#2A3E5C!important;border-radius:14px 14px 0 0!important}\n.ks-cmp-sec thead .ks-cmp__head.is-us{background:#C8F03C!important;color:#0E1A2B!important;border-color:#C8F03C!important;border-radius:14px 14px 0 0!important}\n.ks-cmp-sec tbody td{background:#13233A!important;border-color:#2A3E5C!important;color:#C9D3E1}\n.ks-cmp-sec tbody td.is-us{background:#1A3326!important;border-left-color:#AFD82A!important;border-right-color:#AFD82A!important;color:#fff}\n.ks-cmp-sec tbody tr:last-child td.is-us{border-bottom-color:#AFD82A!important}\n.ks-cmp-sec .ks-cmp__ic--yes{color:#C8F03C}\n.ks-rv__card{background:#13233A;border-color:#2A3E5C}\n.ks-rv__bar span{background:#C8F03C}.ks-rv__btn:hover{border-color:#C8F03C;color:#C8F03C}\n.ks-cmp-sec .ks__h,.ks-rv-sec .ks__h{font-size:clamp(30px,3.2vw,46px);word-break:normal;overflow-wrap:normal;hyphens:none}\n</style>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "kzstyle": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'ns-kz-head' %}<span id=\"kz-buy\" style=\"position:relative;top:-90px;display:block\"></span><style>\n[id^=\"shopify-section-template\"][id$=\"__main\"]{background:#EEF1F5}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__title h1{font-family:'Archivo',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(34px,4vw,54px);line-height:.98;letter-spacing:-.01em;color:#111827}\n[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects{display:none!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price{display:none}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit{background:#C8F03C!important;border-color:#C8F03C!important;color:#0E1A2B!important;box-shadow:0 10px 24px -12px rgba(110,150,0,.7)!important;border-radius:10px;font-weight:800;font-size:16px;letter-spacing:.04em}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover{background:#AFD82A!important}\n.kz-sub{font-family:'Archivo',sans-serif;font-weight:800;font-size:20px;text-transform:uppercase;color:#111827;margin:-6px 0 10px;line-height:1.15}\n.kz-tag{font-weight:700;font-size:19px;color:#111827;margin:0 0 6px}\n.kz-intro{font-size:14.5px;line-height:1.6;color:#5B6474;margin:0 0 14px}\n.kz-tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0 16px}\n.kz-tiles div{background:#fff;border:1px solid #E1E6ED;border-radius:12px;padding:14px;text-align:center}\n.kz-tiles svg{color:#5E7E12;margin:0 auto 6px;display:block}\n.kz-tiles b{display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:#111827}\n.kz-tiles span{font-size:12.5px;color:#5B6474}\n.kz-pk-h{font-family:'Archivo',sans-serif;font-weight:900;font-size:17px;text-transform:uppercase;color:#111827;margin:6px 0 10px}\n.kzp{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid #DDE3EA;border-radius:14px;padding:14px;margin-bottom:10px;cursor:pointer;position:relative;transition:border-color .15s,background .15s}\n.kzp.is-on{border-color:#86B81E;background:#F6FBE8}\n.kzp__r{flex:0 0 18px;height:18px;border-radius:50%;border:2px solid #9AA3B2}\n.kzp.is-on .kzp__r{border-color:#5E7E12;box-shadow:inset 0 0 0 4px #fff;background:#5E7E12}\n.kzp img{width:76px;height:76px;object-fit:cover;border-radius:10px;flex:0 0 76px}\n.kzp__n{font-family:'Archivo',sans-serif;font-weight:900;font-size:16px;text-transform:uppercase;color:#111827;display:block}\n.kzp__badge{display:inline-block;background:#FFF1D6;color:#9A5B00;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin:2px 0 4px}\n.kzp ul{list-style:none;margin:2px 0 6px;padding:0;font-size:12.5px;color:#374151;line-height:1.5}\n.kzp__p{font-family:'Archivo',sans-serif;font-weight:900;font-size:22px;color:#111827}\n.kzp__p s{font-family:Inter,sans-serif;font-weight:500;font-size:14px;color:#8A93A3;margin-left:6px}\n.kzp__save{display:inline-block;background:#B3262E;color:#fff;font-size:11px;font-weight:800;border-radius:4px;padding:2px 7px;margin-left:6px;vertical-align:middle}\n.kz-trust{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #DDE3EA;margin-top:8px}\n.kz-trust div{display:flex;gap:10px;align-items:flex-start;padding:14px 6px;border-bottom:1px solid #DDE3EA}\n.kz-trust div:nth-child(odd){border-right:1px solid #DDE3EA}\n.kz-trust svg{color:#5E7E12;flex:0 0 auto}\n.kz-trust b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#111827}\n.kz-trust span{font-size:12px;color:#5B6474}\n</style>"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "intro": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"kz-sub\">4 Wide Wheels · 6 Elbow Pads · Auto Rebound</p><p class=\"kz-tag\">A steadier core workout. No gym required.</p><p class=\"kz-intro\">Four wide wheels, six padded elbow rests and built-in rebound springs make each rollout feel controlled and supported, so you can focus on your form.</p>\n<div class=\"kz-tiles\"><div>{% render 'vr-icon', name: 'shield', size: 26 %}<b>Wide 4-wheel base</b><span>Hard to tip over</span></div><div>{% render 'vr-icon', name: 'hand', size: 26 %}<b>6 elbow pads</b><span>Less load on your wrists</span></div><div>{% render 'vr-icon', name: 'return', size: 26 %}<b>Auto rebound</b><span>Steel springs</span></div><div>{% render 'vr-icon', name: 'video', size: 26 %}<b>Phone holder</b><span>Timer or video in view</span></div></div>"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "packages": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"kz-pk-h\">Choose your package</p><div class=\"kzp-wrap\">\n{%- assign kz_sel = product.selected_or_first_available_variant -%}\n{%- for v in product.variants -%}\n{%- assign on = false -%}{%- if v.id == kz_sel.id -%}{%- assign on = true -%}{%- endif -%}\n{%- assign kz_couple = false -%}{%- if v.option1 contains 'Couple' or v.option1 contains '2 ' -%}{%- assign kz_couple = true -%}{%- endif -%}\n<div class=\"kzp{% if on %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" role=\"radio\" tabindex=\"0\" aria-checked=\"{{ on }}\">\n<span class=\"kzp__r\"></span>{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 200 }}\" alt=\"\" width=\"76\" height=\"76\" loading=\"lazy\">{%- endif -%}\n<span><span class=\"kzp__n\">{% if kz_couple %}Couple Set{% else %}4-Wheel Core Trainer{% endif %}</span>\n{%- if kz_couple -%}<span class=\"kzp__badge\">Train together</span>{%- endif -%}\n<ul>{% if kz_couple %}<li>2 × 4-wheel ab rollers</li><li>+ 2 knee mats</li><li>+ Free U.S. shipping</li>{% else %}<li>1 × 4-wheel ab roller, 6 elbow pads</li><li>+ Phone holder · knee mat included</li><li>+ Free U.S. shipping</li>{% endif %}</ul>\n<span class=\"kzp__p\">{{ v.price | money }}{%- if v.compare_at_price > v.price -%}<s>{{ v.compare_at_price | money }}</s><span class=\"kzp__save\">Save {{ v.compare_at_price | minus: v.price | money_without_trailing_zeros }}</span>{%- endif -%}</span></span>\n</div>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.kzp').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false')});}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click();}setTimeout(sync,60);}\ndocument.addEventListener('click',function(e){var k=e.target.closest('.kzp');if(k)pick(k)});document.addEventListener('keydown',function(e){var k=e.target.closest&&e.target.closest('.kzp');if(k&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(k)}});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,60)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();</script>"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "gifts": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"kz-gifts\"><p class=\"kz-gifts__h\"><span>Included with every order</span></p><div class=\"kz-gifts__row\"><div>{% render 'vr-icon', name: 'box', size: 26 %}<b>Knee mat</b><span>In the box</span></div><div>{% render 'vr-icon', name: 'truck', size: 26 %}<b>Free U.S. shipping</b><span>Tracked delivery</span></div><div>{% render 'vr-icon', name: 'return', size: 26 %}<b>30-day returns</b><span>See refund policy</span></div></div></div>\n<style>.kz-gifts{margin:6px 0 12px}.kz-gifts__h{text-align:center;font-family:'Archivo',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;font-size:15px;margin:0 0 10px}.kz-gifts__h span{background:#C8F03C;color:#0E1A2B;padding:3px 12px;border-radius:6px}.kz-gifts__row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.kz-gifts__row div{background:#0F2A1E;border:2px solid #9BD12B;border-radius:12px;padding:12px 6px;text-align:center;color:#fff}.kz-gifts__row svg{color:#C8F03C;margin:0 auto 6px;display:block}.kz-gifts__row b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em}.kz-gifts__row span{font-size:11px;color:#BFD9C6}</style>"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "trust": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"kz-trust\"><div>{% render 'vr-icon', name: 'lock', size: 22 %}<span><b>Secure checkout</b>Encrypted payments</span></div><div>{% render 'vr-icon', name: 'truck', size: 22 %}<span><b>Tracked shipping</b>Free U.S. shipping</span></div><div>{% render 'vr-icon', name: 'chat', size: 22 %}<span><b>Real support</b>We're here to help</span></div><div>{% render 'vr-icon', name: 'return', size: 22 %}<span><b>30-day returns</b>See our refund policy</span></div></div>"
+          }
+        },
+        "t_ship": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & guarantee",
+            "icon": "truck",
+            "content": "<p><strong>Free U.S. shipping</strong> with tracking. Ships from a U.S. warehouse; delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> contact us within 30 days of delivery. See our <a href=\"/policies/refund-policy\">refund policy</a> for the details.</p>"
+          }
+        },
+        "t_box": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What's in the box",
+            "icon": "check_mark",
+            "content": "<p>1 four-wheel ab roller with six padded elbow rests and a phone holder, 1 curved handle (3 positions, snaps on without tools) and 1 knee mat (about 36 x 16 x 0.8 cm). The wheelbase is about 290 mm wide.</p>"
+          }
+        },
+        "t_start": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How to get started",
+            "icon": "question_mark",
+            "content": "<p>Use it on a flat floor with the knee mat. Kneel, rest your forearms on the elbow pads and hold the handle. Brace your core and roll forward a short distance, then let the springs help you guide the return. Start with a few slow reps and build up gradually.</p>"
+          }
+        },
+        "t_safety": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Safety",
+            "icon": "shield",
+            "content": "<p>Stop if you feel pain, especially in your lower back or shoulders. If you have a back, joint or other health condition, are pregnant or recovering from surgery, check with a doctor before using. Keep the range of motion short until you feel in control. Not a toy; keep away from young children.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "kzstyle",
+        "title",
+        "intro",
+        "price",
+        "packages",
+        "variant_picker",
+        "gifts",
+        "buy_buttons",
+        "trust",
+        "t_ship",
+        "t_box",
+        "t_start",
+        "t_safety"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "marquee": {
+      "type": "ns-kz-marquee",
+      "blocks": {
+        "w0": {
+          "type": "item",
+          "settings": {
+            "text": "Four wide wheels"
+          }
+        },
+        "w1": {
+          "type": "item",
+          "settings": {
+            "text": "Six padded elbow rests"
+          }
+        },
+        "w2": {
+          "type": "item",
+          "settings": {
+            "text": "Automatic rebound"
+          }
+        },
+        "w3": {
+          "type": "item",
+          "settings": {
+            "text": "Phone holder"
+          }
+        },
+        "w4": {
+          "type": "item",
+          "settings": {
+            "text": "Knee mat included"
+          }
+        },
+        "w5": {
+          "type": "item",
+          "settings": {
+            "text": "3 handle positions"
+          }
+        }
+      },
+      "block_order": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ],
+      "settings": {
+        "eyebrow": "Built for home workouts",
+        "heading": "Built for",
+        "accent": "real routines.",
+        "sub": "A compact four-wheel trainer for focused core work, wherever you have a few minutes."
+      }
+    },
+    "action": {
+      "type": "ns-kz-vcards",
+      "blocks": {
+        "v0": {
+          "type": "card",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        },
+        "v1": {
+          "type": "card",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        },
+        "v2": {
+          "type": "card",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "v0",
+        "v1",
+        "v2"
+      ],
+      "settings": {
+        "eyebrow": "",
+        "heading": "Where routine becomes habit",
+        "accent": "",
+        "sub": "Build your core one smooth rollout at a time",
+        "swipe": "Swipe to view more"
+      }
+    },
+    "community": {
+      "type": "ns-kz-community",
+      "blocks": {
+        "s1": {
+          "type": "story",
+          "settings": {
+            "show_stars": false,
+            "rating": 5,
+            "icon1": "bolt",
+            "icon2": "trend"
+          }
+        },
+        "s2": {
+          "type": "story",
+          "settings": {
+            "show_stars": false,
+            "rating": 5,
+            "icon1": "bolt",
+            "icon2": "trend"
+          }
+        },
+        "s3": {
+          "type": "story",
+          "settings": {
+            "show_stars": false,
+            "rating": 5,
+            "icon1": "bolt",
+            "icon2": "trend"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "settings": {
+        "eyebrow": "Our fitness community",
+        "heading": "",
+        "sub": "",
+        "btn_label": "",
+        "btn_link": "",
+        "note": ""
+      }
+    },
+    "compare": {
+      "type": "ns-ks-compare",
+      "blocks": {
+        "r0": {
+          "type": "row",
+          "settings": {
+            "label": "Wheels",
+            "values": "4 wide wheels|1 wheel|2 wide wheels"
+          }
+        },
+        "r1": {
+          "type": "row",
+          "settings": {
+            "label": "Padded elbow rests",
+            "values": "y:6 pads|n:|n:"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "label": "Automatic rebound",
+            "values": "y:|n:|w:Some models"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "label": "Phone holder",
+            "values": "y:|n:|n:"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "label": "Adjustable handle",
+            "values": "y:3 positions|n:|n:"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "label": "Knee mat included",
+            "values": "y:|w:Sometimes|w:Sometimes"
+          }
+        }
+      },
+      "block_order": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "settings": {
+        "eyebrow": "The difference",
+        "heading": "Why choose a 4-wheel trainer?",
+        "text": "How four wide wheels, six elbow pads and automatic rebound compare with the classic ab wheels most people start with.",
+        "cols": "4-wheel trainer|Classic ab wheel|Wide dual-wheel",
+        "col1_img": "shopify://shop_images/S66c783d425eb4b2e82f50dc109c7bf13d.webp",
+        "col2_img": "shopify://shop_images/abr-cmp-classic.jpg",
+        "col3_img": "shopify://shop_images/abr-cmp-dual.jpg",
+        "note": "Comparison with typical ab wheels; features vary by model."
+      }
+    },
+    "bar": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% render 'ns-kz-head' %}<div class=\"kz kz--navy\" style=\"padding:0 0 64px\"><div class=\"kz__wrap\"><div class=\"kz-bar\" style=\"margin-top:0\"><div><p class=\"kz-bar__eb\">Support your everyday training</p><p class=\"kz-bar__h\">Control starts at your core.</p><p class=\"kz-bar__p\">4-Wheel Ab Roller · <b>{{ product.selected_or_first_available_variant.price | money }}</b> · knee mat included</p></div><a class=\"kz-btn\" href=\"#kz-buy\">Get yours</a></div></div></div>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "inaction": {
+      "type": "ns-kz-split",
+      "settings": {
+        "bg": "white",
+        "eyebrow": "See it in action",
+        "heading": "Train at home.",
+        "accent": "Build your rhythm.",
+        "sub": "",
+        "text": "<p>A compact frame, six padded elbow rests and a phone holder for your timer. It lives in your living room and comes out whenever you have a few minutes.</p>",
+        "image": "shopify://shop_images/KORZIVO_R1_Garage_40s_Square.webp",
+        "tag": "Core training",
+        "media_right": false,
+        "show_price": false,
+        "button_label": "Start your home routine",
+        "button_link": "#kz-buy",
+        "small": ""
+      }
+    },
+    "problems": {
+      "type": "ns-kz-cards",
+      "blocks": {
+        "p0": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/abr-wobble.png",
+            "icon": "shield",
+            "label": "",
+            "title": "More focus on balance than your core?",
+            "text": "A single ab wheel wobbles side to side, so getting started can feel harder than it should.",
+            "label2": "Our approach",
+            "title2": "Four wide wheels. A guided return.",
+            "text2": "A 290 mm wide, four-wheel base and built-in rebound springs keep each rollout steady while you control the pace."
+          }
+        },
+        "p1": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/abr-wrists.png",
+            "icon": "hand",
+            "label": "",
+            "title": "Wrists doing all the work?",
+            "text": "Planks and hand-held rollers put a lot of load on your hands and wrists.",
+            "label2": "Our approach",
+            "title2": "Six pads for your elbows.",
+            "text2": "Thick foam elbow rests, three on each side, let your forearms share the load with your hands."
+          }
+        },
+        "p2": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/abr-busy.png",
+            "icon": "clock",
+            "label": "",
+            "title": "Good intentions. A packed schedule.",
+            "text": "A trip to the gym can turn a short workout into an hour.",
+            "label2": "Our approach",
+            "title2": "Bring the setup closer to home.",
+            "text2": "No assembly tools, any flat floor, ready in your living room whenever you are."
+          }
+        }
+      },
+      "block_order": [
+        "p0",
+        "p1",
+        "p2"
+      ],
+      "settings": {
+        "bg": "grey",
+        "eyebrow": "Sound familiar?",
+        "heading": "You want to train.",
+        "accent": "The setup gets in the way.",
+        "sub": "A core routine should fit your starting point, your space and your day.",
+        "columns": "3",
+        "show_numbers": true,
+        "note": "Less time working around your setup. More room for a steady routine."
+      }
+    },
+    "advantage": {
+      "type": "ns-kz-cards",
+      "blocks": {
+        "a0": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/relife-r1-product-07.jpg",
+            "icon": "",
+            "label": "Four wide wheels",
+            "title": "A wider base. More stability.",
+            "text": "Four wheels on a 290 mm wide wheelbase are far less likely to tip sideways than a classic ab wheel, so you can focus on the movement.",
+            "label2": "",
+            "title2": "",
+            "text2": ""
+          }
+        },
+        "a1": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/relife_AB_Roller_Product_Size.jpg",
+            "icon": "",
+            "label": "Six padded elbow rests",
+            "title": "Support where it matters.",
+            "text": "Thick soft foam pads, three on each side, give your forearms a comfortable place to rest alongside the handle.",
+            "label2": "",
+            "title2": "",
+            "text2": ""
+          }
+        },
+        "a2": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/relife-r1-product-02.jpg",
+            "icon": "",
+            "label": "Automatic rebound",
+            "title": "Roll out. Spring back.",
+            "text": "Stainless steel springs inside the wheels help guide you back to the start. You stay in charge of the range and the pace.",
+            "label2": "",
+            "title2": "",
+            "text2": ""
+          }
+        },
+        "a3": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/relife-r1-product-08.jpg",
+            "icon": "",
+            "label": "Phone holder + 3-position handle",
+            "title": "Set it up your way.",
+            "text": "Keep a timer or workout video in view, and snap the curved handle into one of three positions to suit your arm length.",
+            "label2": "",
+            "title2": "",
+            "text2": ""
+          }
+        }
+      },
+      "block_order": [
+        "a0",
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "settings": {
+        "bg": "white",
+        "eyebrow": "The 4-wheel advantage",
+        "heading": "Designed for controlled core work.",
+        "accent": "",
+        "sub": "Four practical design choices in one compact trainer.",
+        "columns": "2",
+        "show_numbers": false,
+        "note": ""
+      }
+    },
+    "steps": {
+      "type": "ns-kz-steps",
+      "blocks": {
+        "s0": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/relife-r1-how-to-step-1.jpg",
+            "title": "Set your foundation.",
+            "text": "Kneel on the mat, rest your forearms on the elbow pads and hold the handle."
+          }
+        },
+        "s1": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/relife-r1-how-to-step-2.jpg",
+            "title": "Brace. Then roll.",
+            "text": "Keep your core tight and roll forward a short distance under control."
+          }
+        },
+        "s2": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/relife-r1-how-to-step-3.jpg",
+            "title": "Let it spring back.",
+            "text": "The rebound springs help guide the return. Reset and repeat at your own pace."
+          }
+        }
+      },
+      "block_order": [
+        "s0",
+        "s1",
+        "s2"
+      ],
+      "settings": {
+        "eyebrow": "Your first session",
+        "heading": "Get started in",
+        "accent": "3 simple steps.",
+        "sub": "Start small, stay controlled, and let consistency do the rest."
+      }
+    },
+    "target": {
+      "type": "ns-kz-target",
+      "blocks": {
+        "t0": {
+          "type": "area",
+          "settings": {
+            "area": "upper",
+            "label": "Upper abs"
+          }
+        },
+        "t1": {
+          "type": "area",
+          "settings": {
+            "area": "mid",
+            "label": "Mid abs"
+          }
+        },
+        "t2": {
+          "type": "area",
+          "settings": {
+            "area": "lower",
+            "label": "Lower abs"
+          }
+        },
+        "t3": {
+          "type": "area",
+          "settings": {
+            "area": "obliques",
+            "label": "Obliques"
+          }
+        }
+      },
+      "block_order": [
+        "t0",
+        "t1",
+        "t2",
+        "t3"
+      ],
+      "settings": {
+        "heading": "Target the",
+        "accent": "core",
+        "sub": "Kneeling rollouts work the muscles along the front and sides of your midsection."
+      }
+    },
+    "reviews_flow": {
+      "type": "ns-kz-flow",
+      "blocks": {
+        "r1": {
+          "type": "review",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        },
+        "r2": {
+          "type": "review",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        },
+        "r3": {
+          "type": "review",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        },
+        "r4": {
+          "type": "review",
+          "settings": {
+            "show_stars": false,
+            "rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "settings": {
+        "eyebrow": "Nestlyday community",
+        "heading": "Real people. Real routines.",
+        "intro": "Reviews from Nestlyday customers who bought this trainer.",
+        "speed": 30,
+        "swipe": "Swipe to see more"
+      }
+    },
+    "jdgm": {
+      "type": "apps",
+      "blocks": {
+        "jdgm_widget": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "no_reviews",
+            "max_width": 1100,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "jdgm_widget"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "strip": {
+      "type": "ns-kz-strip",
+      "blocks": {
+        "s0": {
+          "type": "item",
+          "settings": {
+            "icon": "lock",
+            "title": "Secure checkout",
+            "text": "Encrypted payments"
+          }
+        },
+        "s1": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free U.S. shipping",
+            "text": "Track your order"
+          }
+        },
+        "s2": {
+          "type": "item",
+          "settings": {
+            "icon": "chat",
+            "title": "Dedicated support",
+            "text": "We're here to help"
+          }
+        },
+        "s3": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "Terms apply"
+          }
+        }
+      },
+      "block_order": [
+        "s0",
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "settings": {}
+    },
+    "guarantee": {
+      "type": "ns-kz-guarantee",
+      "blocks": {
+        "g0": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "Contact us within 30 days of delivery. See our refund policy for the details."
+          }
+        },
+        "g1": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free U.S. shipping",
+            "text": "Free standard shipping with tracking, from a U.S. warehouse."
+          }
+        },
+        "g2": {
+          "type": "item",
+          "settings": {
+            "icon": "lock",
+            "title": "Secure payment",
+            "text": "Checkout is processed securely by Shopify and the payment providers shown at checkout."
+          }
+        },
+        "g3": {
+          "type": "item",
+          "settings": {
+            "icon": "chat",
+            "title": "Real human support",
+            "text": "Questions about your order or how to use it? Email us and a person replies."
+          }
+        },
+        "g4": {
+          "type": "item",
+          "settings": {
+            "icon": "box",
+            "title": "Knee mat included",
+            "text": "Every trainer comes with its own knee mat for a more comfortable kneeling position."
+          }
+        },
+        "g5": {
+          "type": "item",
+          "settings": {
+            "icon": "shield",
+            "title": "Clear safety guidance",
+            "text": "Simple start-up steps and safety notes, so you can begin at your own pace."
+          }
+        }
+      },
+      "block_order": [
+        "g0",
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5"
+      ],
+      "settings": {
+        "eyebrow": "",
+        "heading": "We stand behind",
+        "accent": "every rep.",
+        "sub": "",
+        "badge_top": "30-DAY",
+        "badge_mid": "RETURNS",
+        "badge_bottom": "POLICY"
+      }
+    },
+    "faq": {
+      "type": "ns-kz-faq",
+      "blocks": {
+        "q0": {
+          "type": "qa",
+          "settings": {
+            "q": "What is this trainer?",
+            "a": "<p>A four-wheel ab roller with six padded elbow rests, built-in rebound springs, a 3-position curved handle and a phone holder. A knee mat is included.</p>"
+          }
+        },
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "q": "How does the automatic rebound work?",
+            "a": "<p>Stainless steel springs inside the wheels store energy as you roll forward and help pull the roller back as you return. You still control the speed and how far you roll.</p>"
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "q": "Can beginners use it?",
+            "a": "<p>Yes. The wide four-wheel base is steadier than a classic ab wheel. Start from your knees with a short range of motion and a few slow reps, then build up gradually. Stop if you feel pain.</p>"
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "q": "Does it need assembly or tools?",
+            "a": "<p>No tools needed. The curved handle snaps into place and adjusts to 3 positions.</p>"
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "q": "What floors can I use it on?",
+            "a": "<p>Any flat surface: wood, tile, concrete or marble. Use the knee mat for comfort.</p>"
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "q": "Is it only for abs?",
+            "a": "<p>Rollouts mainly train your core, and your shoulders, arms and back work to stabilize you.</p>"
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "q": "Does it need an app or batteries?",
+            "a": "<p>No. It is fully mechanical. The phone holder simply keeps your own phone in view for a timer or video.</p>"
+          }
+        },
+        "q7": {
+          "type": "qa",
+          "settings": {
+            "q": "Will it give me visible abs?",
+            "a": "<p>No piece of equipment can promise that. Visible results depend on your overall routine, nutrition, sleep and starting point.</p>"
+          }
+        },
+        "q8": {
+          "type": "qa",
+          "settings": {
+            "q": "Who should check with a doctor first?",
+            "a": "<p>Anyone with back, shoulder, wrist or joint problems, people who are pregnant or recovering from surgery, or anyone unsure whether core exercise is right for them.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q0",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7",
+        "q8"
+      ],
+      "settings": {
+        "eyebrow": "FAQ",
+        "heading": "Questions?",
+        "accent": "Start here.",
+        "sub": "Know your equipment. Build your routine.",
+        "contact_label": "Contact Nestlyday",
+        "contact_link": ""
+      }
+    },
+    "final": {
+      "type": "ns-kz-split",
+      "settings": {
+        "bg": "navy",
+        "eyebrow": "Train your way",
+        "heading": "Your next rep",
+        "accent": "starts at home.",
+        "sub": "",
+        "text": "<p>Kneel on the mat, rest your elbows on the pads and let the springs guide each return. Make core training part of your everyday routine.</p>",
+        "image": "shopify://shop_images/relife-r1-core-rollout-square-512.gif",
+        "tag": "Kneeling rollout",
+        "media_right": true,
+        "show_price": true,
+        "button_label": "Choose your package",
+        "button_link": "#kz-buy",
+        "small": "Choose your package and review shipping details before checkout."
+      }
+    },
+    "sticky": {
+      "type": "vr-sticky-atc",
+      "settings": {
+        "enable": true,
+        "label": "Add to cart"
+      }
+    }
+  },
+  "order": [
+    "kz_overrides",
+    "main",
+    "marquee",
+    "action",
+    "community",
+    "compare",
+    "bar",
+    "inaction",
+    "problems",
+    "advantage",
+    "steps",
+    "target",
+    "reviews_flow",
+    "jdgm",
+    "strip",
+    "guarantee",
+    "faq",
+    "final",
+    "sticky"
+  ]
+}
