@@ -34,7 +34,7 @@
         "intro": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<p class=\"kz-sub\">4-Wheel Auto Rebound · Forearm Support</p><p class=\"kz-tag\">A steadier core workout. No gym required.</p><p class=\"kz-intro\">Four wide wheels, padded forearm rests and a spring-assisted return make each rollout feel more supported, so you can focus on control.</p>\n<div class=\"kz-tiles\"><div>{% render 'vr-icon', name: 'shield', size: 26 %}<b>Steadier base</b><span>Four-wheel stability</span></div><div>{% render 'vr-icon', name: 'hand', size: 26 %}<b>Forearm support</b><span>Less load on your wrists</span></div><div>{% render 'vr-icon', name: 'return', size: 26 %}<b>Spring return</b><span>Guided rollback</span></div><div>{% render 'vr-icon', name: 'clock', size: 26 %}<b>Short sessions</b><span>Fits a busy day</span></div></div>"
+            "custom_liquid": "<p class=\"kz-sub\">4-Wheel Auto Rebound · Elbow Support</p><p class=\"kz-tag\">A steadier core workout. No gym required.</p><p class=\"kz-intro\">Four wide wheels, padded elbow rests and a spring-assisted return make each rollout feel more supported, so you can focus on control.</p>\n<div class=\"kz-tiles\"><div>{% render 'vr-icon', name: 'shield', size: 26 %}<b>Steadier base</b><span>Four-wheel stability</span></div><div>{% render 'vr-icon', name: 'hand', size: 26 %}<b>Elbow support</b><span>Less load on your wrists</span></div><div>{% render 'vr-icon', name: 'return', size: 26 %}<b>Spring return</b><span>Guided rollback</span></div><div>{% render 'vr-icon', name: 'clock', size: 26 %}<b>Short sessions</b><span>Fits a busy day</span></div></div>"
           }
         },
         "price": {
@@ -44,7 +44,7 @@
         "packages": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<p class=\"kz-pk-h\">Choose your package</p><div class=\"kzp-wrap\">\n{%- assign kz_sel = product.selected_or_first_available_variant -%}\n{%- for v in product.variants -%}\n{%- liquid\n  assign kz_kind = 'core'\n  if v.option1 contains 'Smart'\n    assign kz_kind = 'smart'\n  elsif v.option1 contains 'Couple'\n    assign kz_kind = 'couple'\n  endif\n  assign on = false\n  if v.id == kz_sel.id\n    assign on = true\n  endif\n-%}\n<div class=\"kzp{% if on %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" role=\"radio\" tabindex=\"0\" aria-checked=\"{{ on }}\">\n<span class=\"kzp__r\"></span>{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 200 }}\" alt=\"\" width=\"76\" height=\"76\" loading=\"lazy\">{%- endif -%}\n<span><span class=\"kzp__n\">{% case kz_kind %}{% when 'smart' %}Smart Core Trainer{% when 'couple' %}Couple Set{% else %}Core Trainer{% endcase %}</span>\n{%- if kz_kind == 'smart' -%}<span class=\"kzp__badge\">New · Timer &amp; counter</span>{%- elsif kz_kind == 'couple' -%}<span class=\"kzp__badge\">Train together</span>{%- endif -%}\n<ul>{% case kz_kind %}{% when 'smart' %}<li>1 × 4-wheel trainer, 6 elbow pads</li><li>+ Timer &amp; rep counter, phone holder</li><li>+ Knee mat · Free U.S. shipping</li>{% when 'couple' %}<li>2 × 2-in-1 Ab Rollers</li><li>+ 2 knee mats</li><li>+ Free U.S. shipping</li>{% else %}<li>1 × 2-in-1 Ab Roller</li><li>+ Knee mat included</li><li>+ Free U.S. shipping</li>{% endcase %}</ul>\n<span class=\"kzp__p\">{{ v.price | money }}{%- if v.compare_at_price > v.price -%}<s>{{ v.compare_at_price | money }}</s><span class=\"kzp__save\">Save {{ v.compare_at_price | minus: v.price | money_without_trailing_zeros }}</span>{%- endif -%}</span></span>\n</div>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.kzp').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false')});}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click();}setTimeout(sync,60);}\ndocument.addEventListener('click',function(e){var k=e.target.closest('.kzp');if(k)pick(k)});document.addEventListener('keydown',function(e){var k=e.target.closest&&e.target.closest('.kzp');if(k&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(k)}});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,60)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();</script>"
+            "custom_liquid": "<p class=\"kz-pk-h\">Choose your package</p><div class=\"kzp-wrap\">\n{%- assign kz_sel = product.selected_or_first_available_variant -%}\n{%- for v in product.variants -%}\n{%- liquid\n  assign kz_kind = 'six'\n  if v.option1 contains 'Couple'\n    assign kz_kind = 'couple'\n  elsif v.option1 contains 'Classic'\n    assign kz_kind = 'classic'\n  endif\n  assign on = false\n  if v.id == kz_sel.id\n    assign on = true\n  endif\n-%}\n<div class=\"kzp{% if on %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" role=\"radio\" tabindex=\"0\" aria-checked=\"{{ on }}\">\n<span class=\"kzp__r\"></span>{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 200 }}\" alt=\"\" width=\"76\" height=\"76\" loading=\"lazy\">{%- endif -%}\n<span><span class=\"kzp__n\">{% case kz_kind %}{% when 'couple' %}Couple Set{% when 'classic' %}Classic Core Trainer{% else %}6-Pad Core Trainer{% endcase %}</span>\n{%- if kz_kind == 'six' -%}<span class=\"kzp__badge\">New · Ships from the U.S.</span>{%- elsif kz_kind == 'couple' -%}<span class=\"kzp__badge\">Train together</span>{%- endif -%}\n<ul>{% case kz_kind %}{% when 'couple' %}<li>2 × 6-Pad Core Trainers</li><li>+ 2 knee mats</li><li>+ Free U.S. shipping</li>{% when 'classic' %}<li>1 × 4-wheel trainer, 2 forearm rests</li><li>+ Knee mat included</li><li>+ Free U.S. shipping</li>{% else %}<li>1 × 4-wheel trainer, 6 elbow pads</li><li>+ Phone holder · knee mat included</li><li>+ Free U.S. shipping</li>{% endcase %}</ul>\n<span class=\"kzp__p\">{{ v.price | money }}{%- if v.compare_at_price > v.price -%}<s>{{ v.compare_at_price | money }}</s><span class=\"kzp__save\">Save {{ v.compare_at_price | minus: v.price | money_without_trailing_zeros }}</span>{%- endif -%}</span></span>\n</div>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.kzp').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false')});}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click();}setTimeout(sync,60);}\ndocument.addEventListener('click',function(e){var k=e.target.closest('.kzp');if(k)pick(k)});document.addEventListener('keydown',function(e){var k=e.target.closest&&e.target.closest('.kzp');if(k&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(k)}});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,60)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();</script>"
           }
         },
         "variant_picker": {
@@ -87,7 +87,7 @@
           "settings": {
             "heading": "Designed around controlled core work",
             "icon": "check_mark",
-            "content": "<p>A broad four-wheel base, padded forearm rests and a built-in phone rest bring practical details to your home workout. Internal springs assist the return phase of each rollout, and the handle adjusts to 3 positions.</p><p><strong>In the box:</strong> Core Trainer = 1 four-wheel ab roller + 1 knee mat. Smart Core Trainer = 1 four-wheel trainer with 6 elbow pads, built-in timer and rep counter, phone holder + 1 knee mat. Couple Set = 2 Core Trainers + 2 mats.</p>",
+            "content": "<p>Four wheels, padded elbow rests and a phone holder bring practical details to your home workout. Built-in springs assist the return phase of each rollout, and the handle adjusts to 3 positions.</p><p><strong>In the box:</strong></p><ul><li><strong>6-Pad Core Trainer:</strong> 1 four-wheel trainer with six thick foam elbow pads, phone holder and snap-on curved handle + 1 knee mat (about 36 x 16 x 0.8 cm).</li><li><strong>Classic Core Trainer:</strong> 1 four-wheel trainer with two padded forearm rests and phone rest + 1 knee mat.</li><li><strong>Couple Set:</strong> 2 × 6-Pad Core Trainers + 2 knee mats.</li></ul>",
             "page": ""
           }
         },
@@ -96,7 +96,7 @@
           "settings": {
             "heading": "How to get started",
             "icon": "question_mark",
-            "content": "<p>Use it on a flat, non-slip surface with the knee mat. Kneel, rest your forearms on the pads and hold the handle. Brace your core and roll forward a short distance, then guide the return. Start with a few slow reps and build up over time.</p>",
+            "content": "<p>Use it on a flat, non-slip surface with the knee mat. Kneel, rest your forearms on the elbow pads and hold the handle. Brace your core and roll forward a short distance, then guide the return. Start with a few slow reps and build up over time.</p>",
             "page": ""
           }
         },
@@ -153,19 +153,19 @@
         "w1": {
           "type": "item",
           "settings": {
-            "text": "Forearm support"
+            "text": "Padded elbow rests"
           }
         },
         "w2": {
           "type": "item",
           "settings": {
-            "text": "Spring-assisted return"
+            "text": "Automatic rebound"
           }
         },
         "w3": {
           "type": "item",
           "settings": {
-            "text": "Built-in phone rest"
+            "text": "Phone holder"
           }
         },
         "w4": {
@@ -331,35 +331,35 @@
           "type": "row",
           "settings": {
             "label": "Wheel design",
-            "values": "4 wheels|2 wheels|2 wide wheels"
+            "values": "4 wheels|1 wheel|2 wide wheels"
           }
         },
         "r1": {
           "type": "row",
           "settings": {
-            "label": "Padded forearm rests",
+            "label": "Padded elbow rests",
             "values": "y:|n:|n:"
           }
         },
         "r2": {
           "type": "row",
           "settings": {
-            "label": "Spring-assisted return",
+            "label": "Automatic rebound",
             "values": "y:|n:|w:Some models"
           }
         },
         "r3": {
           "type": "row",
           "settings": {
-            "label": "Built-in phone rest",
+            "label": "Phone holder",
             "values": "y:|n:|n:"
           }
         },
         "r4": {
           "type": "row",
           "settings": {
-            "label": "Handle grip",
-            "values": "y:|y:|y:"
+            "label": "Adjustable handle",
+            "values": "y:3 positions|n:|n:"
           }
         },
         "r5": {
@@ -381,7 +381,7 @@
       "settings": {
         "eyebrow": "The difference",
         "heading": "Why choose a 4-wheel trainer?",
-        "text": "How the four-wheel design, forearm support and assisted return compare with the classic ab wheels most people start with.",
+        "text": "How four wheels, padded elbow rests and automatic rebound compare with the classic ab wheels most people start with.",
         "cols": "4-wheel trainer|Classic ab wheel|Wide dual-wheel",
         "col1_img": "shopify://shop_images/S66c783d425eb4b2e82f50dc109c7bf13d.webp",
         "col2_img": "shopify://shop_images/abr-cmp-classic.jpg",
@@ -392,7 +392,7 @@
     "bar": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "{% render 'ns-kz-head' %}<div class=\"kz kz--navy\" style=\"padding:0 0 64px\"><div class=\"kz__wrap\"><div class=\"kz-bar\" style=\"margin-top:0\"><div><p class=\"kz-bar__eb\">Support your everyday training</p><p class=\"kz-bar__h\">Control starts at your core.</p><p class=\"kz-bar__p\">2-in-1 Ab Roller · <b>{{ product.selected_or_first_available_variant.price | money }}</b> · knee mat included</p></div><a class=\"kz-btn\" href=\"#kz-buy\">Get yours</a></div></div></div>",
+        "custom_liquid": "{% render 'ns-kz-head' %}<div class=\"kz kz--navy\" style=\"padding:0 0 64px\"><div class=\"kz__wrap\"><div class=\"kz-bar\" style=\"margin-top:0\"><div><p class=\"kz-bar__eb\">Support your everyday training</p><p class=\"kz-bar__h\">Control starts at your core.</p><p class=\"kz-bar__p\">4-Wheel Ab Roller · <b>{{ product.selected_or_first_available_variant.price | money }}</b> · knee mat included</p></div><a class=\"kz-btn\" href=\"#kz-buy\">Get yours</a></div></div></div>",
         "color_scheme": "scheme-1",
         "padding_top": 0,
         "padding_bottom": 0
@@ -406,7 +406,7 @@
         "heading": "Train at home.",
         "accent": "Build your rhythm.",
         "sub": "",
-        "text": "<p>From the compact frame to the padded forearm rests, it is built to live in your living room and come out whenever you have a few minutes.</p>",
+        "text": "<p>From the compact four-wheel frame to the padded elbow rests and phone holder, it is built to live in your living room and come out whenever you have a few minutes.</p>",
         "image": "shopify://shop_images/KORZIVO_R1_Garage_40s_Square.webp",
         "tag": "Core training",
         "media_right": false,
@@ -426,7 +426,7 @@
             "icon": "shield",
             "label": "",
             "title": "More focus on balance than your core?",
-            "text": "If a classic ab wheel wobbles, getting started can feel harder than it should.",
+            "text": "If a classic one-wheel ab roller wobbles, getting started can feel harder than it should.",
             "label2": "Our approach",
             "title2": "A broader base. A supported return.",
             "text2": "Four wheels and a spring-assisted return help keep each rollout steady while you control the pace."
@@ -442,7 +442,7 @@
             "text": "Planks and hand-held rollers put a lot of load on your hands and wrists.",
             "label2": "Our approach",
             "title2": "Give your forearms a place to rest.",
-            "text2": "Padded forearm pads add a second point of contact alongside the handle."
+            "text2": "Padded elbow rests add a second point of contact alongside the handle."
           }
         },
         "p2": {
@@ -496,9 +496,9 @@
           "settings": {
             "image": "shopify://shop_images/relife_AB_Roller_Product_Size.jpg",
             "icon": "",
-            "label": "Padded forearm contact",
+            "label": "Padded elbow rests",
             "title": "Support where it matters.",
-            "text": "Cushioned forearm rests give you a second contact point next to the handle, for a more supported position.",
+            "text": "Cushioned elbow rests give your forearms a second contact point next to the handle, for a more supported position. The 6-Pad model has three thick foam pads on each side.",
             "label2": "",
             "title2": "",
             "text2": ""
@@ -509,7 +509,7 @@
           "settings": {
             "image": "shopify://shop_images/relife-r1-product-02.jpg",
             "icon": "",
-            "label": "Spring-assisted return",
+            "label": "Automatic rebound",
             "title": "Roll out. Guide the return.",
             "text": "Built-in steel springs assist the way back. You stay in charge of the range and the pace.",
             "label2": "",
@@ -522,9 +522,9 @@
           "settings": {
             "image": "shopify://shop_images/relife-r1-product-08.jpg",
             "icon": "",
-            "label": "Smarter home setup",
+            "label": "Phone holder",
             "title": "Keep your timer in sight.",
-            "text": "The built-in phone rest keeps a timer or a workout video in view while you train.",
+            "text": "The phone holder keeps a timer or a workout video in view while you train.",
             "label2": "",
             "title2": "",
             "text2": ""
@@ -556,7 +556,7 @@
           "settings": {
             "image": "shopify://shop_images/relife-r1-how-to-step-1.jpg",
             "title": "Set your foundation.",
-            "text": "Kneel on the mat, rest your forearms on the pads and hold the handle."
+            "text": "Kneel on the mat, rest your forearms on the elbow pads and hold the handle."
           }
         },
         "s1": {
@@ -571,8 +571,8 @@
           "type": "step",
           "settings": {
             "image": "shopify://shop_images/relife-r1-how-to-step-3.jpg",
-            "title": "Guide the return.",
-            "text": "Let the spring assist as you roll back. Reset and repeat at your own pace."
+            "title": "Let it spring back.",
+            "text": "The rebound springs help guide the return. Reset and repeat at your own pace."
           }
         }
       },
@@ -857,13 +857,13 @@
           "type": "qa",
           "settings": {
             "q": "What is this trainer?",
-            "a": "<p>A four-wheel ab roller with padded forearm rests, a spring-assisted return, an adjustable handle and a built-in phone rest. A knee mat is included.</p>"
+            "a": "<p>A four-wheel ab roller with padded elbow rests, automatic spring rebound, an adjustable handle and a phone holder. A knee mat is included.</p>"
           }
         },
         "q1": {
           "type": "qa",
           "settings": {
-            "q": "How does the spring-assisted return work?",
+            "q": "How does the automatic rebound work?",
             "a": "<p>Steel springs inside the wheel housing help pull the roller back as you return to the start. You still control the speed and how far you roll.</p>"
           }
         },
@@ -885,7 +885,7 @@
           "type": "qa",
           "settings": {
             "q": "Does it need an app or batteries?",
-            "a": "<p>No. It is fully mechanical. The phone rest simply holds your own phone if you want a timer or video in view.</p>"
+            "a": "<p>No. It is fully mechanical. The phone holder simply keeps your own phone in view if you want a timer or video.</p>"
           }
         },
         "q5": {
@@ -901,12 +901,28 @@
             "q": "Who should check with a doctor first?",
             "a": "<p>Anyone with back, shoulder, wrist or joint problems, people who are pregnant or recovering from surgery, or anyone unsure whether core exercise is right for them.</p>"
           }
+        },
+        "q7": {
+          "type": "qa",
+          "settings": {
+            "q": "What's the difference between the 6-Pad and Classic models?",
+            "a": "<p>Both are four-wheel trainers with automatic rebound, a phone holder, a 3-position handle and a knee mat. The <strong>6-Pad Core Trainer</strong> has wide wheels on a 290 mm wheelbase and six thick foam elbow pads, three on each side, and ships from a U.S. warehouse. The <strong>Classic Core Trainer</strong> has two padded forearm rests.</p>"
+          }
+        },
+        "q8": {
+          "type": "qa",
+          "settings": {
+            "q": "Does it need assembly or tools?",
+            "a": "<p>No tools needed. The curved handle snaps into place and adjusts to 3 positions. Use it on any flat floor: wood, tile, concrete or marble.</p>"
+          }
         }
       },
       "block_order": [
         "q0",
+        "q7",
         "q1",
         "q2",
+        "q8",
         "q3",
         "q4",
         "q5",
