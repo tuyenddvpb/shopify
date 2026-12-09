@@ -16,19 +16,140 @@
         "end": "2026-12-24T23:59:00-05:00"
       }
     },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "clstyle": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'ns-cl-head' %}<span id=\"cl-buy\" style=\"position:relative;top:-90px;display:block\"></span><style>\n[id^=\"shopify-section-template\"][id$=\"__main\"]{background:#fff}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__info-container{font-family:Inter,system-ui,sans-serif}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__title h1{font-family:'Archivo',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(32px,3.6vw,48px);line-height:.95;letter-spacing:-.015em;color:#0B0B0F}\n[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects{display:none!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price .badge{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--sale,[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--regular{font-family:'Archivo',sans-serif;font-weight:900;font-size:34px;color:#0B0B0F}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale s.price-item--regular,[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale .price-item--regular{font-family:Inter,sans-serif;font-weight:500;font-size:20px;color:#9A9CA8}[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:10px}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit{background:#FF3E8E!important;border-color:#FF3E8E!important;color:#fff!important;border-radius:999px!important;font-family:'Archivo',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:.04em;font-size:18px;min-height:58px;box-shadow:0 14px 30px -14px rgba(224,31,114,.8)!important}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover{background:#E01F72!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit::after{display:none}\n</style>"
+          }
+        },
+        "chips": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"cl-chips\"><span>Low impact</span><span>Folds flat</span><span>300 lb capacity</span><span>No plug needed</span><span>Beginner friendly</span></div>"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "sub": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"cl-sub\">The full-body climber that folds flat.</p>\n<div class=\"cl-pills\"><div><b>Adjustable</b><span>Resistance knob</span></div><div><b>300 LB</b><span>Steel frame</span></div><div><b>Low impact</b><span>No jumping</span></div></div>"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "save": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n{%- if v.compare_at_price > v.price -%}<div class=\"cl-save\"><span class=\"cl-save__b\">Save {{ v.compare_at_price | minus: v.price | money_without_trailing_zeros }}</span></div>{%- endif -%}\n<div class=\"cl-sale\" data-cl-hide hidden><span class=\"cl-sale__t\">Holiday sale ends in</span>{% render 'ns-cl-timer', end: '2026-12-24T23:59:00-05:00', pink: true %}</div>"
+          }
+        },
+        "swatches": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"cl-lbl\">Choose your color <span data-cl-cname>{{ product.selected_or_first_available_variant.option1 }}</span></p>\n<div class=\"cl-sw\" role=\"radiogroup\" aria-label=\"Color\">\n{%- for v in product.variants -%}\n<button type=\"button\" class=\"cl-sw__o{% if v.id == product.selected_or_first_available_variant.id %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" role=\"radio\" aria-checked=\"{% if v.id == product.selected_or_first_available_variant.id %}true{% else %}false{% endif %}\">\n{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 160 }}\" alt=\"\" width=\"58\" height=\"58\" loading=\"lazy\">{%- endif -%}\n<span><b>{{ v.option1 }}</b><small>{%- case v.option1 -%}{%- when 'Onyx' -%}Black frame{%- when 'Pearl' -%}White frame{%- endcase -%}{%- unless v.available -%} · Sold out{%- endunless -%}</small></span></button>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.cl-sw__o').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false')});var n=document.querySelector('[data-cl-cname]');if(n)n.textContent=c.value}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click()}setTimeout(sync,60)}\ndocument.addEventListener('click',function(e){var k=e.target.closest('.cl-sw__o');if(k)pick(k)});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,80)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync)})();</script>"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "get": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n<div class=\"cl-get\"><div class=\"cl-get__h\">Here's everything you get</div>\n<div class=\"cl-get__r\"><span>StepUp Climber</span><span>{%- if v.compare_at_price > v.price -%}<s>{{ v.compare_at_price | money }}</s>{%- endif -%}{{ v.price | money }}</span></div>\n<div class=\"cl-get__r\"><span>Built-in LCD monitor</span><span class=\"free\">Included</span></div>\n<div class=\"cl-get__r\"><span>U.S. shipping</span><span class=\"free\">FREE</span></div>\n<div class=\"cl-get__r\"><span>1-year manufacturer warranty</span><span class=\"free\">Included</span></div>\n{%- if v.compare_at_price > v.price -%}<div class=\"cl-get__tot\"><b>You save today</b><span>{{ v.compare_at_price | minus: v.price | money }}</span></div>{%- endif -%}\n</div>"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "trust": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"cl-trust\"><div>{% render 'vr-icon', name: 'shield', size: 24 %}<b>1-year warranty</b>Manufacturer-backed</div><div>{% render 'vr-icon', name: 'truck', size: 24 %}<b>Free U.S. shipping</b>From a U.S. warehouse</div><div>{% render 'vr-icon', name: 'return', size: 24 %}<b>30-day returns</b>See refund policy</div></div>"
+          }
+        },
+        "t_specs": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Specifications",
+            "icon": "ruler",
+            "content": "<ul><li>Max user weight: 300 lbs</li><li>Machine weight: 26.5 lbs</li><li>Size (unfolded): 33.9\" L × 22.1\" W × 47.2\" H</li><li>Resistance: adjustable knob</li><li>Display: LCD (time, steps, calories)</li><li>Frame: steel, folds flat</li><li>Power: no outlet needed</li></ul>",
+            "page": ""
+          }
+        },
+        "t_ship": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & returns",
+            "icon": "truck",
+            "content": "<p><strong>Free U.S. shipping</strong> on orders over $49, shipped from a U.S. warehouse with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> request a return within 30 days of delivery. The item must be unused and in its original packaging. See our <a href=\"/policies/shipping-policy\">Shipping Policy</a> and <a href=\"/policies/refund-policy\">Refund Policy</a>.</p>",
+            "page": ""
+          }
+        },
+        "t_safety": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Safety",
+            "icon": "check_mark",
+            "content": "<p>Start on low resistance and hold the handlebar. Stop if you feel pain or dizziness. If you have a joint, heart or other health condition, or are pregnant, talk to your doctor before using. Keep children and pets away from moving parts.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "clstyle",
+        "chips",
+        "title",
+        "sub",
+        "price",
+        "save",
+        "swatches",
+        "variant_picker",
+        "get",
+        "buy_buttons",
+        "trust",
+        "t_specs",
+        "t_ship",
+        "t_safety"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 28,
+        "padding_bottom": 36
+      }
+    },
     "ugc": {
       "type": "ns-cl-ugc",
-      "settings": {
-        "eyebrow": "See it in action",
-        "heading": "This is what 15 minutes looks like",
-        "sub": "Climb while your show plays. Fold it away when you're done.",
-        "cta": "Get the StepUp",
-        "cta_link": ""
-      },
       "blocks": {
         "u1": {
           "type": "card",
           "settings": {
+            "video": "shopify://files/videos/ebd36d4aa74049248419d9b48c145879.HD-720p-3.0Mbps-94496302.mp4",
             "n": 3,
             "title": "Smooth, guided steps",
             "caption": "A climbing motion with no pounding"
@@ -37,6 +158,7 @@
         "u2": {
           "type": "card",
           "settings": {
+            "video": "shopify://files/videos/414b715f64a74afd8ad190000736d554.HD-720p-3.0Mbps-94496305.mp4",
             "n": 2,
             "title": "Full-body burn",
             "caption": "Legs, glutes and core in one move"
@@ -45,6 +167,7 @@
         "u3": {
           "type": "card",
           "settings": {
+            "video": "shopify://files/videos/0b71d46556b94e2d813a4a701de35de3.HD-720p-4.5Mbps-94496306.mp4",
             "n": 6,
             "title": "Fits small spaces",
             "caption": "Folds flat for storage"
@@ -53,17 +176,10 @@
         "u4": {
           "type": "card",
           "settings": {
+            "video": "shopify://files/videos/65ae18c960ae46cba7d7f3f4cf6a688b.HD-720p-3.0Mbps-94496303.mp4",
             "n": 1,
             "title": "Grab and go",
             "caption": "26.5 lbs, easy to move"
-          }
-        },
-        "u5": {
-          "type": "card",
-          "settings": {
-            "n": 5,
-            "title": "No bulky machine",
-            "caption": "Compact, plug-free and light"
           }
         }
       },
@@ -71,20 +187,18 @@
         "u1",
         "u2",
         "u3",
-        "u4",
-        "u5"
-      ]
+        "u4"
+      ],
+      "settings": {
+        "eyebrow": "See it in action",
+        "heading": "This is what 15 minutes looks like",
+        "sub": "Climb while your show plays. Fold it away when you're done.",
+        "cta": "Get the StepUp",
+        "cta_link": ""
+      }
     },
     "story": {
       "type": "ns-cl-story",
-      "settings": {
-        "n": 2,
-        "eyebrow": "No gym. No commute.",
-        "heading": "One episode a day. <em>That's the plan.</em>",
-        "sub": "",
-        "cta": "Start climbing",
-        "cta_link": ""
-      },
       "blocks": {
         "s1": {
           "type": "step",
@@ -118,18 +232,18 @@
         "s1",
         "s2",
         "s3"
-      ]
+      ],
+      "settings": {
+        "n": 2,
+        "eyebrow": "No gym. No commute.",
+        "heading": "One episode a day. <em>That's the plan.</em>",
+        "sub": "",
+        "cta": "Start climbing",
+        "cta_link": ""
+      }
     },
     "why": {
       "type": "ns-cl-why",
-      "settings": {
-        "n": 4,
-        "eyebrow": "Why it works",
-        "heading": "Built for <em>real life</em>",
-        "sub": "Everything you need for a full-body climb, nothing you don't.",
-        "cta": "Get the StepUp",
-        "cta_link": ""
-      },
       "blocks": {
         "w1": {
           "type": "feature",
@@ -169,24 +283,18 @@
         "w2",
         "w3",
         "w4"
-      ]
+      ],
+      "settings": {
+        "n": 4,
+        "eyebrow": "Why it works",
+        "heading": "Built for <em>real life</em>",
+        "sub": "Everything you need for a full-body climb, nothing you don't.",
+        "cta": "Get the StepUp",
+        "cta_link": ""
+      }
     },
     "compare": {
       "type": "ns-cl-compare",
-      "settings": {
-        "eyebrow": "Beware of cheap dupes",
-        "heading": "Looks the same. <em>Isn't.</em>",
-        "sub": "Knockoffs look alike in a photo. Here's what you actually get.",
-        "c1": "StepUp",
-        "c1_sub": "One payment",
-        "c2": "Cheap dupes",
-        "c2_sub": "Unknown sellers",
-        "c3": "The gym",
-        "c3_sub": "$40+/month",
-        "note": "One payment. No membership. No knockoff regrets.",
-        "cta": "Get the StepUp",
-        "cta_link": ""
-      },
       "blocks": {
         "r1": {
           "type": "row",
@@ -260,22 +368,24 @@
         "r5",
         "r6",
         "r7"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "Beware of cheap dupes",
+        "heading": "Looks the same. <em>Isn't.</em>",
+        "sub": "Knockoffs look alike in a photo. Here's what you actually get.",
+        "c1": "StepUp",
+        "c1_sub": "One payment",
+        "c2": "Cheap dupes",
+        "c2_sub": "Unknown sellers",
+        "c3": "The gym",
+        "c3_sub": "$40+/month",
+        "note": "One payment. No membership. No knockoff regrets.",
+        "cta": "Get the StepUp",
+        "cta_link": ""
+      }
     },
     "math": {
       "type": "ns-cl-math",
-      "settings": {
-        "eyebrow": "Do the math",
-        "heading": "15 minutes here burns about the same as this",
-        "sub": "",
-        "big": "15",
-        "big_unit": "min",
-        "eq": "of climbing ≈",
-        "note": "Low impact on your joints. No jumping.",
-        "cta": "Get the StepUp",
-        "cta_link": "",
-        "fine": "Estimates based on MET values from the Compendium of Physical Activities (stair-climbing machine ≈ 9.0; walking 3 mph 3.5; hatha yoga 2.5; leisure cycling 4.0; moderate elliptical 5.0; jogging 7.0). Actual calories vary with body weight, effort and pace."
-      },
       "blocks": {
         "m1": {
           "type": "item",
@@ -324,11 +434,22 @@
         "m3",
         "m4",
         "m5"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "Do the math",
+        "heading": "15 minutes here burns about the same as this",
+        "sub": "",
+        "big": "15",
+        "big_unit": "min",
+        "eq": "of climbing ≈",
+        "note": "Low impact on your joints. No jumping.",
+        "cta": "Get the StepUp",
+        "cta_link": "",
+        "fine": "Estimates based on MET values from the Compendium of Physical Activities (stair-climbing machine ≈ 9.0; walking 3 mph 3.5; hatha yoga 2.5; leisure cycling 4.0; moderate elliptical 5.0; jogging 7.0). Actual calories vary with body weight, effort and pace."
+      }
     },
     "stats": {
       "type": "ns-cl-stats",
-      "settings": {},
       "blocks": {
         "a1": {
           "type": "stat",
@@ -364,16 +485,11 @@
         "a2",
         "a3",
         "a4"
-      ]
+      ],
+      "settings": {}
     },
     "guarantee": {
       "type": "ns-cl-guarantee",
-      "settings": {
-        "eyebrow": "Our guarantee",
-        "heading": "Backed by us",
-        "cta": "Get the StepUp",
-        "cta_link": ""
-      },
       "blocks": {
         "g1": {
           "type": "card",
@@ -404,7 +520,22 @@
         "g1",
         "g2",
         "g3"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "Our guarantee",
+        "heading": "Backed by us",
+        "cta": "Get the StepUp",
+        "cta_link": ""
+      }
+    },
+    "rv_head": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% render 'ns-cl-head' %}<div class=\"cl\" style=\"padding:clamp(48px,6vw,80px) 20px 0;text-align:center\"><p class=\"cl__eyebrow\">In their words</p><h2 class=\"cl__h\">Straight from buyers</h2></div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     },
     "jdgm": {
       "type": "apps",
@@ -428,11 +559,6 @@
     },
     "faq": {
       "type": "ns-cl-faq",
-      "settings": {
-        "eyebrow": "Still wondering",
-        "heading": "Quick answers",
-        "contact": "Still curious? Email <a href=\"mailto:support@nestlyday.com\">support@nestlyday.com</a>"
-      },
       "blocks": {
         "f1": {
           "type": "qa",
@@ -500,7 +626,12 @@
         "f6",
         "f7",
         "f8"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "Still wondering",
+        "heading": "Quick answers",
+        "contact": "Still curious? Email <a href=\"mailto:support@nestlyday.com\">support@nestlyday.com</a>"
+      }
     },
     "also": {
       "type": "ns-cl-also",
@@ -520,139 +651,6 @@
       "settings": {
         "enable": true,
         "label": "Add to cart"
-      }
-    },
-    "main": {
-      "type": "main-product",
-      "blocks": {
-        "clstyle": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{% render 'ns-cl-head' %}<span id=\"cl-buy\" style=\"position:relative;top:-90px;display:block\"></span><style>\n[id^=\"shopify-section-template\"][id$=\"__main\"]{background:#fff}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__info-container{font-family:Inter,system-ui,sans-serif}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__title h1{font-family:'Archivo',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(32px,3.6vw,48px);line-height:.95;letter-spacing:-.015em;color:#0B0B0F}\n[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects{display:none!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price .badge{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--sale,[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--regular{font-family:'Archivo',sans-serif;font-weight:900;font-size:34px;color:#0B0B0F}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale s.price-item--regular,[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale .price-item--regular{font-family:Inter,sans-serif;font-weight:500;font-size:20px;color:#9A9CA8}[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:10px}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit{background:#FF3E8E!important;border-color:#FF3E8E!important;color:#fff!important;border-radius:999px!important;font-family:'Archivo',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:.04em;font-size:18px;min-height:58px;box-shadow:0 14px 30px -14px rgba(224,31,114,.8)!important}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover{background:#E01F72!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit::after{display:none}\n</style>\n"
-          }
-        },
-        "chips": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "<div class=\"cl-chips\"><span>Low impact</span><span>Folds flat</span><span>300 lb capacity</span><span>No plug needed</span><span>Beginner friendly</span></div>\n"
-          }
-        },
-        "title": {
-          "type": "title",
-          "settings": {}
-        },
-        "sub": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "<p class=\"cl-sub\">The full-body climber that folds flat.</p>\n<div class=\"cl-pills\"><div><b>Adjustable</b><span>Resistance knob</span></div><div><b>300 LB</b><span>Steel frame</span></div><div><b>Low impact</b><span>No jumping</span></div></div>\n"
-          }
-        },
-        "price": {
-          "type": "price",
-          "settings": {}
-        },
-        "save": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n{%- if v.compare_at_price > v.price -%}<div class=\"cl-save\"><span class=\"cl-save__b\">Save {{ v.compare_at_price | minus: v.price | money_without_trailing_zeros }}</span></div>{%- endif -%}\n<div class=\"cl-sale\" data-cl-hide hidden><span class=\"cl-sale__t\">Holiday sale ends in</span>{% render 'ns-cl-timer', end: '2026-12-24T23:59:00-05:00', pink: true %}</div>\n"
-          }
-        },
-        "swatches": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "<p class=\"cl-lbl\">Choose your color <span data-cl-cname>{{ product.selected_or_first_available_variant.option1 }}</span></p>\n<div class=\"cl-sw\" role=\"radiogroup\" aria-label=\"Color\">\n{%- for v in product.variants -%}\n<button type=\"button\" class=\"cl-sw__o{% if v.id == product.selected_or_first_available_variant.id %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" role=\"radio\" aria-checked=\"{% if v.id == product.selected_or_first_available_variant.id %}true{% else %}false{% endif %}\">\n{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 160 }}\" alt=\"\" width=\"58\" height=\"58\" loading=\"lazy\">{%- endif -%}\n<span><b>{{ v.option1 }}</b><small>{%- case v.option1 -%}{%- when 'Onyx' -%}Black frame{%- when 'Pearl' -%}White frame{%- endcase -%}{%- unless v.available -%} · Sold out{%- endunless -%}</small></span></button>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.cl-sw__o').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false')});var n=document.querySelector('[data-cl-cname]');if(n)n.textContent=c.value}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click()}setTimeout(sync,60)}\ndocument.addEventListener('click',function(e){var k=e.target.closest('.cl-sw__o');if(k)pick(k)});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,80)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync)})();</script>\n"
-          }
-        },
-        "variant_picker": {
-          "type": "variant_picker",
-          "settings": {
-            "picker_type": "button",
-            "swatch_shape": "circle"
-          }
-        },
-        "get": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n<div class=\"cl-get\"><div class=\"cl-get__h\">Here's everything you get</div>\n<div class=\"cl-get__r\"><span>StepUp Climber</span><span>{%- if v.compare_at_price > v.price -%}<s>{{ v.compare_at_price | money }}</s>{%- endif -%}{{ v.price | money }}</span></div>\n<div class=\"cl-get__r\"><span>Built-in LCD monitor</span><span class=\"free\">Included</span></div>\n<div class=\"cl-get__r\"><span>U.S. shipping</span><span class=\"free\">FREE</span></div>\n<div class=\"cl-get__r\"><span>1-year manufacturer warranty</span><span class=\"free\">Included</span></div>\n{%- if v.compare_at_price > v.price -%}<div class=\"cl-get__tot\"><b>You save today</b><span>{{ v.compare_at_price | minus: v.price | money }}</span></div>{%- endif -%}\n</div>\n"
-          }
-        },
-        "buy_buttons": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": true,
-            "show_gift_card_recipient": false
-          }
-        },
-        "trust": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "<div class=\"cl-trust\"><div>{% render 'vr-icon', name: 'shield', size: 24 %}<b>1-year warranty</b>Manufacturer-backed</div><div>{% render 'vr-icon', name: 'truck', size: 24 %}<b>Free U.S. shipping</b>From a U.S. warehouse</div><div>{% render 'vr-icon', name: 'return', size: 24 %}<b>30-day returns</b>See refund policy</div></div>\n"
-          }
-        },
-        "t_specs": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Specifications",
-            "icon": "ruler",
-            "page": "",
-            "content": "<ul><li>Max user weight: 300 lbs</li><li>Machine weight: 26.5 lbs</li><li>Size (unfolded): 33.9\" L × 22.1\" W × 47.2\" H</li><li>Resistance: adjustable knob</li><li>Display: LCD (time, steps, calories)</li><li>Frame: steel, folds flat</li><li>Power: no outlet needed</li></ul>"
-          }
-        },
-        "t_ship": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Shipping & returns",
-            "icon": "truck",
-            "page": "",
-            "content": "<p><strong>Free U.S. shipping</strong> on orders over $49, shipped from a U.S. warehouse with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> request a return within 30 days of delivery. The item must be unused and in its original packaging. See our <a href=\"/policies/shipping-policy\">Shipping Policy</a> and <a href=\"/policies/refund-policy\">Refund Policy</a>.</p>"
-          }
-        },
-        "t_safety": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Safety",
-            "icon": "check_mark",
-            "page": "",
-            "content": "<p>Start on low resistance and hold the handlebar. Stop if you feel pain or dizziness. If you have a joint, heart or other health condition, or are pregnant, talk to your doctor before using. Keep children and pets away from moving parts.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "clstyle",
-        "chips",
-        "title",
-        "sub",
-        "price",
-        "save",
-        "swatches",
-        "variant_picker",
-        "get",
-        "buy_buttons",
-        "trust",
-        "t_specs",
-        "t_ship",
-        "t_safety"
-      ],
-      "settings": {
-        "enable_sticky_info": true,
-        "color_scheme": "",
-        "media_size": "large",
-        "constrain_to_viewport": true,
-        "media_fit": "cover",
-        "gallery_layout": "thumbnail_slider",
-        "mobile_thumbnails": "show",
-        "media_position": "left",
-        "image_zoom": "lightbox",
-        "hide_variants": true,
-        "enable_video_looping": true,
-        "padding_top": 28,
-        "padding_bottom": 36
-      }
-    },
-    "rv_head": {
-      "type": "custom-liquid",
-      "settings": {
-        "custom_liquid": "{% render 'ns-cl-head' %}<div class=\"cl\" style=\"padding:clamp(48px,6vw,80px) 20px 0;text-align:center\"><p class=\"cl__eyebrow\">In their words</p><h2 class=\"cl__h\">Straight from buyers</h2></div>"
       }
     }
   },
