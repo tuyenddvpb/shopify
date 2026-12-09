@@ -1,0 +1,9 @@
+{%- comment -%} Fonts + CSS for ns-cl (climber) sections. Safe to render more than once. {%- endcomment -%}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,800;0,900;1,800;1,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+{{ 'ns-cl.css' | asset_url | stylesheet_tag }}
+<script>
+window.nsClCd||(window.nsClCd=1,function(){function p(n){return(n<10?'0':'')+n}
+function tick(){document.querySelectorAll('[data-cl-end]').forEach(function(el){var end=Date.parse(el.getAttribute('data-cl-end'));var box=el.closest('[data-cl-hide]')||el;if(isNaN(end)){box.hidden=true;return}var d=Math.floor((end-Date.now())/1000);if(d<=0){box.hidden=true;return}box.hidden=false;var D=Math.floor(d/86400),h=Math.floor(d%86400/3600),m=Math.floor(d%3600/60),s=d%60;var u=el.querySelectorAll('[data-u]');if(u.length===4){u[0].textContent=p(D);u[1].textContent=p(h);u[2].textContent=p(m);u[3].textContent=p(s)}})}
+tick();setInterval(tick,1000);document.addEventListener('DOMContentLoaded',tick)}());
+</script>

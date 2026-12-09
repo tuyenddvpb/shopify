@@ -1,0 +1,40 @@
+{% render 'ns-cl-head' %}
+<section class="cl cl--dark cl__pad">
+  <div class="cl__wrap">
+    <div class="cl__head">
+      {%- if section.settings.eyebrow != blank -%}<p class="cl__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 class="cl__h">{{ section.settings.heading }}</h2>
+      {%- if section.settings.sub != blank -%}<p class="cl__p">{{ section.settings.sub }}</p>{%- endif -%}
+    </div>
+    <div class="cl-ugc">
+      {%- for block in section.blocks -%}
+      <div class="cl-ugc__c" {{ block.shopify_attributes }}>
+        {%- if block.settings.video != blank -%}
+          {{ block.settings.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, image_size: '600x' }}
+        {%- else -%}
+          {% render 'ns-cl-img', img: block.settings.image, n: block.settings.n, w: 700, alt: block.settings.title %}
+        {%- endif -%}
+        <div class="cl-ugc__cap"><b>{{ block.settings.title }}</b>{%- if block.settings.caption != blank -%}<span>{{ block.settings.caption }}</span>{%- endif -%}</div>
+      </div>
+      {%- endfor -%}
+    </div>
+    <p class="cl-swipe" aria-hidden="true">Swipe →</p>
+    {%- if section.settings.cta != blank -%}<div class="cl__cta"><a class="cl-btn" href="{{ section.settings.cta_link | default: '#cl-buy' }}">{{ section.settings.cta }}</a></div>{%- endif -%}
+  </div>
+</section>
+{% schema %}
+{ "name": "CL Video cards", "tag": "div",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "This is what 15 minutes looks like" },
+    { "type": "textarea", "id": "sub", "label": "Subheading" },
+    { "type": "text", "id": "cta", "label": "Button label" },
+    { "type": "url", "id": "cta_link", "label": "Button link", "info": "Leave empty to jump to the buy box." } ],
+  "blocks": [{ "type": "card", "name": "Card", "settings": [
+    { "type": "video", "id": "video", "label": "Video (vertical, plays muted)" },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "range", "id": "n", "label": "Or use product image #", "min": 0, "max": 12, "step": 1, "default": 1 },
+    { "type": "text", "id": "title", "label": "Title", "default": "Card title" },
+    { "type": "text", "id": "caption", "label": "Caption" } ] }],
+  "presets": [{ "name": "CL Video cards" }] }
+{% endschema %}

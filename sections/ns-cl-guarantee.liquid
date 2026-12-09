@@ -1,0 +1,29 @@
+{% render 'ns-cl-head' %}
+<section class="cl cl__pad">
+  <div class="cl__wrap">
+    <div class="cl__head">
+      {%- if section.settings.eyebrow != blank -%}<p class="cl__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 class="cl__h">{{ section.settings.heading }}</h2>
+    </div>
+    <div class="cl-g">
+      {%- for block in section.blocks -%}
+      <div class="cl-g__c" {{ block.shopify_attributes }}><span class="cl-g__ic" aria-hidden="true">{% render 'vr-icon', name: block.settings.icon, size: 24 %}</span><b>{{ block.settings.title }}</b><div class="rte">{{ block.settings.text }}</div></div>
+      {%- endfor -%}
+    </div>
+    {%- if section.settings.cta != blank -%}<div class="cl__cta"><a class="cl-btn" href="{{ section.settings.cta_link | default: '#cl-buy' }}">{{ section.settings.cta }}</a></div>{%- endif -%}
+  </div>
+</section>
+{% schema %}
+{ "name": "CL Guarantee", "tag": "div",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Backed by us" },
+    { "type": "text", "id": "cta", "label": "Button label" },
+    { "type": "url", "id": "cta_link", "label": "Button link" } ],
+  "blocks": [{ "type": "card", "name": "Card", "settings": [
+    { "type": "select", "id": "icon", "label": "Icon", "default": "shield", "options": [
+      { "value": "shield", "label": "Shield" }, { "value": "return", "label": "Return" }, { "value": "chat", "label": "Chat" }, { "value": "truck", "label": "Truck" }, { "value": "lock", "label": "Lock" }, { "value": "heart", "label": "Heart" } ] },
+    { "type": "text", "id": "title", "label": "Title", "default": "Title" },
+    { "type": "richtext", "id": "text", "label": "Text" } ] }],
+  "presets": [{ "name": "CL Guarantee" }] }
+{% endschema %}

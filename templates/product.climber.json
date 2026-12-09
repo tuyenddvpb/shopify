@@ -1,0 +1,682 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "bar": {
+      "type": "ns-cl-bar",
+      "settings": {
+        "text": "Holiday sale: <b>Save $150</b> + free U.S. shipping",
+        "end": "2026-12-24T23:59:00-05:00"
+      }
+    },
+    "ugc": {
+      "type": "ns-cl-ugc",
+      "settings": {
+        "eyebrow": "See it in action",
+        "heading": "This is what 15 minutes looks like",
+        "sub": "Climb while your show plays. Fold it away when you're done.",
+        "cta": "Get the StepUp",
+        "cta_link": ""
+      },
+      "blocks": {
+        "u1": {
+          "type": "card",
+          "settings": {
+            "n": 3,
+            "title": "Smooth, guided steps",
+            "caption": "A climbing motion with no pounding"
+          }
+        },
+        "u2": {
+          "type": "card",
+          "settings": {
+            "n": 2,
+            "title": "Full-body burn",
+            "caption": "Legs, glutes and core in one move"
+          }
+        },
+        "u3": {
+          "type": "card",
+          "settings": {
+            "n": 6,
+            "title": "Fits small spaces",
+            "caption": "Folds flat for storage"
+          }
+        },
+        "u4": {
+          "type": "card",
+          "settings": {
+            "n": 1,
+            "title": "Grab and go",
+            "caption": "26.5 lbs, easy to move"
+          }
+        },
+        "u5": {
+          "type": "card",
+          "settings": {
+            "n": 5,
+            "title": "No bulky machine",
+            "caption": "Compact, plug-free and light"
+          }
+        }
+      },
+      "block_order": [
+        "u1",
+        "u2",
+        "u3",
+        "u4",
+        "u5"
+      ]
+    },
+    "story": {
+      "type": "ns-cl-story",
+      "settings": {
+        "n": 2,
+        "eyebrow": "No gym. No commute.",
+        "heading": "One episode a day. <em>That's the plan.</em>",
+        "sub": "",
+        "cta": "Start climbing",
+        "cta_link": ""
+      },
+      "blocks": {
+        "s1": {
+          "type": "step",
+          "settings": {
+            "label": "Before",
+            "title": "The gym never stuck",
+            "text": "Driving there, waiting for machines, paying every month. It's hard to keep up.",
+            "pink": false
+          }
+        },
+        "s2": {
+          "type": "step",
+          "settings": {
+            "label": "The switch",
+            "title": "15 minutes at home",
+            "text": "Put on your favorite show and climb. The LCD tracks your time, steps and calories.",
+            "pink": false
+          }
+        },
+        "s3": {
+          "type": "step",
+          "settings": {
+            "label": "Now",
+            "title": "A habit that fits your day",
+            "text": "Short sessions are easier to repeat. Fold it flat when you're done.",
+            "pink": true
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "why": {
+      "type": "ns-cl-why",
+      "settings": {
+        "n": 4,
+        "eyebrow": "Why it works",
+        "heading": "Built for <em>real life</em>",
+        "sub": "Everything you need for a full-body climb, nothing you don't.",
+        "cta": "Get the StepUp",
+        "cta_link": ""
+      },
+      "blocks": {
+        "w1": {
+          "type": "feature",
+          "settings": {
+            "icon": "bolt",
+            "title": "Full-body in 15 minutes",
+            "text": "The climbing motion works your legs, glutes, core and arms together, so short sessions count."
+          }
+        },
+        "w2": {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Adjustable pedals + handlebar",
+            "text": "Set the handlebar and footrests to your height. Textured, non-slip pedals keep your feet planted."
+          }
+        },
+        "w3": {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Steel frame, up to 300 lbs",
+            "text": "A sturdy steel frame and full-height handlebar for steady, supported climbing."
+          }
+        },
+        "w4": {
+          "type": "feature",
+          "settings": {
+            "icon": "box",
+            "title": "Folds flat, only 26.5 lbs",
+            "text": "Fold it and slide it into a closet or behind a door. No plug, no cords."
+          }
+        }
+      },
+      "block_order": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    "compare": {
+      "type": "ns-cl-compare",
+      "settings": {
+        "eyebrow": "Beware of cheap dupes",
+        "heading": "Looks the same. <em>Isn't.</em>",
+        "sub": "Knockoffs look alike in a photo. Here's what you actually get.",
+        "c1": "StepUp",
+        "c1_sub": "One payment",
+        "c2": "Cheap dupes",
+        "c2_sub": "Unknown sellers",
+        "c3": "The gym",
+        "c3_sub": "$40+/month",
+        "note": "One payment. No membership. No knockoff regrets.",
+        "cta": "Get the StepUp",
+        "cta_link": ""
+      },
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "label": "1-year manufacturer warranty",
+            "v1": "yes",
+            "v2": "Varies",
+            "v3": "no"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "label": "Rated for up to 300 lbs",
+            "v1": "yes",
+            "v2": "Varies",
+            "v3": "yes"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "label": "30-day returns",
+            "v1": "yes",
+            "v2": "Varies",
+            "v3": "no"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "label": "Ships from a U.S. warehouse",
+            "v1": "yes",
+            "v2": "Varies",
+            "v3": "—"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "label": "Email support, 1-business-day replies",
+            "v1": "yes",
+            "v2": "Varies",
+            "v3": "—"
+          }
+        },
+        "r6": {
+          "type": "row",
+          "settings": {
+            "label": "Use it at home, any time",
+            "v1": "yes",
+            "v2": "yes",
+            "v3": "no"
+          }
+        },
+        "r7": {
+          "type": "row",
+          "settings": {
+            "label": "Pay once, no membership",
+            "v1": "yes",
+            "v2": "yes",
+            "v3": "no"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7"
+      ]
+    },
+    "math": {
+      "type": "ns-cl-math",
+      "settings": {
+        "eyebrow": "Do the math",
+        "heading": "15 minutes here burns about the same as this",
+        "sub": "",
+        "big": "15",
+        "big_unit": "min",
+        "eq": "of climbing ≈",
+        "note": "Low impact on your joints. No jumping.",
+        "cta": "Get the StepUp",
+        "cta_link": "",
+        "fine": "Estimates based on MET values from the Compendium of Physical Activities (stair-climbing machine ≈ 9.0; walking 3 mph 3.5; hatha yoga 2.5; leisure cycling 4.0; moderate elliptical 5.0; jogging 7.0). Actual calories vary with body weight, effort and pace."
+      },
+      "blocks": {
+        "m1": {
+          "type": "item",
+          "settings": {
+            "value": "39",
+            "unit": "min",
+            "label": "Walking"
+          }
+        },
+        "m2": {
+          "type": "item",
+          "settings": {
+            "value": "54",
+            "unit": "min",
+            "label": "Yoga"
+          }
+        },
+        "m3": {
+          "type": "item",
+          "settings": {
+            "value": "34",
+            "unit": "min",
+            "label": "Easy cycling"
+          }
+        },
+        "m4": {
+          "type": "item",
+          "settings": {
+            "value": "27",
+            "unit": "min",
+            "label": "Elliptical"
+          }
+        },
+        "m5": {
+          "type": "item",
+          "settings": {
+            "value": "19",
+            "unit": "min",
+            "label": "Jogging"
+          }
+        }
+      },
+      "block_order": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5"
+      ]
+    },
+    "stats": {
+      "type": "ns-cl-stats",
+      "settings": {},
+      "blocks": {
+        "a1": {
+          "type": "stat",
+          "settings": {
+            "value": "300 lb",
+            "label": "Max user weight"
+          }
+        },
+        "a2": {
+          "type": "stat",
+          "settings": {
+            "value": "26.5 lb",
+            "label": "Machine weight"
+          }
+        },
+        "a3": {
+          "type": "stat",
+          "settings": {
+            "value": "15 min",
+            "label": "A day to start"
+          }
+        },
+        "a4": {
+          "type": "stat",
+          "settings": {
+            "value": "$0/mo",
+            "label": "No subscription"
+          }
+        }
+      },
+      "block_order": [
+        "a1",
+        "a2",
+        "a3",
+        "a4"
+      ]
+    },
+    "guarantee": {
+      "type": "ns-cl-guarantee",
+      "settings": {
+        "eyebrow": "Our guarantee",
+        "heading": "Backed by us",
+        "cta": "Get the StepUp",
+        "cta_link": ""
+      },
+      "blocks": {
+        "g1": {
+          "type": "card",
+          "settings": {
+            "icon": "shield",
+            "title": "1-year warranty",
+            "text": "<p>Covered by a 1-year manufacturer warranty. If a part fails from a defect, we'll help you get it replaced.</p>"
+          }
+        },
+        "g2": {
+          "type": "card",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "<p>Request a return within 30 days of delivery. The item must be unused and in its original packaging. <a href=\"/policies/refund-policy\">Full policy</a></p>"
+          }
+        },
+        "g3": {
+          "type": "card",
+          "settings": {
+            "icon": "chat",
+            "title": "Real support",
+            "text": "<p>Email <a href=\"mailto:support@nestlyday.com\">support@nestlyday.com</a>. We reply within 1 business day, Monday–Friday.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "g1",
+        "g2",
+        "g3"
+      ]
+    },
+    "jdgm": {
+      "type": "apps",
+      "blocks": {
+        "jdgm_widget": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "no_reviews",
+            "max_width": 1100,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "jdgm_widget"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "faq": {
+      "type": "ns-cl-faq",
+      "settings": {
+        "eyebrow": "Still wondering",
+        "heading": "Quick answers",
+        "contact": "Still curious? Email <a href=\"mailto:support@nestlyday.com\">support@nestlyday.com</a>"
+      },
+      "blocks": {
+        "f1": {
+          "type": "qa",
+          "settings": {
+            "q": "I'm a total beginner. Is this too advanced for me?",
+            "a": "<p>No. Start on the lightest resistance with short 5–10 minute sessions and hold the handlebar for balance. Add time and resistance as you get comfortable.</p>"
+          }
+        },
+        "f2": {
+          "type": "qa",
+          "settings": {
+            "q": "I'm plus-size. Will it hold me?",
+            "a": "<p>The steel frame is rated for users up to 300 lbs.</p>"
+          }
+        },
+        "f3": {
+          "type": "qa",
+          "settings": {
+            "q": "Will it fit in my apartment?",
+            "a": "<p>Unfolded, it measures about 33.9″ L × 22.1″ W × 47.2″ H. It folds flat for storage and weighs 26.5 lbs, so one person can move it.</p>"
+          }
+        },
+        "f4": {
+          "type": "qa",
+          "settings": {
+            "q": "Does it need to be plugged in?",
+            "a": "<p>No. Resistance is set with a knob, so you don't need a power outlet.</p>"
+          }
+        },
+        "f5": {
+          "type": "qa",
+          "settings": {
+            "q": "Is it easy on my knees?",
+            "a": "<p>It's a low-impact movement with no jumping or pounding. If you have a knee, joint or heart condition, talk to your doctor before starting.</p>"
+          }
+        },
+        "f6": {
+          "type": "qa",
+          "settings": {
+            "q": "How long until I see results?",
+            "a": "<p>Results vary with consistency, nutrition and your starting point. Start with regular short sessions and track your time and steps on the LCD.</p>"
+          }
+        },
+        "f7": {
+          "type": "qa",
+          "settings": {
+            "q": "How fast does it ship?",
+            "a": "<p>It ships from a U.S. warehouse with tracking, and U.S. shipping is free on orders over $49. Delivery estimates are shown at checkout. See our <a href=\"/policies/shipping-policy\">Shipping Policy</a>.</p>"
+          }
+        },
+        "f8": {
+          "type": "qa",
+          "settings": {
+            "q": "What if I don't like it?",
+            "a": "<p>Request a return within 30 days of delivery. It must be unused and in its original packaging. Return shipping is paid by the customer unless the item arrived damaged or defective. See our <a href=\"/policies/refund-policy\">Refund Policy</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "f7",
+        "f8"
+      ]
+    },
+    "also": {
+      "type": "ns-cl-also",
+      "settings": {
+        "eyebrow": "Build your setup",
+        "heading": "Pairs well with",
+        "products": [
+          "ab-roller-core-trainer",
+          "high-waist-shaping-shorts",
+          "3-in-1-athletic-dress-with-built-in-tummy-control-shorts"
+        ],
+        "link_label": "Shop now"
+      }
+    },
+    "sticky": {
+      "type": "vr-sticky-atc",
+      "settings": {
+        "enable": true,
+        "label": "Add to cart"
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "clstyle": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'ns-cl-head' %}<span id=\"cl-buy\" style=\"position:relative;top:-90px;display:block\"></span><style>\n[id^=\"shopify-section-template\"][id$=\"__main\"]{background:#fff}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__info-container{font-family:Inter,system-ui,sans-serif}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__title h1{font-family:'Archivo',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(32px,3.6vw,48px);line-height:.95;letter-spacing:-.015em;color:#0B0B0F}\n[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects{display:none!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price .badge{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--sale,[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--regular{font-family:'Archivo',sans-serif;font-weight:900;font-size:34px;color:#0B0B0F}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale s.price-item--regular,[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale .price-item--regular{font-family:Inter,sans-serif;font-weight:500;font-size:20px;color:#9A9CA8}[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:10px}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit{background:#FF3E8E!important;border-color:#FF3E8E!important;color:#fff!important;border-radius:999px!important;font-family:'Archivo',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:.04em;font-size:18px;min-height:58px;box-shadow:0 14px 30px -14px rgba(224,31,114,.8)!important}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover{background:#E01F72!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit::after{display:none}\n</style>\n"
+          }
+        },
+        "chips": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"cl-chips\"><span>Low impact</span><span>Folds flat</span><span>300 lb capacity</span><span>No plug needed</span><span>Beginner friendly</span></div>\n"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "sub": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"cl-sub\">The full-body climber that folds flat.</p>\n<div class=\"cl-pills\"><div><b>Adjustable</b><span>Resistance knob</span></div><div><b>300 LB</b><span>Steel frame</span></div><div><b>Low impact</b><span>No jumping</span></div></div>\n"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "save": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n{%- if v.compare_at_price > v.price -%}<div class=\"cl-save\"><span class=\"cl-save__b\">Save {{ v.compare_at_price | minus: v.price | money_without_trailing_zeros }}</span></div>{%- endif -%}\n<div class=\"cl-sale\" data-cl-hide hidden><span class=\"cl-sale__t\">Holiday sale ends in</span>{% render 'ns-cl-timer', end: '2026-12-24T23:59:00-05:00', pink: true %}</div>\n"
+          }
+        },
+        "swatches": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"cl-lbl\">Choose your color <span data-cl-cname>{{ product.selected_or_first_available_variant.option1 }}</span></p>\n<div class=\"cl-sw\" role=\"radiogroup\" aria-label=\"Color\">\n{%- for v in product.variants -%}\n<button type=\"button\" class=\"cl-sw__o{% if v.id == product.selected_or_first_available_variant.id %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" role=\"radio\" aria-checked=\"{% if v.id == product.selected_or_first_available_variant.id %}true{% else %}false{% endif %}\">\n{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 160 }}\" alt=\"\" width=\"58\" height=\"58\" loading=\"lazy\">{%- endif -%}\n<span><b>{{ v.option1 }}</b><small>{%- case v.option1 -%}{%- when 'Onyx' -%}Black frame{%- when 'Pearl' -%}White frame{%- endcase -%}{%- unless v.available -%} · Sold out{%- endunless -%}</small></span></button>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.cl-sw__o').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false')});var n=document.querySelector('[data-cl-cname]');if(n)n.textContent=c.value}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click()}setTimeout(sync,60)}\ndocument.addEventListener('click',function(e){var k=e.target.closest('.cl-sw__o');if(k)pick(k)});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,80)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync)})();</script>\n"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "upsell": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign up = all_products['adjustable-silicone-patella-knee-strap'] -%}\n{%- if up and up.available -%}{%- assign uv = up.selected_or_first_available_variant -%}\n<div class=\"cl-up\"><p class=\"cl-up__h\">Add to your setup</p>\n<div class=\"cl-up__r\">{%- if up.featured_image -%}<img src=\"{{ up.featured_image | image_url: width: 160 }}\" alt=\"\" width=\"64\" height=\"64\" loading=\"lazy\">{%- endif -%}\n<div><b>{{ up.title }}</b><small>Extra support for knee-friendly workouts</small><div class=\"cl-up__p\">{{ uv.price | money }}{%- if uv.compare_at_price > uv.price -%}<s>{{ uv.compare_at_price | money }}</s>{%- endif -%}</div></div>\n<button type=\"button\" class=\"cl-up__btn\" data-cl-up=\"{{ uv.id }}\">Add +</button></div></div>\n<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-cl-up]');if(!b||b.disabled)return;b.disabled=true;b.textContent='Adding…';fetch((window.Shopify&&Shopify.routes?Shopify.routes.root:'/')+'cart/add.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:[{id:+b.getAttribute('data-cl-up'),quantity:1}]})}).then(function(r){if(!r.ok)throw 0;b.textContent='Added ✓';if(window.publish&&window.PUB_SUB_EVENTS)publish(PUB_SUB_EVENTS.cartUpdate,{source:'cl-upsell'})}).catch(function(){b.disabled=false;b.textContent='Try again'})});</script>\n{%- endif -%}\n"
+          }
+        },
+        "get": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n<div class=\"cl-get\"><div class=\"cl-get__h\">Here's everything you get</div>\n<div class=\"cl-get__r\"><span>StepUp Climber</span><span>{%- if v.compare_at_price > v.price -%}<s>{{ v.compare_at_price | money }}</s>{%- endif -%}{{ v.price | money }}</span></div>\n<div class=\"cl-get__r\"><span>Built-in LCD monitor</span><span class=\"free\">Included</span></div>\n<div class=\"cl-get__r\"><span>U.S. shipping</span><span class=\"free\">FREE</span></div>\n<div class=\"cl-get__r\"><span>1-year manufacturer warranty</span><span class=\"free\">Included</span></div>\n{%- if v.compare_at_price > v.price -%}<div class=\"cl-get__tot\"><b>You save today</b><span>{{ v.compare_at_price | minus: v.price | money }}</span></div>{%- endif -%}\n</div>\n"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "trust": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"cl-trust\"><div>{% render 'vr-icon', name: 'shield', size: 24 %}<b>1-year warranty</b>Manufacturer-backed</div><div>{% render 'vr-icon', name: 'truck', size: 24 %}<b>Free U.S. shipping</b>From a U.S. warehouse</div><div>{% render 'vr-icon', name: 'return', size: 24 %}<b>30-day returns</b>See refund policy</div></div>\n"
+          }
+        },
+        "t_specs": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Specifications",
+            "icon": "ruler",
+            "page": "",
+            "content": "<ul><li>Max user weight: 300 lbs</li><li>Machine weight: 26.5 lbs</li><li>Size (unfolded): 33.9\" L × 22.1\" W × 47.2\" H</li><li>Resistance: adjustable knob</li><li>Display: LCD (time, steps, calories)</li><li>Frame: steel, folds flat</li><li>Power: no outlet needed</li></ul>"
+          }
+        },
+        "t_ship": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & returns",
+            "icon": "truck",
+            "page": "",
+            "content": "<p><strong>Free U.S. shipping</strong> on orders over $49, shipped from a U.S. warehouse with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> request a return within 30 days of delivery. The item must be unused and in its original packaging. See our <a href=\"/policies/shipping-policy\">Shipping Policy</a> and <a href=\"/policies/refund-policy\">Refund Policy</a>.</p>"
+          }
+        },
+        "t_safety": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Safety",
+            "icon": "check_mark",
+            "page": "",
+            "content": "<p>Start on low resistance and hold the handlebar. Stop if you feel pain or dizziness. If you have a joint, heart or other health condition, or are pregnant, talk to your doctor before using. Keep children and pets away from moving parts.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "clstyle",
+        "chips",
+        "title",
+        "sub",
+        "price",
+        "save",
+        "swatches",
+        "variant_picker",
+        "upsell",
+        "get",
+        "buy_buttons",
+        "trust",
+        "t_specs",
+        "t_ship",
+        "t_safety"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 28,
+        "padding_bottom": 36
+      }
+    },
+    "rv_head": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% render 'ns-cl-head' %}<div class=\"cl\" style=\"padding:clamp(48px,6vw,80px) 20px 0;text-align:center\"><p class=\"cl__eyebrow\">In their words</p><h2 class=\"cl__h\">Straight from buyers</h2></div>"
+      }
+    }
+  },
+  "order": [
+    "bar",
+    "main",
+    "ugc",
+    "story",
+    "why",
+    "compare",
+    "math",
+    "stats",
+    "guarantee",
+    "rv_head",
+    "jdgm",
+    "faq",
+    "also",
+    "sticky"
+  ]
+}

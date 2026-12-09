@@ -1,0 +1,38 @@
+{% render 'ns-cl-head' %}
+<section class="cl cl--dark cl__pad">
+  <div class="cl__wrap">
+    <div class="cl__head">
+      {%- if section.settings.eyebrow != blank -%}<p class="cl__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 class="cl__h">{{ section.settings.heading }}</h2>
+      {%- if section.settings.sub != blank -%}<p class="cl__p">{{ section.settings.sub }}</p>{%- endif -%}
+    </div>
+    <div class="cl-math__hero"><span class="cl-math__big">{{ section.settings.big }}<small>{{ section.settings.big_unit }}</small></span><span class="cl-math__eq">{{ section.settings.eq }}</span></div>
+    <div class="cl-math">
+      {%- for block in section.blocks -%}
+      <div class="cl-math__c" {{ block.shopify_attributes }}><b>{{ block.settings.value }}<small>{{ block.settings.unit }}</small></b><span>{{ block.settings.label }}</span></div>
+      {%- endfor -%}
+    </div>
+    {%- if section.settings.note != blank -%}<p class="cl-math__note">{{ section.settings.note }}</p>{%- endif -%}
+    {%- if section.settings.cta != blank -%}<div class="cl__cta"><a class="cl-btn" href="{{ section.settings.cta_link | default: '#cl-buy' }}">{{ section.settings.cta }}</a></div>{%- endif -%}
+    {%- if section.settings.fine != blank -%}<p class="cl__fine">{{ section.settings.fine }}</p>{%- endif -%}
+  </div>
+</section>
+{% schema %}
+{ "name": "CL Do the math", "tag": "div",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Do the math" },
+    { "type": "textarea", "id": "sub", "label": "Subheading" },
+    { "type": "text", "id": "big", "label": "Big number", "default": "15" },
+    { "type": "text", "id": "big_unit", "label": "Big number unit", "default": "min" },
+    { "type": "text", "id": "eq", "label": "Text after big number", "default": "of climbing ≈" },
+    { "type": "text", "id": "note", "label": "Line under the grid" },
+    { "type": "text", "id": "cta", "label": "Button label" },
+    { "type": "url", "id": "cta_link", "label": "Button link" },
+    { "type": "textarea", "id": "fine", "label": "Fine print" } ],
+  "blocks": [{ "type": "item", "name": "Activity", "settings": [
+    { "type": "text", "id": "value", "label": "Value", "default": "30" },
+    { "type": "text", "id": "unit", "label": "Unit", "default": "min" },
+    { "type": "text", "id": "label", "label": "Label", "default": "Walking" } ] }],
+  "presets": [{ "name": "CL Do the math" }] }
+{% endschema %}

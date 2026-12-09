@@ -1,0 +1,14 @@
+{% render 'ns-cl-head' %}
+<div class="cl-bar" data-cl-hide>
+  <div class="cl-bar__in">
+    <span class="cl-bar__t">{{ section.settings.text }}</span>
+    {%- if section.settings.end != blank -%}{% render 'ns-cl-timer', end: section.settings.end %}{%- endif -%}
+  </div>
+</div>
+{% schema %}
+{ "name": "CL Sale bar", "tag": "div",
+  "settings": [
+    { "type": "inline_richtext", "id": "text", "label": "Text", "default": "Holiday sale: <b>Save $150</b>" },
+    { "type": "text", "id": "end", "label": "Sale ends (ISO date)", "info": "e.g. 2026-12-24T23:59:00-05:00. The bar hides itself after this time." } ],
+  "presets": [{ "name": "CL Sale bar" }] }
+{% endschema %}

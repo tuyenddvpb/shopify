@@ -1,0 +1,14 @@
+{% render 'ns-cl-head' %}
+<section class="cl" style="padding:clamp(28px,4vw,48px) 20px">
+  <div class="cl__wrap cl-stats">
+    {%- for block in section.blocks -%}<div {{ block.shopify_attributes }}><b>{{ block.settings.value }}</b><span>{{ block.settings.label }}</span></div>{%- endfor -%}
+  </div>
+</section>
+{% schema %}
+{ "name": "CL Stats row", "tag": "div",
+  "blocks": [{ "type": "stat", "name": "Stat", "settings": [
+    { "type": "text", "id": "value", "label": "Value", "default": "300 lb" },
+    { "type": "text", "id": "label", "label": "Label", "default": "Capacity" } ] }],
+  "max_blocks": 4,
+  "presets": [{ "name": "CL Stats row" }] }
+{% endschema %}

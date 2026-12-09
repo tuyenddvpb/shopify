@@ -1,0 +1,9 @@
+{%- comment -%} Image from a picker, or the product's Nth image as a fallback. Params: img, n, w, alt {%- endcomment -%}
+{%- liquid
+  assign i = img
+  if i == blank and product and n > 0
+    assign idx = n | minus: 1
+    assign i = product.images[idx]
+  endif
+-%}
+{%- if i != blank -%}{{ i | image_url: width: w | image_tag: loading: 'lazy', widths: '400, 700, 1000, 1400', sizes: '(min-width: 990px) 50vw, 100vw', alt: alt }}{%- endif -%}
