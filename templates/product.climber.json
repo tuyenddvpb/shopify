@@ -570,12 +570,6 @@
             "swatch_shape": "circle"
           }
         },
-        "upsell": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{%- assign up = all_products['adjustable-silicone-patella-knee-strap'] -%}\n{%- if up and up.available -%}{%- assign uv = up.selected_or_first_available_variant -%}\n<div class=\"cl-up\"><p class=\"cl-up__h\">Add to your setup</p>\n<div class=\"cl-up__r\">{%- if up.featured_image -%}<img src=\"{{ up.featured_image | image_url: width: 160 }}\" alt=\"\" width=\"64\" height=\"64\" loading=\"lazy\">{%- endif -%}\n<div><b>{{ up.title }}</b><small>Extra support for knee-friendly workouts</small><div class=\"cl-up__p\">{{ uv.price | money }}{%- if uv.compare_at_price > uv.price -%}<s>{{ uv.compare_at_price | money }}</s>{%- endif -%}</div></div>\n<button type=\"button\" class=\"cl-up__btn\" data-cl-up=\"{{ uv.id }}\">Add +</button></div></div>\n<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-cl-up]');if(!b||b.disabled)return;b.disabled=true;b.textContent='Adding…';fetch((window.Shopify&&Shopify.routes?Shopify.routes.root:'/')+'cart/add.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:[{id:+b.getAttribute('data-cl-up'),quantity:1}]})}).then(function(r){if(!r.ok)throw 0;b.textContent='Added ✓';if(window.publish&&window.PUB_SUB_EVENTS)publish(PUB_SUB_EVENTS.cartUpdate,{source:'cl-upsell'})}).catch(function(){b.disabled=false;b.textContent='Try again'})});</script>\n{%- endif -%}\n"
-          }
-        },
         "get": {
           "type": "custom_liquid",
           "settings": {
@@ -632,7 +626,6 @@
         "save",
         "swatches",
         "variant_picker",
-        "upsell",
         "get",
         "buy_buttons",
         "trust",
