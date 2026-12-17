@@ -113,7 +113,7 @@
           "settings": {
             "heading": "Size guide",
             "icon": "box",
-            "content": "<p>Pick by weight first, then check the thigh measurement (around the widest part of the back thigh).</p><table><tr><th>Size</th><th>Weight</th></tr><tr><td>XS</td><td>3–13 lb (1–6 kg)</td></tr><tr><td>S</td><td>13–25 lb (6–11 kg)</td></tr><tr><td>M</td><td>25–40 lb (11–18 kg)</td></tr><tr><td>L</td><td>40–60 lb (18–27 kg)</td></tr><tr><td>XL</td><td>60–90 lb (27–41 kg)</td></tr><tr><td>XXL</td><td>90+ lb (41+ kg)</td></tr></table><p><em>Confirm the thigh and length measurements for each size with your supplier before launch.</em></p>",
+            "content": "<p>Pick by weight first, then check the thigh measurement (around the widest part of the back thigh).</p><ul><li><strong>XS:</strong> 3–13 lb (1–6 kg)</li><li><strong>S:</strong> 13–25 lb (6–11 kg)</li><li><strong>M:</strong> 25–40 lb (11–18 kg)</li><li><strong>L:</strong> 40–60 lb (18–27 kg)</li><li><strong>XL:</strong> 60–90 lb (27–41 kg)</li><li><strong>XXL:</strong> 90+ lb (41+ kg)</li></ul><p><em>Confirm the thigh and length measurements for each size with your supplier before launch.</em></p>",
             "page": ""
           }
         }
