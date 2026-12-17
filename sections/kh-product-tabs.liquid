@@ -2,6 +2,12 @@
   Kindhand: product grid with filter tabs. The first tab shows a chosen collection or, if empty, all products.
   Later tabs without a collection are hidden.
 {%- endcomment -%}
+{{ 'component-card.css' | asset_url | stylesheet_tag }}
+{{ 'component-price.css' | asset_url | stylesheet_tag }}
+{{ 'component-rating.css' | asset_url | stylesheet_tag }}
+{{ 'quick-add.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+<script src="{{ 'quick-add.js' | asset_url }}" defer="defer"></script>
 {%- liquid
   assign limit = section.settings.products_to_show
 -%}
@@ -29,9 +35,9 @@
       -%}
       {%- if c != blank -%}
         <div class="kh-tabs__panel" id="KhTab-{{ block.id }}" role="tabpanel"{% unless forloop.first %} hidden{% endunless %}>
-          <ul class="kh-tabs__grid" role="list">
+          <ul class="kh-tabs__grid grid product-grid" role="list">
             {%- for product in c.products limit: limit -%}
-              <li class="kh-tabs__item">
+              <li class="kh-tabs__item grid__item">
                 {% render 'card-product',
                   card_product: product,
                   media_aspect_ratio: 'square',

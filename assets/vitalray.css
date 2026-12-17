@@ -1057,3 +1057,5 @@ body { background: #fff; }
 .kh-banner--plum .kh-banner__tagline { color: var(--kh-sun); }
 .kh-banner__blank { background-color: var(--kh-peach); background-image: radial-gradient(circle at 35% 40%, rgba(242,163,58,.35) 0 20%, transparent 21%), radial-gradient(circle at 70% 70%, rgba(31,122,109,.2) 0 24%, transparent 25%); }
 .kh-banner--sage .kh-banner__blank { background-color: var(--kh-mint); }
+.kh-tabs__grid.grid { display: grid; margin: 0; column-gap: 18px; row-gap: 18px; }
+.kh-tabs__grid .grid__item { width: auto; max-width: none; padding: 0; }
