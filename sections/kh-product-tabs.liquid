@@ -1,0 +1,100 @@
+{%- comment -%}
+  Kindhand: product grid with filter tabs. The first tab shows a chosen collection or, if empty, all products.
+  Later tabs without a collection are hidden.
+{%- endcomment -%}
+{%- liquid
+  assign limit = section.settings.products_to_show
+-%}
+<section class="kh-tabs vr-section vr-section--{{ section.settings.background }}" id="KhTabs-{{ section.id }}">
+  <div class="vr-container">
+    <div class="kh-tabs__head">
+      <h2 class="kh-tabs__title">{{ section.settings.heading }}</h2>
+      {%- if section.settings.view_all_label != blank -%}
+        <a class="kh-tabs__all" href="{{ routes.all_products_collection_url }}">{{ section.settings.view_all_label }} →</a>
+      {%- endif -%}
+    </div>
+    <div class="kh-tabs__nav" role="tablist">
+      {%- for block in section.blocks -%}
+        {%- if forloop.first or block.settings.collection != blank -%}
+          <button type="button" role="tab" class="kh-tabs__tab{% if forloop.first %} is-active{% endif %}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="KhTab-{{ block.id }}" {{ block.shopify_attributes }}>{{ block.settings.label }}</button>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+    {%- for block in section.blocks -%}
+      {%- liquid
+        assign c = block.settings.collection
+        if forloop.first and c == blank
+          assign c = collections.all
+        endif
+      -%}
+      {%- if c != blank -%}
+        <div class="kh-tabs__panel" id="KhTab-{{ block.id }}" role="tabpanel"{% unless forloop.first %} hidden{% endunless %}>
+          <ul class="kh-tabs__grid" role="list">
+            {%- for product in c.products limit: limit -%}
+              <li class="kh-tabs__item">
+                {% render 'card-product',
+                  card_product: product,
+                  media_aspect_ratio: 'square',
+                  image_shape: 'default',
+                  lazy_load: true,
+                  show_secondary_image: true,
+                  show_vendor: false,
+                  show_rating: true,
+                  section_id: section.id,
+                  quick_add: 'standard',
+                  product_view_context: 'collection'
+                %}
+              </li>
+            {%- else -%}
+              <li class="kh-tabs__empty">New products are on the way. Check back soon.</li>
+            {%- endfor -%}
+          </ul>
+        </div>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+  <script>
+    (function () {
+      var root = document.getElementById('KhTabs-{{ section.id }}');
+      if (!root) return;
+      root.querySelectorAll('.kh-tabs__tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          root.querySelectorAll('.kh-tabs__tab').forEach(function (t) { t.classList.remove('is-active'); t.setAttribute('aria-selected', 'false'); });
+          root.querySelectorAll('.kh-tabs__panel').forEach(function (p) { p.hidden = true; });
+          tab.classList.add('is-active'); tab.setAttribute('aria-selected', 'true');
+          var panel = document.getElementById(tab.getAttribute('aria-controls'));
+          if (panel) panel.hidden = false;
+        });
+      });
+    })();
+  </script>
+</section>
+
+{% schema %}
+{
+  "name": "KH Product tabs",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    {
+      "type": "select", "id": "background", "label": "Background", "default": "white",
+      "options": [ { "value": "white", "label": "White" }, { "value": "cream", "label": "Cream" }, { "value": "sage", "label": "Mint" } ]
+    },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Pet parent favorites" },
+    { "type": "text", "id": "view_all_label", "label": "View all label", "default": "View all" },
+    { "type": "range", "id": "products_to_show", "label": "Products per tab", "min": 4, "max": 12, "step": 1, "default": 8 }
+  ],
+  "blocks": [
+    {
+      "type": "tab",
+      "name": "Tab",
+      "limit": 6,
+      "settings": [
+        { "type": "text", "id": "label", "label": "Label", "default": "All" },
+        { "type": "collection", "id": "collection", "label": "Collection", "info": "First tab: empty shows all products. Other tabs are hidden until a collection is chosen." }
+      ]
+    }
+  ],
+  "presets": [ { "name": "KH Product tabs", "blocks": [ { "type": "tab" } ] } ]
+}
+{% endschema %}

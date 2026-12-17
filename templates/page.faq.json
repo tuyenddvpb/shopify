@@ -76,8 +76,8 @@
         "question_7": {
           "type": "question",
           "settings": {
-            "question": "I have a question about a product",
-            "answer": "<p>Email support@kindhandco.com and a real person will reply within one business day.</p>"
+            "question": "Is this product right for my pet?",
+            "answer": "<p>Every pet is different. Check the size and material details on each product page, and always supervise your pet with a new toy or product at first. Not sure? Email support@kindhandco.com and we'll help you choose.</p>"
           }
         }
       },
@@ -96,8 +96,8 @@
       "settings": {
         "background": "cream",
         "days": 60,
-        "heading": "Our 60-day guarantee",
-        "text": "<p>If you're not happy within 60 days of delivery, email us and we'll make it right. See our refund policy for details.</p>"
+        "heading": "Our 60-day happy pet guarantee",
+        "text": "<p>If your pet doesn't love it within 60 days of delivery, email us and we'll make it right. See our refund policy for details.</p>"
       }
     }
   },

@@ -10,17 +10,57 @@
 {
   "sections": {
     "hero": {
-      "type": "kh-promo-banner",
+      "type": "kh-hero-slides",
       "settings": {
-        "size": "hero",
-        "tone": "blush",
-        "image_side": "left",
-        "heading": "Welcome to our shop",
-        "tagline": "Everyday finds, made simple",
-        "text": "<p>Useful, well-made things for your home, kitchen and everyday routine. Free tracked shipping on every order.</p>",
-        "button_label": "Shop now",
-        "button_link": "shopify://collections/all"
-      }
+        "label": "Featured",
+        "autoplay_seconds": 6
+      },
+      "blocks": {
+        "slide_1": {
+          "type": "slide",
+          "settings": {
+            "text_color": "dark",
+            "align": "left",
+            "badge": "New arrivals",
+            "eyebrow": "For dogs, cats and the people who love them",
+            "heading": "Kind care for <em>every paw</em>",
+            "text": "<p>Thoughtful everyday essentials for grooming, play, rest and mealtime. Free tracked shipping on every order.</p>",
+            "button_label": "Shop all",
+            "button_link": "/collections/all"
+          }
+        },
+        "slide_2": {
+          "type": "slide",
+          "settings": {
+            "text_color": "dark",
+            "align": "left",
+            "badge": "Grooming",
+            "eyebrow": "Less shedding, more cuddles",
+            "heading": "Grooming that feels like <em>a pet</em>",
+            "text": "<p>Gentle tools that turn brushing time into bonding time.</p>",
+            "button_label": "Shop grooming",
+            "button_link": "/collections/all"
+          }
+        },
+        "slide_3": {
+          "type": "slide",
+          "settings": {
+            "text_color": "dark",
+            "align": "left",
+            "badge": "60-day returns",
+            "eyebrow": "Try it at home",
+            "heading": "Happy pet, or <em>your money back</em>",
+            "text": "<p>If your pet doesn't love it within 60 days of delivery, email us and we'll make it right.</p>",
+            "button_label": "Shop now",
+            "button_link": "/collections/all"
+          }
+        }
+      },
+      "block_order": [
+        "slide_1",
+        "slide_2",
+        "slide_3"
+      ]
     },
     "trust": {
       "type": "vr-trust-bar",
@@ -72,33 +112,57 @@
       "type": "kh-category-tiles",
       "settings": {
         "background": "white",
-        "eyebrow": "Collections",
-        "heading": "Shop by category",
-        "columns": 4
+        "eyebrow": "Shop by category",
+        "heading": "Made for every pet home",
+        "columns": 3
       },
       "blocks": {
         "tile_1": {
           "type": "tile",
           "settings": {
-            "collection": "home-living"
+            "title": "Dogs",
+            "subtitle": "Walks, play and rest",
+            "link": "/collections/all"
           }
         },
         "tile_2": {
           "type": "tile",
           "settings": {
-            "collection": "kitchen"
+            "title": "Cats",
+            "subtitle": "Play, scratch and nap",
+            "link": "/collections/all"
           }
         },
         "tile_3": {
           "type": "tile",
           "settings": {
-            "collection": "beauty-care"
+            "title": "Grooming",
+            "subtitle": "Brushes, gloves and care",
+            "link": "/collections/all"
           }
         },
         "tile_4": {
           "type": "tile",
           "settings": {
-            "collection": "fashion-accessories"
+            "title": "Toys & Play",
+            "subtitle": "Keep them busy and happy",
+            "link": "/collections/all"
+          }
+        },
+        "tile_5": {
+          "type": "tile",
+          "settings": {
+            "title": "Beds & Comfort",
+            "subtitle": "Cozy spots to unwind",
+            "link": "/collections/all"
+          }
+        },
+        "tile_6": {
+          "type": "tile",
+          "settings": {
+            "title": "Feeding & Water",
+            "subtitle": "Slow feeders and fountains",
+            "link": "/collections/all"
           }
         }
       },
@@ -106,157 +170,148 @@
         "tile_1",
         "tile_2",
         "tile_3",
-        "tile_4"
+        "tile_4",
+        "tile_5",
+        "tile_6"
       ]
     },
-    "trending": {
-      "type": "featured-collection",
-      "settings": {
-        "collection": "trending-now",
-        "title": "Trending now",
-        "heading_size": "h1",
-        "show_description": false,
-        "description_style": "body",
-        "products_to_show": 8,
-        "columns_desktop": 4,
-        "enable_desktop_slider": true,
-        "full_width": false,
-        "show_view_all": true,
-        "view_all_style": "outline",
-        "color_scheme": "scheme-5",
-        "image_ratio": "square",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": true,
-        "quick_add": "standard",
-        "columns_mobile": "2",
-        "swipe_on_mobile": true,
-        "padding_top": 48,
-        "padding_bottom": 48
-      }
-    },
-    "banner_home": {
-      "type": "kh-promo-banner",
-      "settings": {
-        "size": "regular",
-        "tone": "sand",
-        "image_side": "right",
-        "collection": "home-living",
-        "heading": "Home & Living",
-        "tagline": "Make every room work for you",
-        "text": "<p>Smart storage, cozy comforts and little upgrades that make home feel easier.</p>",
-        "button_label": "Shop now"
-      }
-    },
-    "banner_kitchen": {
-      "type": "kh-promo-banner",
-      "settings": {
-        "size": "regular",
-        "tone": "sage",
-        "image_side": "left",
-        "collection": "kitchen",
-        "heading": "Kitchen",
-        "tagline": "Upgrade your kitchen life",
-        "text": "<p>Practical tools for everyday cooking, family dinners and easy clean-up.</p>",
-        "button_label": "Shop now"
-      }
-    },
-    "best": {
-      "type": "featured-collection",
-      "settings": {
-        "collection": "best-sellers",
-        "title": "Best sellers",
-        "heading_size": "h1",
-        "description": "<p>Our customers keep coming back for these.</p>",
-        "show_description": true,
-        "description_style": "body",
-        "products_to_show": 8,
-        "columns_desktop": 4,
-        "enable_desktop_slider": true,
-        "full_width": false,
-        "show_view_all": true,
-        "view_all_style": "outline",
-        "color_scheme": "scheme-5",
-        "image_ratio": "square",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": true,
-        "quick_add": "standard",
-        "columns_mobile": "2",
-        "swipe_on_mobile": true,
-        "padding_top": 48,
-        "padding_bottom": 48
-      }
-    },
-    "banner_beauty": {
-      "type": "kh-promo-banner",
-      "settings": {
-        "size": "regular",
-        "tone": "blush",
-        "image_side": "right",
-        "collection": "beauty-care",
-        "heading": "Beauty & Care",
-        "tagline": "A little self-care, every day",
-        "text": "<p>Simple tools and essentials for your daily routine.</p>",
-        "button_label": "Shop now"
-      }
-    },
-    "banner_fashion": {
-      "type": "kh-promo-banner",
-      "settings": {
-        "size": "regular",
-        "tone": "plum",
-        "image_side": "left",
-        "collection": "fashion-accessories",
-        "heading": "Fashion & Accessories",
-        "tagline": "Comfort you can wear",
-        "text": "<p>Easy, comfortable pieces you will reach for again and again.</p>",
-        "button_label": "Shop now"
-      }
-    },
-    "why": {
-      "type": "vr-features",
+    "favorites": {
+      "type": "kh-product-tabs",
       "settings": {
         "background": "cream",
-        "eyebrow": "Why shop with us",
-        "heading": "Simple shopping, done right",
-        "columns": "3",
-        "numbered": false,
-        "video_ratio": "square"
+        "heading": "Pet parent favorites",
+        "view_all_label": "View all",
+        "products_to_show": 8
       },
       "blocks": {
-        "feature_1": {
-          "type": "feature",
+        "tab_1": {
+          "type": "tab",
           "settings": {
-            "icon": "check",
-            "title": "Picked with care",
-            "text": "<p>We choose practical products that solve everyday problems, and we test them before they go on the shelf.</p>"
+            "label": "All"
           }
         },
-        "feature_2": {
-          "type": "feature",
+        "tab_2": {
+          "type": "tab",
           "settings": {
-            "icon": "truck",
-            "title": "Free tracked shipping",
-            "text": "<p>Every order ships free with tracking to the US, Canada, the UK and Australia.</p>"
+            "label": "Dogs"
           }
         },
-        "feature_3": {
-          "type": "feature",
+        "tab_3": {
+          "type": "tab",
           "settings": {
-            "icon": "heart",
-            "title": "60-day easy returns",
-            "text": "<p>Not happy within 60 days of delivery? Email us and we'll make it right.</p>"
+            "label": "Cats"
+          }
+        },
+        "tab_4": {
+          "type": "tab",
+          "settings": {
+            "label": "Grooming"
+          }
+        },
+        "tab_5": {
+          "type": "tab",
+          "settings": {
+            "label": "Toys"
           }
         }
       },
       "block_order": [
-        "feature_1",
-        "feature_2",
-        "feature_3"
+        "tab_1",
+        "tab_2",
+        "tab_3",
+        "tab_4",
+        "tab_5"
       ]
+    },
+    "why": {
+      "type": "vr-media-text",
+      "settings": {
+        "background": "white",
+        "pattern": false,
+        "layout": "left",
+        "image_ratio": "portrait",
+        "use_product_image": false,
+        "product_image_index": 1,
+        "eyebrow": "Why Kindhand",
+        "heading": "Everyday care, <em>made kinder</em>",
+        "text": "<p>We look for simple, well-made products that make life with pets easier, and we stand behind every one.</p>",
+        "use_product_description": false,
+        "button_label": "Shop all",
+        "button_link": "/collections/all",
+        "card_icon": "heart",
+        "card_title": "60-day returns",
+        "card_text": "Love it or send it back",
+        "card_position": "bottom"
+      },
+      "blocks": {
+        "b1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "check",
+            "title": "Picked with pet parents in mind",
+            "text": "Practical products that solve real everyday problems."
+          }
+        },
+        "b2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "leaf",
+            "title": "Safe, easy-care materials",
+            "text": "Pet-friendly materials that are easy to clean."
+          }
+        },
+        "b3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "truck",
+            "title": "Free tracked shipping",
+            "text": "To the US, Canada, the UK and Australia."
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ]
+    },
+    "spotlight": {
+      "type": "kh-promo-banner",
+      "settings": {
+        "size": "regular",
+        "tone": "sage",
+        "image_side": "right",
+        "heading": "Grooming made gentle",
+        "tagline": "Less fur on the couch",
+        "text": "<p>Brushes and grooming gloves that pets actually enjoy. Five minutes a day keeps shedding under control.</p>",
+        "button_label": "Shop grooming",
+        "button_link": "/collections/all"
+      }
+    },
+    "videos": {
+      "type": "vr-video-reviews",
+      "settings": {
+        "background": "white",
+        "show_ratings": false,
+        "eyebrow": "Real pets",
+        "heading": "Happy pets, happy homes",
+        "subheading": "Short videos from Kindhand families. Tap a video to turn the sound on.",
+        "button_label": "Shop all",
+        "button_link": "/collections/all"
+      }
+    },
+    "spotlight2": {
+      "type": "kh-promo-banner",
+      "settings": {
+        "size": "regular",
+        "tone": "blush",
+        "image_side": "left",
+        "heading": "Mealtime, slowed down",
+        "tagline": "For fast eaters",
+        "text": "<p>Slow feeders and lick mats that turn a gulp into a calm, healthy meal.</p>",
+        "button_label": "Shop feeding",
+        "button_link": "/collections/all"
+      }
     },
     "newsletter": {
       "type": "newsletter",
@@ -270,14 +325,14 @@
         "heading_1": {
           "type": "heading",
           "settings": {
-            "heading": "Join our list",
+            "heading": "Join the pack",
             "heading_size": "h1"
           }
         },
         "paragraph_2": {
           "type": "paragraph",
           "settings": {
-            "text": "<p>New arrivals, restocks and members-only offers. No spam.</p>"
+            "text": "<p>Pet care tips, new arrivals and members-only offers. No spam.</p>"
           }
         },
         "email_form_3": {
@@ -296,13 +351,11 @@
     "hero",
     "trust",
     "categories",
-    "trending",
-    "banner_home",
-    "banner_kitchen",
-    "best",
-    "banner_beauty",
-    "banner_fashion",
+    "favorites",
     "why",
+    "spotlight",
+    "videos",
+    "spotlight2",
     "newsletter"
   ]
 }

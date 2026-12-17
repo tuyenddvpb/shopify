@@ -14,9 +14,9 @@
       "settings": {
         "background": "cream",
         "eyebrow": "Our story",
-        "heading": "Everyday finds, <em>picked with care</em>",
-        "text": "<p>Kindhand started with a simple idea: shopping for the little things that make life easier should be easy too.</p>",
-        "button_label": "Shop all products",
+        "heading": "Kind care for <em>every paw</em>",
+        "text": "<p>Kindhand started with a simple idea: the little things that make life with pets easier should be easy to find, and good enough to trust.</p>",
+        "button_label": "Shop all",
         "button_link": "/collections/all"
       }
     },
@@ -30,14 +30,14 @@
         "use_product_image": false,
         "product_image_index": 1,
         "eyebrow": "What we do",
-        "heading": "Practical products, fairly priced",
-        "text": "<p>We look for useful products for the home, the kitchen and your daily routine, check them before they go on the shelf, and ship every order free with tracking.</p><p>If something isn't right, a real person replies within one business day.</p>",
+        "heading": "Everyday essentials for happy pets",
+        "text": "<p>We look for simple, well-made products for grooming, play, rest and mealtime, check them before they go on the shelf, and ship every order free with tracking.</p><p>If something isn't right, a real person replies within one business day.</p>",
         "use_product_description": false,
         "button_label": "",
         "button_link": "",
-        "card_icon": "truck",
-        "card_title": "Free tracked shipping",
-        "card_text": "On every order",
+        "card_icon": "heart",
+        "card_title": "60-day returns",
+        "card_text": "Love it or send it back",
         "card_position": "bottom"
       },
       "blocks": {},
@@ -48,7 +48,7 @@
       "settings": {
         "background": "cream",
         "eyebrow": "Our promise",
-        "heading": "Simple shopping, done right",
+        "heading": "Pet parents helping pet parents",
         "subheading": "",
         "columns": "3",
         "numbered": false,
@@ -62,7 +62,7 @@
           "settings": {
             "icon": "check",
             "title": "Picked with care",
-            "text": "<p>Every product is chosen to solve a real everyday problem.</p>"
+            "text": "<p>Every product is chosen to solve a real everyday problem for pets and their people.</p>"
           }
         },
         "feature_2": {
@@ -93,8 +93,8 @@
       "settings": {
         "background": "cream",
         "days": 60,
-        "heading": "Our 60-day guarantee",
-        "text": "<p>If you're not happy within 60 days of delivery, email us and we'll make it right. See our refund policy for details.</p>"
+        "heading": "Our 60-day happy pet guarantee",
+        "text": "<p>If your pet doesn't love it within 60 days of delivery, email us and we'll make it right. See our refund policy for details.</p>"
       }
     }
   },

@@ -14,7 +14,7 @@
       {%- for block in section.blocks -%}
         {%- assign c = block.settings.collection -%}
         {%- assign title = block.settings.title | default: c.title | default: 'Category' -%}
-        {%- assign link = c.url | default: routes.all_products_collection_url -%}
+        {%- assign link = block.settings.link | default: c.url | default: routes.all_products_collection_url -%}
         {%- assign img = block.settings.image | default: c.image | default: c.products.first.featured_image -%}
         <a class="kh-cats__tile kh-tone--{{ forloop.index0 | modulo: 4 }}" href="{{ link }}" {{ block.shopify_attributes }} data-vr-reveal>
           {%- if img != blank -%}
@@ -22,7 +22,7 @@
           {%- else -%}
             <span class="kh-cats__blank" aria-hidden="true">{{ title | slice: 0 }}</span>
           {%- endif -%}
-          <span class="kh-cats__label">{{ title }} <span aria-hidden="true">→</span></span>
+          <span class="kh-cats__label">{{ title }} <span aria-hidden="true">→</span>{%- if block.settings.subtitle != blank -%}<small class="kh-cats__sub">{{ block.settings.subtitle }}</small>{%- endif -%}</span>
         </a>
       {%- endfor -%}
     </div>
@@ -58,6 +58,8 @@
       "settings": [
         { "type": "collection", "id": "collection", "label": "Collection" },
         { "type": "text", "id": "title", "label": "Title", "info": "Leave empty to use the collection name." },
+        { "type": "text", "id": "subtitle", "label": "Subtitle" },
+        { "type": "url", "id": "link", "label": "Link", "info": "Optional. Defaults to the collection." },
         { "type": "image_picker", "id": "image", "label": "Image", "info": "Optional. Uses the collection image or its first product when empty." }
       ]
     }
