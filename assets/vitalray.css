@@ -1067,3 +1067,11 @@ body { background: #fff; }
   .kh-cats__sub { font-size: 1.2rem; }
   .kh-cats__blank { font-size: 6rem; align-items: start; padding-top: 14%; }
 }
+.kh-pdp-sub { margin: .2rem 0 1rem; font-size: 1.6rem; color: var(--kh-ink, #2d2a32); }
+.kh-weight { margin: 1.4rem 0 .6rem; padding: 1.4rem; border-radius: 16px; background: var(--kh-mint, #eef6f3); }
+.kh-weight__q { margin: 0 0 1rem; font-size: 1.5rem; }
+.kh-weight__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.kh-weight__grid button { font: inherit; font-weight: 700; font-size: 1.4rem; padding: 10px 6px; border: 1.5px solid #cfe3dd; border-radius: 12px; background: #fff; color: var(--kh-ink, #2d2a32); cursor: pointer; line-height: 1.2; }
+.kh-weight__grid button small { display: block; font-weight: 500; font-size: 1.15rem; opacity: .7; }
+.kh-weight__grid button.is-on, .kh-weight__grid button:hover { border-color: var(--kh-teal, #1f7a6d); box-shadow: 0 0 0 1px var(--kh-teal, #1f7a6d) inset; }
+.kh-weight__note { margin: 1rem 0 0; font-size: 1.25rem; opacity: .75; }
