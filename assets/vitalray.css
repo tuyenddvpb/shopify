@@ -1061,3 +1061,9 @@ body { background: #fff; }
 .kh-tabs__grid .grid__item { width: auto; max-width: none; padding: 0; }
 .kh-paw-fill { display: block; position: absolute; inset: 0; background-color: var(--kh-mint);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 48 48'%3E%3Cg fill='%231f7a6d' fill-opacity='.10'%3E%3Cellipse cx='11' cy='20' rx='4.6' ry='6'/%3E%3Cellipse cx='19.5' cy='11.5' rx='4.8' ry='6.4'/%3E%3Cellipse cx='29.5' cy='11.5' rx='4.8' ry='6.4'/%3E%3Cellipse cx='38' cy='20' rx='4.6' ry='6'/%3E%3Cpath d='M24 23c-7.5 0-13.5 8.2-13.5 13.4 0 4.6 4 6.6 8 6.6 2.4 0 3.6-1 5.5-1s3.1 1 5.5 1c4 0 8-2 8-6.6C37.5 31.2 31.5 23 24 23Z'/%3E%3C/g%3E%3C/svg%3E"); }
+@media screen and (max-width: 749px) {
+  .kh-cats__label { left: 12px; right: 12px; bottom: 12px; font-size: 1.6rem; line-height: 1.25; }
+  .kh-cats__label > span[aria-hidden] { display: none; }
+  .kh-cats__sub { font-size: 1.2rem; }
+  .kh-cats__blank { font-size: 6rem; align-items: start; padding-top: 14%; }
+}
