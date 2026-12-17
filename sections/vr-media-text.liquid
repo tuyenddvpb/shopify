@@ -14,7 +14,7 @@
         {%- if img != blank -%}
           {{ img | image_url: width: 1400 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 50vw, 100vw', widths: '600, 900, 1200, 1400' }}
         {%- else -%}
-          {{ 'lifestyle-2' | placeholder_svg_tag: 'placeholder-svg' }}
+          <span class="kh-banner__blank kh-paw-fill" aria-hidden="true"></span>
         {%- endif -%}
       </div>
       {%- if section.settings.card_title != blank -%}
