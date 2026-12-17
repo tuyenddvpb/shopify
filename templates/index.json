@@ -39,7 +39,7 @@
             "heading": "Grooming that feels like <em>a pet</em>",
             "text": "<p>Gentle tools that turn brushing time into bonding time.</p>",
             "button_label": "Shop grooming",
-            "button_link": "/collections/all"
+            "button_link": "/collections/grooming"
           }
         },
         "slide_3": {
@@ -122,7 +122,7 @@
           "settings": {
             "title": "Dogs",
             "subtitle": "Walks, play and rest",
-            "link": "/collections/all"
+            "collection": "dogs"
           }
         },
         "tile_2": {
@@ -130,7 +130,7 @@
           "settings": {
             "title": "Cats",
             "subtitle": "Play, scratch and nap",
-            "link": "/collections/all"
+            "collection": "cats"
           }
         },
         "tile_3": {
@@ -138,7 +138,7 @@
           "settings": {
             "title": "Grooming",
             "subtitle": "Brushes, gloves and care",
-            "link": "/collections/all"
+            "collection": "grooming"
           }
         },
         "tile_4": {
@@ -146,7 +146,7 @@
           "settings": {
             "title": "Toys & Play",
             "subtitle": "Keep them busy and happy",
-            "link": "/collections/all"
+            "collection": "toys-play"
           }
         },
         "tile_5": {
@@ -154,7 +154,7 @@
           "settings": {
             "title": "Beds & Comfort",
             "subtitle": "Cozy spots to unwind",
-            "link": "/collections/all"
+            "collection": "beds-comfort"
           }
         },
         "tile_6": {
@@ -162,7 +162,7 @@
           "settings": {
             "title": "Feeding & Water",
             "subtitle": "Slow feeders and fountains",
-            "link": "/collections/all"
+            "collection": "feeding-water"
           }
         }
       },
@@ -193,25 +193,29 @@
         "tab_2": {
           "type": "tab",
           "settings": {
-            "label": "Dogs"
+            "label": "Dogs",
+            "collection": "dogs"
           }
         },
         "tab_3": {
           "type": "tab",
           "settings": {
-            "label": "Cats"
+            "label": "Cats",
+            "collection": "cats"
           }
         },
         "tab_4": {
           "type": "tab",
           "settings": {
-            "label": "Grooming"
+            "label": "Grooming",
+            "collection": "grooming"
           }
         },
         "tab_5": {
           "type": "tab",
           "settings": {
-            "label": "Toys"
+            "label": "Toys",
+            "collection": "toys-play"
           }
         }
       },
@@ -285,7 +289,7 @@
         "tagline": "Less fur on the couch",
         "text": "<p>Brushes and grooming gloves that pets actually enjoy. Five minutes a day keeps shedding under control.</p>",
         "button_label": "Shop grooming",
-        "button_link": "/collections/all"
+        "button_link": "/collections/grooming"
       }
     },
     "videos": {
@@ -310,7 +314,7 @@
         "tagline": "For fast eaters",
         "text": "<p>Slow feeders and lick mats that turn a gulp into a calm, healthy meal.</p>",
         "button_label": "Shop feeding",
-        "button_link": "/collections/all"
+        "button_link": "/collections/feeding-water"
       }
     },
     "newsletter": {
