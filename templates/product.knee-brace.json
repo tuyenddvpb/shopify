@@ -25,7 +25,7 @@
         "perks": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<ul class=\"vr-perks\" role=\"list\"><li>{% render 'vr-icon', name: 'shield', size: 18 %}<span><strong>Both back knees</strong> support the sore knee and the one doing extra work</span></li><li>{% render 'vr-icon', name: 'check', size: 18 %}<span><strong>Built-in metal splints</strong> help keep the knee joints steady</span></li><li>{% render 'vr-icon', name: 'lock', size: 18 %}<span><strong>Built-in harness</strong> anchors over the back and neck so the wraps do not slide down</span></li><li>{% render 'vr-icon', name: 'heart', size: 18 %}<span><strong>For everyday mobility</strong> senior dogs, stiff joints, weak back legs</span></li></ul>"
+            "custom_liquid": "<ul class=\"vr-perks kh-perks\" role=\"list\"><li>{% render 'vr-icon', name: 'check', size: 18 %}<span>Extra support for both knees before or after knee surgery, with your vet's okay</span></li><li>{% render 'vr-icon', name: 'heart', size: 18 %}<span>Helps with CCL/ACL injuries, a loose kneecap, arthritis, hip and joint stiffness and weak back legs</span></li><li>{% render 'vr-icon', name: 'shield', size: 18 %}<span>Built-in metal splints help steady and protect both knees</span></li><li>{% render 'vr-icon', name: 'arrow', size: 18 %}<span>Helps your dog get up, walk and climb stairs with more confidence</span></li><li>{% render 'vr-icon', name: 'lock', size: 18 %}<span>Harness design with a neck buckle and back straps, so it does not slide down</span></li><li>{% render 'vr-icon', name: 'sparkle', size: 18 %}<span>Triangle back connector spreads pressure evenly for all-day comfort</span></li></ul>"
           }
         },
         "vr_price": {
@@ -48,16 +48,10 @@
             "show_gift_card_recipient": false
           }
         },
-        "vr_stock": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{% render 'vr-buybox', product: product, part: 'stock' %}<ul class=\"vr-minitrust\" role=\"list\"><li>{% render 'vr-icon', name: 'truck', size: 18 %}Free tracked shipping</li><li>{% render 'vr-icon', name: 'return', size: 18 %}Free size exchange</li><li>{% render 'vr-icon', name: 'lock', size: 18 %}Secure checkout</li></ul>"
-          }
-        },
         "guarantee": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<div class=\"vr-pdp-guarantee\"><span class=\"vr-icon\">{% render 'vr-icon', name: 'shield', size: 20 %}</span><div><strong>60-day money-back guarantee</strong>If it is not the right fit for your dog, you have 60 days from delivery to return it.</div></div>"
+            "custom_liquid": "<div class=\"vr-pdp-guarantee kh-riskfree\"><span class=\"vr-icon\">{% render 'vr-icon', name: 'shield', size: 20 %}</span><div><small>RISK-FREE PURCHASE</small><strong>60-day money-back guarantee</strong>Try it with confidence. If it is not the right fit for your dog, you are covered for 60 days.</div></div>"
           }
         },
         "tab_box": {
@@ -72,7 +66,7 @@
         "tab_shipping": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Shipping & returns",
+            "heading": "Tracked shipping",
             "icon": "truck",
             "content": "<p><strong>Free tracked shipping</strong> to the US, Canada, the UK and Australia.</p><ul><li>Processing: 1–3 business days</li><li>Delivery: 7–15 business days (US), 10–20 business days (Canada, UK, Australia)</li></ul><p><strong>Free size exchange</strong> and a <strong>60-day money-back guarantee</strong>. See our <a href=\"/policies/shipping-policy\">Shipping Policy</a> and <a href=\"/policies/refund-policy\">Refund Policy</a>.</p>",
             "page": ""
@@ -81,16 +75,16 @@
         "tab_safety": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Safety",
-            "icon": "heart",
-            "content": "<ul><li>This brace is a support aid, not a treatment. Ask your vet to check your dog's knees, especially after a sudden limp.</li><li>Do not leave the brace on overnight or while your dog is unsupervised.</li><li>Check the skin under the straps every day. Stop using it if you see redness or sores.</li></ul>",
+            "heading": "Size guide & safety",
+            "icon": "box",
+            "content": "<p>Measure with a soft tape: <strong>belly girth</strong> (widest part of the belly), <strong>neck girth</strong> and <strong>leg girth</strong> (around the back thigh, above the knee). Belly girth decides the size.</p><ul><li><strong>XS:</strong> belly 22 in (56 cm) · neck 8.7–12.2 in (22–31 cm) · leg 8.7–11 in (22–28 cm)</li><li><strong>S:</strong> belly 26 in (66 cm) · neck 8.7–12.2 in (22–31 cm) · leg 8.7–11 in (22–28 cm)</li><li><strong>M:</strong> belly 30.3 in (77 cm) · neck 9.1–15 in (23–38 cm) · leg 9.1–11.8 in (23–30 cm)</li><li><strong>L:</strong> belly 35 in (89 cm) · neck 9.1–15 in (23–38 cm) · leg 9.1–11.8 in (23–30 cm)</li><li><strong>XL:</strong> belly 39.8 in (101 cm) · neck 9.1–17.3 in (23–44 cm) · leg 11–14.2 in (28–36 cm)</li><li><strong>XXL:</strong> belly 42.9 in (109 cm) · neck 9.1–17.3 in (23–44 cm) · leg 11–14.2 in (28–36 cm)</li></ul><p>If your measurement is close to the maximum, choose the larger size. Sizes are measured by hand and may vary by about 1–2 cm.</p><p><strong>Safety:</strong> this brace is a support aid, not a treatment. Ask your vet about any sudden limp. Do not leave it on overnight or while your dog is unsupervised, and check the skin under the straps every day.</p>",
             "page": ""
           }
         },
         "subtitle": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<p class=\"kh-pdp-sub\">Steady support for <strong>both back knees</strong>, in one harness that stays put.</p>"
+            "custom_liquid": "<p class=\"kh-pdp-hook\">Support both back knees, <span>gently and at home.</span></p>"
           }
         },
         "size_helper": {
@@ -102,19 +96,46 @@
         "tab_wear": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "How to put it on",
+            "heading": "How to wear",
             "icon": "stopwatch",
             "content": "<ol><li><strong>Neck:</strong> place the harness over your dog's back and fasten the safety buckle around the neck.</li><li><strong>Legs:</strong> wrap a brace around each back leg. The side with the elastic fabric goes to the back of the leg. Lift the brace slightly forward and upward for a better hold.</li><li><strong>Back straps:</strong> pass the two back straps through the loops on the leg braces and fasten them.</li><li><strong>Adjust:</strong> tighten the hook-and-loop straps on each leg until snug. You should fit two fingers under each strap.</li></ol><p>Start with 15–30 minute sessions and check the skin for rubbing. Build up wear time slowly.</p>",
             "page": ""
           }
         },
-        "tab_size": {
+        "exchange": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"kh-exchange\">{% render 'vr-icon', name: 'return', size: 18 %} <strong>Free size exchange</strong> included if the fit is not right.</p>"
+          }
+        },
+        "tab_guarantee": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Size guide",
-            "icon": "box",
-            "content": "<p>Measure with a soft tape: <strong>belly girth</strong> (widest part of the belly), <strong>neck girth</strong> and <strong>leg girth</strong> (around the back thigh, above the knee). Belly girth decides the size.</p><ul><li><strong>XS:</strong> belly 22 in (56 cm) · neck 8.7–12.2 in (22–31 cm) · leg 8.7–11 in (22–28 cm)</li><li><strong>S:</strong> belly 26 in (66 cm) · neck 8.7–12.2 in (22–31 cm) · leg 8.7–11 in (22–28 cm)</li><li><strong>M:</strong> belly 30.3 in (77 cm) · neck 9.1–15 in (23–38 cm) · leg 9.1–11.8 in (23–30 cm)</li><li><strong>L:</strong> belly 35 in (89 cm) · neck 9.1–15 in (23–38 cm) · leg 9.1–11.8 in (23–30 cm)</li><li><strong>XL:</strong> belly 39.8 in (101 cm) · neck 9.1–17.3 in (23–44 cm) · leg 11–14.2 in (28–36 cm)</li><li><strong>XXL:</strong> belly 42.9 in (109 cm) · neck 9.1–17.3 in (23–44 cm) · leg 11–14.2 in (28–36 cm)</li></ul><p>If your measurement is close to the maximum, choose the larger size. Sizes are measured by hand and may vary by about 1–2 cm.</p>",
+            "heading": "Guarantee",
+            "icon": "heart",
+            "content": "<p><strong>Love it or your money back.</strong> You have 60 days from delivery to try the brace. If it does not help your dog the way you hoped, email support@kindhandco.com for a full refund or a free size exchange.</p>",
             "page": ""
+          }
+        },
+        "tab_love": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Love it or your money back",
+            "icon": "return",
+            "content": "<p>We want your dog to feel better, not just to sell a brace. If the size is wrong, we exchange it for free. If it is not right for your dog, return it within 60 days for a refund. See our <a href=\"/policies/refund-policy\">Refund Policy</a>.</p>",
+            "page": ""
+          }
+        },
+        "vr_stock2": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<ul class=\"vr-minitrust\" role=\"list\"><li>{% render 'vr-icon', name: 'truck', size: 18 %}Free tracked shipping</li><li>{% render 'vr-icon', name: 'return', size: 18 %}60-day returns</li><li>{% render 'vr-icon', name: 'lock', size: 18 %}Secure checkout</li></ul>"
+          }
+        },
+        "vr_stock": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'vr-buybox', product: product, part: 'stock' %}"
           }
         }
       },
@@ -123,16 +144,19 @@
         "vr_title",
         "subtitle",
         "perks",
-        "vr_price",
         "size_helper",
+        "vr_stock",
+        "vr_price",
         "variant_picker",
         "buy_buttons",
-        "vr_stock",
+        "exchange",
         "guarantee",
+        "vr_stock2",
         "tab_wear",
-        "tab_size",
+        "tab_guarantee",
         "tab_box",
         "tab_shipping",
+        "tab_love",
         "tab_safety"
       ],
       "settings": {
@@ -151,7 +175,22 @@
         "padding_bottom": 36
       }
     },
-    "details": {
+    "happy": {
+      "type": "apps",
+      "blocks": {
+        "jm_carousel": {
+          "type": "shopify://apps/judge-me-reviews/blocks/cards_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "jm_carousel"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "struggle": {
       "type": "vr-media-text",
       "settings": {
         "background": "cream",
@@ -160,11 +199,11 @@
         "image_ratio": "portrait",
         "use_product_image": true,
         "source_product": "",
-        "product_image_index": 2,
-        "eyebrow": "When the back legs start to slip",
-        "heading": "Watching your dog struggle is <em>the hardest part</em>",
-        "text": "",
-        "use_product_description": true,
+        "product_image_index": 3,
+        "eyebrow": "You are not alone",
+        "heading": "Watching your dog struggle… <em>and not knowing what to do</em>",
+        "text": "<p>Few things are harder than seeing your dog limp, hesitate before the stairs, or look up at you because getting up has become hard. You start to wonder if you are doing enough.</p><p>Knee ligament injuries are among the most common reasons dogs go lame in a back leg, and surgery for one leg often costs thousands of dollars, with weeks of crate rest afterwards. For many dogs, vets also suggest conservative care first: rest, a healthy weight and a supportive brace to steady the joint. That is what this brace is made for. It is not a miracle and not a replacement for your vet. It is a practical way to support your dog at home, and to protect the other leg too.</p>",
+        "use_product_description": false,
         "button_label": "",
         "button_link": "",
         "card_icon": "heart",
@@ -173,141 +212,425 @@
         "card_position": "bottom"
       }
     },
-    "steps": {
+    "recovery": {
+      "type": "vr-media-text",
+      "settings": {
+        "background": "white",
+        "pattern": false,
+        "layout": "right",
+        "image_ratio": "portrait",
+        "use_product_image": true,
+        "source_product": "",
+        "product_image_index": 2,
+        "eyebrow": "Gentle, safe, at home",
+        "heading": "Support their recovery, <em>gently and at home</em>",
+        "text": "<p>This is not a simple compression sleeve. Each leg wrap has built-in metal splints that help limit the painful wobble of an unstable knee, and the wraps connect to a harness that buckles at the neck and runs along the back, so the brace stays where you put it. No sliding, no constant readjusting.</p><p>And it supports <strong>both back knees at once</strong>. When one knee is hurt, the other back leg takes on extra work and becomes the next joint at risk. One brace covers both, from day one.</p>",
+        "use_product_description": false,
+        "button_label": "Choose your size",
+        "button_link": "#MainContent",
+        "card_icon": "shield",
+        "card_title": "Metal splints",
+        "card_text": "Steady support for each knee",
+        "card_position": "top"
+      }
+    },
+    "how": {
       "type": "vr-features",
       "blocks": {
-        "feature_1": {
+        "f1": {
           "type": "feature",
           "settings": {
             "icon": "shield",
-            "title": "Steadies the knee",
-            "text": "<p>Leg wraps with built-in metal splints help limit the wobble of a weak knee.</p>"
+            "title": "Supports the knee joint",
+            "text": "<p>The leg wraps hold the knee in a steadier position and reduce the wobble from a weak ligament or arthritis.</p>"
           }
         },
-        "feature_2": {
+        "f2": {
           "type": "feature",
           "settings": {
             "icon": "heart",
-            "title": "Eases the load",
-            "text": "<p>Less side-to-side movement means less strain on the joint during walks.</p>"
+            "title": "Reduces strain",
+            "text": "<p>By limiting harmful movement, the brace takes pressure off sore ligaments and joints during walks.</p>"
           }
         },
-        "feature_3": {
+        "f3": {
+          "type": "feature",
+          "settings": {
+            "icon": "arrow",
+            "title": "Helps mobility",
+            "text": "<p>With steadier knees, many dogs walk more evenly and feel more confident getting up and on the stairs.</p>"
+          }
+        },
+        "f4": {
           "type": "feature",
           "settings": {
             "icon": "check",
             "title": "Protects the other leg",
-            "text": "<p>Dogs lean on the good leg when one hurts. Bracing both sides shares the work.</p>"
+            "text": "<p>Supporting both sides lowers the extra load on the good leg that comes from overcompensating.</p>"
           }
         },
-        "feature_4": {
+        "f5": {
           "type": "feature",
           "settings": {
-            "icon": "lock",
-            "title": "Stays where you put it",
-            "text": "<p>The harness anchors both leg wraps over the back and neck, so they do not slide down.</p>"
+            "icon": "sparkle",
+            "title": "Supports care at home",
+            "text": "<p>Use it as part of the rest and rehab plan your vet recommends, for safer movement while your dog heals.</p>"
           }
         }
       },
       "block_order": [
-        "feature_1",
-        "feature_2",
-        "feature_3",
-        "feature_4"
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5"
       ],
       "settings": {
-        "background": "white",
+        "background": "sage",
         "eyebrow": "How it works",
-        "heading": "Support that works with every step",
-        "subheading": "",
-        "columns": "4",
+        "heading": "How the dual-leg knee brace helps",
+        "subheading": "It steadies the knee joints so your dog can move with less strain while the legs heal.",
+        "columns": "3",
         "numbered": true,
         "video_ratio": "square",
         "button_label": "",
         "button_link": ""
       }
     },
-    "lifestyle": {
-      "type": "vr-media-text",
-      "settings": {
-        "background": "sage",
-        "pattern": false,
-        "layout": "right",
-        "image_ratio": "portrait",
-        "use_product_image": false,
-        "source_product": "",
-        "product_image_index": 2,
-        "eyebrow": "Why a harness design",
-        "heading": "Not another sleeve that slides off",
-        "text": "<p>Simple knee sleeves often slip down within minutes. This brace connects both leg wraps to a harness over your dog's back and neck, with a triangle connector that spreads the pressure evenly, so the wraps stay in place through walks, stairs and getting up from naps.</p>",
-        "use_product_description": false,
-        "button_label": "",
-        "button_link": "",
-        "card_icon": "check",
-        "card_title": "Easy on, easy off",
-        "card_text": "Ready in a couple of minutes",
-        "card_position": "top"
-      }
-    },
-    "compare": {
+    "paths": {
       "type": "vr-comparison",
       "blocks": {
-        "row_1": {
+        "r1": {
           "type": "row",
           "settings": {
-            "feature": "Supports both back knees at once",
+            "feature": "Supports both back legs at the same time",
             "us": true,
             "them": false
           }
         },
-        "row_2": {
+        "r2": {
           "type": "row",
           "settings": {
-            "feature": "Built-in metal splints for steadiness",
+            "feature": "No anesthesia or sedation",
             "us": true,
             "them": false
           }
         },
-        "row_3": {
+        "r3": {
           "type": "row",
           "settings": {
-            "feature": "Harness keeps it from sliding down",
+            "feature": "Nothing to schedule: use it at home from day one",
             "us": true,
             "them": false
           }
         },
-        "row_4": {
+        "r4": {
           "type": "row",
           "settings": {
-            "feature": "Adjustable straps for a snug fit",
+            "feature": "One-time cost, no follow-up visits for the brace",
             "us": true,
-            "them": true
+            "them": false
           }
         },
-        "row_5": {
+        "r5": {
           "type": "row",
           "settings": {
-            "feature": "Free size exchange",
+            "feature": "60-day money-back guarantee",
             "us": true,
             "them": false
           }
         }
       },
       "block_order": [
-        "row_1",
-        "row_2",
-        "row_3",
-        "row_4",
-        "row_5"
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
       ],
       "settings": {
         "background": "white",
-        "eyebrow": "Compare",
-        "heading": "Dual-leg harness vs. a basic knee sleeve",
+        "eyebrow": "A side-by-side look",
+        "heading": "Two paths to a steadier dog",
+        "us_label": "Kindhand brace · $129.99",
+        "them_label": "Knee surgery",
+        "button_label": "Try it risk-free · $129.99",
+        "button_link": "#MainContent"
+      }
+    },
+    "paths_note": {
+      "type": "rich-text",
+      "blocks": {
+        "t": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>There is no single right answer for every dog. Surgery costs vary by clinic and region. This brace is a supportive aid for conservative care and is not a substitute for a veterinary diagnosis or surgical treatment. For a complete ligament rupture or severe instability, please talk to your vet.</em></p>",
+            "text_style": "caption-with-letter-spacing"
+          }
+        }
+      },
+      "block_order": [
+        "t"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "results": {
+      "type": "vr-stats",
+      "blocks": {
+        "s1": {
+          "type": "stat",
+          "settings": {
+            "value": "2",
+            "label": "knees supported",
+            "note": "in one brace"
+          }
+        },
+        "s2": {
+          "type": "stat",
+          "settings": {
+            "value": "6",
+            "label": "sizes",
+            "note": "XS to XXL"
+          }
+        },
+        "s3": {
+          "type": "stat",
+          "settings": {
+            "value": "60",
+            "label": "days",
+            "note": "to try it risk-free"
+          }
+        },
+        "s4": {
+          "type": "stat",
+          "settings": {
+            "value": "0.9 lb",
+            "label": "light",
+            "note": "about 0.4 kg"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "settings": {
+        "background": "cream",
+        "eyebrow": "Made for everyday life",
+        "heading": "From struggling to stand to walking with confidence",
+        "subheading": "Simple support you can use at home, every day.",
+        "footnote": "",
+        "button_label": "",
+        "button_link": ""
+      }
+    },
+    "different": {
+      "type": "vr-media-text",
+      "settings": {
+        "background": "white",
+        "pattern": false,
+        "layout": "left",
+        "image_ratio": "portrait",
+        "use_product_image": true,
+        "source_product": "",
+        "product_image_index": 4,
+        "eyebrow": "Why it is different",
+        "heading": "Tried a cheap sleeve that <em>slid off in minutes?</em>",
+        "text": "<p>Many owners try a basic knee sleeve first. It slips down, the straps loosen, and it feels like braces just do not work. Usually that is because there is nothing holding them in place.</p><p>This brace is different in two ways: metal splints in each leg wrap steady the knee, and a harness that buckles at the neck and runs along the back keeps both wraps in position all day. And it covers both back knees, because the healthy knee is often the next one at risk.</p>",
+        "use_product_description": false,
+        "button_label": "",
+        "button_link": "",
+        "card_icon": "check",
+        "card_title": "Stays on",
+        "card_text": "Neck buckle + back straps",
+        "card_position": "bottom"
+      }
+    },
+    "why": {
+      "type": "vr-features",
+      "blocks": {
+        "w1": {
+          "type": "feature",
+          "settings": {
+            "icon": "lock",
+            "title": "Real support that stays on",
+            "text": "<p>No constant readjusting or slipping. It fits securely so your dog can move freely.</p>"
+          }
+        },
+        "w2": {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Made for healing, not just holding",
+            "text": "<p>Supports the joint while still allowing natural movement.</p>"
+          }
+        },
+        "w3": {
+          "type": "feature",
+          "settings": {
+            "icon": "check",
+            "title": "Simple enough for every day",
+            "text": "<p>On in a few minutes, so you can help your dog without stress.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "w1",
+        "w2",
+        "w3"
+      ],
+      "settings": {
+        "background": "sage",
+        "eyebrow": "Why choose Kindhand",
+        "heading": "Why choose this knee brace",
+        "subheading": "",
+        "columns": "3",
+        "numbered": false,
+        "video_ratio": "square",
+        "button_label": "",
+        "button_link": ""
+      }
+    },
+    "vs": {
+      "type": "vr-comparison",
+      "blocks": {
+        "v1": {
+          "type": "row",
+          "settings": {
+            "feature": "Peace of mind every day",
+            "us": true,
+            "them": false
+          }
+        },
+        "v2": {
+          "type": "row",
+          "settings": {
+            "feature": "Gentle, non-invasive support",
+            "us": true,
+            "them": true
+          }
+        },
+        "v3": {
+          "type": "row",
+          "settings": {
+            "feature": "Affordable one-time cost",
+            "us": true,
+            "them": false
+          }
+        },
+        "v4": {
+          "type": "row",
+          "settings": {
+            "feature": "Easy to use at home",
+            "us": true,
+            "them": false
+          }
+        },
+        "v5": {
+          "type": "row",
+          "settings": {
+            "feature": "Supports natural movement",
+            "us": true,
+            "them": false
+          }
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "settings": {
+        "background": "white",
+        "eyebrow": "How we are different",
+        "heading": "Kindhand knee brace vs. others",
         "us_label": "Kindhand",
-        "them_label": "Basic sleeve",
+        "them_label": "Others",
         "button_label": "Choose your size",
         "button_link": "#MainContent"
+      }
+    },
+    "guarantee": {
+      "type": "vr-guarantee",
+      "settings": {
+        "background": "cream",
+        "days": 60,
+        "heading": "Try it risk-free for 60 days",
+        "text": "<p>We are confident your dog will love it. If not, return it within 60 days of delivery for a full refund, or swap sizes for free. See our refund policy for details.</p>"
+      }
+    },
+    "faq": {
+      "type": "vr-faq",
+      "blocks": {
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "question": "Will this help my dog walk again?",
+            "answer": "<p>Many dogs walk more steadily with the extra support, but every dog and injury is different. Use it alongside the plan your vet recommends.</p>"
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "question": "Is this a replacement for surgery?",
+            "answer": "<p>No. It is a supportive brace for conservative care. For a complete ligament rupture or severe instability, please talk to your vet about all your options.</p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "How do I choose the right size?",
+            "answer": "<p>Measure your dog's belly girth at the widest part and tap the matching button above. The size guide also lists neck and leg girth. If you are close to the top of a size, choose the larger one. Size exchanges are free.</p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Can it help with arthritis?",
+            "answer": "<p>Yes, the brace gives steadying support to stiff, achy knees, which helps many senior dogs move more comfortably. It does not cure arthritis.</p>"
+          }
+        },
+        "question_5": {
+          "type": "question",
+          "settings": {
+            "question": "What if it does not work for my dog?",
+            "answer": "<p>You have 60 days from delivery. Email support@kindhandco.com and we will help with an exchange or a full refund.</p>"
+          }
+        },
+        "question_6": {
+          "type": "question",
+          "settings": {
+            "question": "How quickly will I see results?",
+            "answer": "<p>Some owners notice a steadier walk in the first days, others after a few weeks of regular use. Start with short sessions and build up wear time slowly.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4",
+        "question_5",
+        "question_6"
+      ],
+      "settings": {
+        "background": "cream",
+        "eyebrow": "FAQ",
+        "heading": "Frequently asked questions",
+        "subheading": "Can't find what you need? Email support@kindhandco.com. We reply within one business day.",
+        "button_label": "Contact us",
+        "button_link": "shopify://pages/contact"
       }
     },
     "reviews": {
@@ -329,85 +652,51 @@
         "include_margins": true
       }
     },
-    "guarantee": {
-      "type": "vr-guarantee",
+    "confidence": {
+      "type": "vr-trust-bar",
       "settings": {
-        "background": "cream",
-        "days": 60,
-        "heading": "Try it risk-free for 60 days",
-        "text": "<p>If the brace is not right for your dog, email us within 60 days of delivery for a full refund, or swap to another size for free. See our refund policy for details.</p>"
-      }
-    },
-    "faq": {
-      "type": "vr-faq",
+        "background": "white"
+      },
       "blocks": {
-        "question_1": {
-          "type": "question",
+        "i1": {
+          "type": "item",
           "settings": {
-            "question": "Which dogs is this brace for?",
-            "answer": "<p>Dogs that need extra support in the back knees: senior dogs, dogs with stiff joints or arthritis, dogs with a loose kneecap, and dogs recovering from a knee injury, with your vet's okay.</p>"
+            "icon": "truck",
+            "text": "Free shipping",
+            "subtext": "Tracked to your door"
           }
         },
-        "question_2": {
-          "type": "question",
+        "i2": {
+          "type": "item",
           "settings": {
-            "question": "Does this replace surgery or a vet visit?",
-            "answer": "<p>No. The brace is a support aid. If your dog suddenly starts limping, please see your vet first. Many owners use a brace alongside the plan their vet recommends.</p>"
+            "icon": "shield",
+            "text": "100% satisfaction",
+            "subtext": "60-day guarantee"
           }
         },
-        "question_3": {
-          "type": "question",
+        "i3": {
+          "type": "item",
           "settings": {
-            "question": "How do I choose the right size?",
-            "answer": "<p>Start with your dog's weight using the size buttons above, then check the thigh measurement in the size guide. If you are between sizes or it does not fit, we exchange it for free.</p>"
+            "icon": "chat",
+            "text": "Real support",
+            "subtext": "Reply within 1 business day"
           }
         },
-        "question_4": {
-          "type": "question",
+        "i4": {
+          "type": "item",
           "settings": {
-            "question": "My dog only has one bad knee. Why support both?",
-            "answer": "<p>When one knee hurts, dogs shift weight to the other back leg, which then works much harder. Supporting both sides helps share the load.</p>"
-          }
-        },
-        "question_5": {
-          "type": "question",
-          "settings": {
-            "question": "How long can my dog wear it?",
-            "answer": "<p>Start with 15–30 minutes and build up slowly while you check the skin under the straps. Take it off at night and when your dog is unsupervised.</p>"
-          }
-        },
-        "question_6": {
-          "type": "question",
-          "settings": {
-            "question": "Can my dog lie down and go potty with it on?",
-            "answer": "<p>Yes. The belly area is left open and the cuffs sit around the knees, so your dog can lie down and go potty normally.</p>"
-          }
-        },
-        "question_7": {
-          "type": "question",
-          "settings": {
-            "question": "What if it does not work for my dog?",
-            "answer": "<p>You have 60 days from delivery to try it. Email support@kindhandco.com and we will help with an exchange or a refund.</p>"
+            "icon": "lock",
+            "text": "Secure payments",
+            "subtext": "Encrypted checkout"
           }
         }
       },
       "block_order": [
-        "question_1",
-        "question_2",
-        "question_3",
-        "question_4",
-        "question_5",
-        "question_6",
-        "question_7"
-      ],
-      "settings": {
-        "background": "cream",
-        "eyebrow": "FAQ",
-        "heading": "Questions, answered",
-        "subheading": "Can't find what you need? Email support@kindhandco.com. We reply within one business day.",
-        "button_label": "Contact us",
-        "button_link": "shopify://pages/contact"
-      }
+        "i1",
+        "i2",
+        "i3",
+        "i4"
+      ]
     },
     "sticky": {
       "type": "vr-sticky-atc",
@@ -419,13 +708,20 @@
   },
   "order": [
     "main",
-    "details",
-    "steps",
-    "lifestyle",
-    "compare",
-    "reviews",
+    "happy",
+    "struggle",
+    "recovery",
+    "how",
+    "paths",
+    "paths_note",
+    "results",
+    "different",
+    "why",
+    "vs",
     "guarantee",
     "faq",
+    "reviews",
+    "confidence",
     "sticky"
   ]
 }

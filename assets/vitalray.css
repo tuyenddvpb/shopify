@@ -1075,3 +1075,8 @@ body { background: #fff; }
 .kh-weight__grid button small { display: block; font-weight: 500; font-size: 1.15rem; opacity: .7; }
 .kh-weight__grid button.is-on, .kh-weight__grid button:hover { border-color: var(--kh-teal, #1f7a6d); box-shadow: 0 0 0 1px var(--kh-teal, #1f7a6d) inset; }
 .kh-weight__note { margin: 1rem 0 0; font-size: 1.25rem; opacity: .75; }
+.kh-pdp-hook { margin: .2rem 0 1rem; font-size: 2rem; font-weight: 800; line-height: 1.25; color: var(--kh-ink, #2d2a32); }
+.kh-pdp-hook span { color: var(--kh-teal, #1f7a6d); }
+.kh-perks li { align-items: flex-start; }
+.kh-exchange { display: flex; gap: 8px; align-items: center; margin: .8rem 0; font-size: 1.4rem; }
+.kh-riskfree small { display: block; font-size: 1.1rem; letter-spacing: .12em; font-weight: 800; color: var(--kh-teal, #1f7a6d); }
