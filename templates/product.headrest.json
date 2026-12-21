@@ -320,16 +320,18 @@
           "type": "step",
           "settings": {
             "n": 6,
-            "title": "Slide it under",
-            "text": "Push the base between your mattress and bed base. The mattress weight holds it in place."
+            "title": "Assemble the cradle",
+            "text": "Fit the cradle bracket onto the height-adjustable post and tighten it in place.",
+            "image": "shopify://shop_images/headrest-setup-step-1.jpg"
           }
         },
         "s2": {
           "type": "step",
           "settings": {
             "n": 4,
-            "title": "Set height and angle",
-            "text": "Raise the cradle just above the mattress top and tilt it with the angle lever."
+            "title": "Slide it under and adjust",
+            "text": "Push the base under your mattress, then set the cradle height and angle so your neck stays level.",
+            "image": "shopify://shop_images/headrest-setup-step-2.jpg"
           }
         },
         "s3": {
@@ -337,7 +339,8 @@
           "settings": {
             "n": 3,
             "title": "Lie down and relax",
-            "text": "Rest your face in the cradle and let your partner take care of the rest."
+            "text": "Rest your face in the cradle and enjoy your massage, or just unwind face-down.",
+            "image": "shopify://shop_images/headrest-setup-step-3.jpg"
           }
         }
       },

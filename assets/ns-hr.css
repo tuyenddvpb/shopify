@@ -176,3 +176,4 @@
 .hr-sw{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .hr-sw__o{width:100%;min-width:0}
 .hr-sw__o span{min-width:0}
+.hr-step__img img{aspect-ratio:4/3;height:auto!important;object-fit:cover}
