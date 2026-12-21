@@ -1,8 +1,9 @@
 {%- comment -%} Muted autoplay video that starts when scrolled into view (mobile-safe). Params: video, sound (bool: show tap-for-sound button), poster_w {%- endcomment -%}
-{%- assign src = nil -%}{%- assign best_h = 0 -%}{%- assign small = nil -%}
-{%- for s in video.sources -%}{%- if s.mime_type == 'video/mp4' -%}{%- assign sh = s.height -%}{%- if s.width < sh -%}{%- assign sh = s.width -%}{%- endif -%}
+{%- assign src = nil -%}{%- assign best_h = 0 -%}{%- assign small = nil -%}{%- assign small_h = 99999 -%}
+{%- for s in video.sources -%}{%- if s.mime_type == 'video/mp4' or s.format == 'mp4' -%}
+  {%- assign sw = s.width | plus: 0 -%}{%- assign sh = s.height | plus: 0 -%}{%- if sw > 0 and sw < sh -%}{%- assign sh = sw -%}{%- endif -%}
   {%- if sh <= 720 and sh > best_h -%}{%- assign src = s -%}{%- assign best_h = sh -%}{%- endif -%}
-  {%- if small == nil or s.height < small.height -%}{%- assign small = s -%}{%- endif -%}
+  {%- if sh < small_h -%}{%- assign small = s -%}{%- assign small_h = sh -%}{%- endif -%}
 {%- endif -%}{%- endfor -%}
 {%- if src == nil -%}{%- assign src = small -%}{%- endif -%}
 <div class="hr-v">
