@@ -1,0 +1,43 @@
+{% render 'ns-hr-head' %}
+<section class="hr hr--{{ section.settings.bg }} hr__pad">
+  <div class="hr__wrap hr-split{% if section.settings.flip %} hr-split--flip{% endif %}">
+    <div class="hr-split__media">
+      {%- if section.settings.video != blank -%}
+        {{ section.settings.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, image_size: '900x' }}
+      {%- elsif section.settings.image != blank -%}
+        {{ section.settings.image | image_url: width: 1100 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 50vw, 100vw', alt: section.settings.image.alt | default: section.settings.heading }}
+      {%- elsif product.featured_image -%}
+        {%- assign hr_n = section.settings.fallback_n | minus: 1 -%}
+        {%- assign hr_img = product.images[hr_n] | default: product.featured_image -%}
+        {{ hr_img | image_url: width: 1100 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 50vw, 100vw', alt: product.title }}
+      {%- endif -%}
+    </div>
+    <div>
+      {%- if section.settings.eyebrow != blank -%}<p class="hr__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 class="hr__h">{{ section.settings.heading }}</h2>
+      {%- if section.settings.text != blank -%}<div class="hr__p">{{ section.settings.text }}</div>{%- endif -%}
+      {%- if section.blocks.size > 0 -%}
+      <ul class="hr-split__list">
+        {%- for block in section.blocks -%}<li {{ block.shopify_attributes }}>{% render 'vr-icon', name: 'check', size: 20 %}<span>{{ block.settings.text }}</span></li>{%- endfor -%}
+      </ul>
+      {%- endif -%}
+      {%- if section.settings.btn_label != blank -%}<a class="hr-btn" href="{{ section.settings.btn_link | default: '#hr-buy' }}">{{ section.settings.btn_label }}</a>{%- endif -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{ "name": "HR Image + text", "tag": "div",
+  "settings": [
+    { "type": "select", "id": "bg", "label": "Background", "default": "cream", "options": [ { "value": "white", "label": "White" }, { "value": "cream", "label": "Cream" }, { "value": "sage", "label": "Sage" }, { "value": "forest", "label": "Forest" } ] },
+    { "type": "checkbox", "id": "flip", "label": "Image on the right", "default": false },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "video", "id": "video", "label": "Video (plays instead of the image)" },
+    { "type": "range", "id": "fallback_n", "label": "Product image to use when no image is set", "min": 1, "max": 12, "step": 1, "default": 2 },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Heading" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "btn_label", "label": "Button label" },
+    { "type": "url", "id": "btn_link", "label": "Button link (empty = buy box)" } ],
+  "blocks": [ { "type": "point", "name": "Check point", "settings": [ { "type": "text", "id": "text", "label": "Text", "default": "Point" } ] } ],
+  "presets": [ { "name": "HR Image + text" } ] }
+{% endschema %}

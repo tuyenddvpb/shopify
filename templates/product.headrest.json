@@ -1,0 +1,349 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "hrstyle": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'ns-hr-head' %}<span id=\"hr-buy\" style=\"position:relative;top:-90px;display:block\"></span><style>\n[id^=\"shopify-section-template\"][id$=\"__main\"]{background:#fff}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__info-container{font-family:'DM Sans',system-ui,sans-serif;color:#22302A}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__title h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:clamp(30px,3.2vw,42px);line-height:1.1;letter-spacing:-.01em;color:#22302A}\n[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects{display:none!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price .badge{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--sale,[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--regular{font-family:'DM Sans',sans-serif;font-weight:700;font-size:30px;color:#22302A}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale .price-item--regular{font-weight:500;font-size:19px;color:#9AA39D}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:10px}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit{background:#4E6B56!important;border-color:#4E6B56!important;color:#fff!important;border-radius:999px!important;font-family:'DM Sans',sans-serif;font-weight:700;letter-spacing:.03em;font-size:17px;min-height:56px;box-shadow:0 14px 30px -16px rgba(78,107,86,.9)!important}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover{background:#22302A!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit::after{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__accordion summary .h4{font-family:'DM Sans',sans-serif;font-weight:700;font-size:15px}\n</style>\n"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "save": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n{%- if v.compare_at_price > v.price -%}\n<div class=\"hr-save\"><b>Save {{ v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price }}%</b><span>Holiday pricing · Free U.S. shipping</span></div>\n{%- else -%}<div class=\"hr-save\"><span>Free U.S. shipping · 30-day returns</span></div>{%- endif -%}\n"
+          }
+        },
+        "intro": {
+          "type": "text",
+          "settings": {
+            "text": "Turn any bed into a massage table. The padded face cradle supports your head face-down, so your partner can work on your back, neck and shoulders without awkward bending.",
+            "text_style": "body"
+          }
+        },
+        "feat": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-feat\">\n<div>{% render 'vr-icon', name: 'sparkle', size: 22 %}<span>Spa night at home</span></div>\n<div>{% render 'vr-icon', name: 'heart', size: 22 %}<span>Made for partner massage</span></div>\n<div>{% render 'vr-icon', name: 'box', size: 22 %}<span>Folds flat to store</span></div>\n<div>{% render 'vr-icon', name: 'clock', size: 22 %}<span>Sets up in minutes</span></div>\n</div>\n"
+          }
+        },
+        "swatches": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign cur = product.selected_or_first_available_variant -%}\n<p class=\"hr-lbl\">Color: <span data-hr-cname>{{ cur.option1 | remove: ' H14-45cm' }}</span></p>\n<div class=\"hr-sw\" role=\"radiogroup\" aria-label=\"Color\">\n{%- for v in product.variants -%}\n<button type=\"button\" class=\"hr-sw__o{% if v.id == cur.id %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" role=\"radio\" aria-checked=\"{% if v.id == cur.id %}true{% else %}false{% endif %}\"{% unless v.available %} data-sold{% endunless %}>\n{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 120 }}\" alt=\"\" width=\"40\" height=\"40\" loading=\"lazy\">{%- endif -%}\n<span>{{ v.option1 | remove: ' H14-45cm' }}<small>{% if v.option1 contains 'Stand' %}A-frame stand{% else %}Under-mattress frame{% endif %}{% unless v.available %} · Sold out{% endunless %}</small></span></button>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.hr-sw__o').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false')});var n=document.querySelector('[data-hr-cname]');if(n)n.textContent=c.value.replace(' H14-45cm','')}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click()}setTimeout(sync,60)}\ndocument.addEventListener('click',function(e){var k=e.target.closest('.hr-sw__o');if(k)pick(k)});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,80)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync)})();</script>\n"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "none"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "secure": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"hr-secure\">{% render 'vr-icon', name: 'lock', size: 16 %}Secure checkout. We never see or store your card details.</p>\n<div class=\"hr-still\"><p>Still deciding?</p><div class=\"hr-still__row\">\n<div>{% render 'vr-icon', name: 'truck', size: 24 %}<b>Free U.S. shipping</b>Tracked on every order</div>\n<div>{% render 'vr-icon', name: 'return', size: 24 %}<b>30-day returns</b>See our refund policy</div>\n<div>{% render 'vr-icon', name: 'chat', size: 24 %}<b>Real support</b>A person replies</div>\n</div></div>\n"
+          }
+        },
+        "t_details": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Item details",
+            "icon": "box",
+            "content": "<ul><li><strong>Frame:</strong> steel base with an aluminum height-adjustable post.</li><li><strong>Base size:</strong> 43 × 27 cm (16.9 × 10.6 in). Slides under your mattress.</li><li><strong>Cradle height:</strong> adjusts from 14 to 45 cm (5.5 to 17.7 in) above the base, with an angle lever.</li><li><strong>Face pillow:</strong> U-shaped foam cushion, about 30 × 7.5 cm (11.8 × 3 in), attaches with hook-and-loop strips.</li><li><strong>In the box:</strong> 1 frame with adjustable cradle and 1 face pillow.</li></ul>",
+            "page": ""
+          }
+        },
+        "t_how": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How to use",
+            "icon": "question_mark",
+            "content": "<ol><li>Assemble the cradle on the frame until it locks in place.</li><li>Slide the base between your mattress and the bed frame or box spring so it sits flat and firm.</li><li>Set the height and angle so your neck stays level with your back.</li><li>Attach the face pillow, lie face-down and relax while your partner massages.</li></ol><p>Check your bed first: the base needs a gap under the mattress, and the cradle should reach a little above the mattress top.</p>",
+            "page": ""
+          }
+        },
+        "t_ship": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & returns",
+            "icon": "truck",
+            "content": "<p><strong>Free U.S. shipping</strong> with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> contact us within 30 days of delivery. See our <a href=\"/policies/shipping-policy\">Shipping Policy</a> and <a href=\"/policies/refund-policy\">Refund Policy</a>.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "hrstyle",
+        "title",
+        "price",
+        "save",
+        "intro",
+        "feat",
+        "swatches",
+        "variant_picker",
+        "buy_buttons",
+        "secure",
+        "t_details",
+        "t_how",
+        "t_ship"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 28,
+        "padding_bottom": 36
+      }
+    },
+    "care": {
+      "type": "ns-hr-split",
+      "blocks": {
+        "p1": {
+          "type": "point",
+          "settings": {
+            "text": "Lie face-down with your neck level and your shoulders relaxed"
+          }
+        },
+        "p2": {
+          "type": "point",
+          "settings": {
+            "text": "Your partner reaches your back from the side of the bed, no kneeling on the mattress"
+          }
+        },
+        "p3": {
+          "type": "point",
+          "settings": {
+            "text": "No massage table to set up, store or move"
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "settings": {
+        "bg": "cream",
+        "flip": false,
+        "fallback_n": 2,
+        "eyebrow": "Partner care",
+        "heading": "Give your partner the care they deserve ❤️",
+        "text": "<p>A few minutes of massage at the end of the day is one of the simplest ways to slow down together. The headrest makes it comfortable for both of you.</p>",
+        "btn_label": "Shop the headrest",
+        "btn_link": ""
+      }
+    },
+    "video": {
+      "type": "ns-hr-video",
+      "settings": {
+        "bg": "sage",
+        "eyebrow": "",
+        "heading": "See it in action",
+        "text": "<p>How it slides under the mattress and adjusts to your height.</p>",
+        "autoplay": true,
+        "wide": false,
+        "fallback_n": 4
+      }
+    },
+    "spa": {
+      "type": "ns-hr-split",
+      "settings": {
+        "bg": "white",
+        "flip": true,
+        "fallback_n": 3,
+        "eyebrow": "Spa night, at home",
+        "heading": "The massage-table feeling, <em>on your own bed</em>",
+        "text": "<p>Lying face-down on a regular pillow twists your neck. The open U-shaped cradle keeps your face supported and your breathing easy, the way a massage table does.</p><p>When you're done, fold the cradle down or slide the frame out and store it in a closet.</p>",
+        "btn_label": "",
+        "btn_link": ""
+      }
+    },
+    "jdgm": {
+      "type": "apps",
+      "blocks": {
+        "jdgm_widget": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "no_reviews",
+            "max_width": 1100,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "jdgm_widget"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "faq": {
+      "type": "ns-hr-faq",
+      "blocks": {
+        "q0": {
+          "type": "qa",
+          "settings": {
+            "q": "Will this work with my bed?",
+            "a": "<p>It's designed to slide between your mattress and the bed frame or box spring, so the mattress weight holds it in place. The cradle adjusts from 5.5 to 17.7 in above the base, which suits most standard mattresses. Check that there's a gap under your mattress before ordering.</p>"
+          }
+        },
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "q": "Is it comfortable to lie on?",
+            "a": "<p>The U-shaped foam cradle supports your forehead and cheeks so you can lie face-down without turning your neck. Adjust the height and angle until your neck feels level with your back.</p>"
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "q": "Can my partner give a massage without bending awkwardly?",
+            "a": "<p>Yes. Because you lie across the bed with your head on the cradle, your partner can reach your back, shoulders and neck from the side of the bed.</p>"
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "q": "Does the frame move during use?",
+            "a": "<p>Once the base is fully under the mattress, the mattress weight keeps it steady. Make sure it sits flat before you lie down.</p>"
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "q": "Can I clean the face pillow?",
+            "a": "<p>Wipe the cushion with a damp cloth and mild soap. A disposable face-cradle cover or a soft towel keeps it fresh between uses.</p>"
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "q": "Is it easy to store?",
+            "a": "<p>Yes. Fold the cradle down or slide the frame out from under the mattress and keep it in a closet or under the bed.</p>"
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "q": "Is this a medical device?",
+            "a": "<p>No. It's a comfort accessory for relaxing massages at home. If you have a neck, back or other health condition, check with your doctor first.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q0",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "bg": "cream",
+        "eyebrow": "FAQ",
+        "heading": "Everything you need to know",
+        "text": "<p>Quick answers to the questions people ask before ordering.</p>"
+      }
+    },
+    "trust": {
+      "type": "ns-hr-trust",
+      "blocks": {
+        "a": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free U.S. shipping",
+            "text": "Tracked on every order"
+          }
+        },
+        "b": {
+          "type": "item",
+          "settings": {
+            "icon": "chat",
+            "title": "Real human support",
+            "text": "Email us and a person replies"
+          }
+        },
+        "c": {
+          "type": "item",
+          "settings": {
+            "icon": "lock",
+            "title": "Secure payment",
+            "text": "Processed securely at checkout"
+          }
+        },
+        "d": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "See our refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "settings": {
+        "bg": "sage"
+      }
+    },
+    "sticky": {
+      "type": "vr-sticky-atc",
+      "settings": {
+        "enable": true,
+        "label": "Add to cart"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "care",
+    "video",
+    "spa",
+    "jdgm",
+    "faq",
+    "trust",
+    "sticky"
+  ]
+}
