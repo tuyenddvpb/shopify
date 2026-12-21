@@ -254,6 +254,7 @@
       "settings": {
         "bg": "cream",
         "flip": false,
+        "image": "shopify://shop_images/warm-glide-stiff.jpg",
         "fallback_n": 3,
         "eyebrow": "Sound familiar?",
         "heading": "Sat down for a while. <em>Stood up stiff.</em>",
@@ -417,6 +418,7 @@
           "type": "step",
           "settings": {
             "icon": "sun",
+            "image": "shopify://shop_images/warm-glide-zone-1.jpg",
             "tag": "Upper body",
             "title": "Shoulders & arms",
             "text": "After a long day at the desk or carrying bags."
@@ -426,6 +428,7 @@
           "type": "step",
           "settings": {
             "icon": "leaf",
+            "image": "shopify://shop_images/warm-glide-zone-2.jpg",
             "tag": "Core",
             "title": "Lower back & hips",
             "text": "When you stand up stiff after sitting."
@@ -435,6 +438,7 @@
           "type": "step",
           "settings": {
             "icon": "bolt",
+            "image": "shopify://shop_images/warm-glide-zone-3.jpg",
             "tag": "Legs",
             "title": "Thighs & calves",
             "text": "After a workout, a run or a day on your feet."
@@ -444,6 +448,7 @@
           "type": "step",
           "settings": {
             "icon": "heart",
+            "image": "shopify://shop_images/warm-glide-zone-4.jpg",
             "tag": "Together",
             "title": "Partner massage",
             "text": "Glide it along their back while they relax."

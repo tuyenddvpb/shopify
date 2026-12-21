@@ -6,10 +6,11 @@
       <h2 class="hr__h">{{ section.settings.heading }}</h2>
       {%- if section.settings.text != blank -%}<div class="hr__p">{{ section.settings.text }}</div>{%- endif -%}
     </div>
-    <ol class="hr-rit__list">
+    {%- assign hr_has_img = false -%}{%- for block in section.blocks -%}{%- if block.settings.image != blank -%}{%- assign hr_has_img = true -%}{%- endif -%}{%- endfor -%}
+    <ol class="hr-rit__list{% if hr_has_img %} hr-rit__list--img{% endif %}">
       {%- for block in section.blocks -%}
       <li class="hr-rit__i" data-hr-reveal style="transition-delay:{{ forloop.index0 | times: 140 }}ms" {{ block.shopify_attributes }}>
-        <span class="hr-rit__ic">{% render 'vr-icon', name: block.settings.icon, size: 24 %}</span>
+        {%- if block.settings.image != blank -%}<div class="hr-rit__img">{{ block.settings.image | image_url: width: 800 | image_tag: loading: 'lazy', alt: block.settings.title, sizes: '(min-width: 990px) 25vw, (min-width: 750px) 50vw, 90vw' }}</div>{%- else -%}<span class="hr-rit__ic">{% render 'vr-icon', name: block.settings.icon, size: 24 %}</span>{%- endif -%}
         <span class="hr-rit__t">{{ block.settings.tag }}</span>
         <h3>{{ block.settings.title }}</h3>
         <p>{{ block.settings.text }}</p>
@@ -27,7 +28,8 @@
     { "type": "richtext", "id": "text", "label": "Text" },
     { "type": "text", "id": "btn_label", "label": "Button label" } ],
   "blocks": [ { "type": "step", "name": "Step", "settings": [
-    { "type": "select", "id": "icon", "label": "Icon", "default": "sparkle", "options": [ {"value":"light","label":"Light"},{"value":"sparkle","label":"Sparkle"},{"value":"leaf","label":"Leaf"},{"value":"hand","label":"Hand"},{"value":"heart","label":"Heart"},{"value":"clock","label":"Clock"},{"value":"sun","label":"Sun"} ] },
+    { "type": "select", "id": "icon", "label": "Icon", "default": "sparkle", "options": [ {"value":"light","label":"Light"},{"value":"sparkle","label":"Sparkle"},{"value":"leaf","label":"Leaf"},{"value":"hand","label":"Hand"},{"value":"heart","label":"Heart"},{"value":"clock","label":"Clock"},{"value":"sun","label":"Sun"},{"value":"bolt","label":"Bolt"} ] },
+    { "type": "image_picker", "id": "image", "label": "Image (replaces the icon)" },
     { "type": "text", "id": "tag", "label": "Tag", "default": "Step" },
     { "type": "text", "id": "title", "label": "Title", "default": "Title" },
     { "type": "textarea", "id": "text", "label": "Text" } ] } ],

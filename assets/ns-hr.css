@@ -177,3 +177,11 @@
 .hr-sw__o{width:100%;min-width:0}
 .hr-sw__o span{min-width:0}
 .hr-step__img img{aspect-ratio:4/3;height:auto!important;object-fit:cover}
+/* ritual with images */
+.hr-rit__list--img::before{display:none}
+.hr-rit__list--img .hr-rit__i{background:rgba(255,255,255,.06);border-radius:22px;padding:0 0 22px;overflow:hidden;text-align:left}
+.hr-rit__list--img .hr-rit__i>*:not(.hr-rit__img){margin-left:20px;margin-right:20px}
+.hr-rit__img{margin:0 0 16px}
+.hr-rit__img img{display:block;width:100%;aspect-ratio:4/3;height:auto!important;object-fit:cover;transition:transform .5s ease}
+.hr-rit__list--img .hr-rit__i:hover .hr-rit__img img{transform:scale(1.04)}
+@media (max-width:749px){.hr-rit__list--img{grid-template-columns:1fr 1fr;gap:14px}.hr-rit__list--img .hr-rit__i{display:block;padding-bottom:16px}.hr-rit__list--img .hr-rit__i>*:not(.hr-rit__img){margin-left:12px;margin-right:12px}.hr-rit__list--img .hr-rit__i h3{font-size:17px}.hr-rit__list--img .hr-rit__i p{font-size:13.5px}}
