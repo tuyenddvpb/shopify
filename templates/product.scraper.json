@@ -1,0 +1,686 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "hrstyle": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'ns-hr-head' %}<span id=\"hr-buy\" style=\"position:relative;top:-90px;display:block\"></span><style>\n[id^=\"shopify-section-template\"][id$=\"__main\"]{background:#fff}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__info-container{font-family:'DM Sans',system-ui,sans-serif;color:#1F1B18}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__title h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:clamp(30px,3.2vw,42px);line-height:1.1;letter-spacing:-.01em;color:#1F1B18}\n[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects{display:none!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price .badge{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--sale,[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--regular{font-family:'DM Sans',sans-serif;font-weight:700;font-size:30px;color:#1F1B18}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale .price-item--regular{font-weight:500;font-size:19px;color:#A89C93}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:10px}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit{background:#B5522E!important;border-color:#B5522E!important;color:#fff!important;border-radius:999px!important;font-family:'DM Sans',sans-serif;font-weight:700;letter-spacing:.03em;font-size:17px;min-height:56px;box-shadow:0 14px 30px -16px rgba(181,82,46,.9)!important}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover{background:#1F1B18!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit::after{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__accordion summary .h4{font-family:'DM Sans',sans-serif;font-weight:700;font-size:15px}\n</style>\n<style>\nhtml:root{--hr-ink:#1F1B18;--hr-muted:#6A615A;--hr-sage:#D98B5F;--hr-sage-dk:#B5522E;--hr-sage-lt:#F7E8DE;--hr-cream:#F8F4EF;--hr-line:#E8DFD6;--hr-rose:#E09A3E}\nhtml body .hr--forest{background:#1F1B18}\nhtml body .hr--forest .hr__eyebrow,html body .hr--forest .hr__h em{color:#F0B48E}\nhtml body .hr--forest .hr-btn{background:#B5522E;color:#fff!important}\nhtml body .hr-rit__ic{color:#B5522E}\nhtml body .hr-mq__item svg{color:#FFD9C2}\nhtml body .hr-chips span:first-child{background:#1F1B18;color:#fff}\n.hr-fk-modes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 18px}\n.hr-fk-modes div{background:var(--hr-cream);border-radius:12px;padding:10px 6px;text-align:center;font-size:12px;line-height:1.3;color:var(--hr-muted)}\n.hr-fk-modes b{display:block;font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:16px;white-space:nowrap;color:var(--hr-sage-dk)}\n@media (max-width:749px){.hr-fk-modes{grid-template-columns:1fr 1fr}}\n</style>\n"
+          }
+        },
+        "chips": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-chips\"><span>Holiday pick</span><span>Warm 38–46°C</span><span>10,500 RPM</span><span>Cordless</span></div>\n"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "save": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n{%- if v.compare_at_price > v.price -%}\n<div class=\"hr-save\"><b>Save {{ v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price }}%</b><span>Holiday pricing · Free U.S. shipping</span></div>\n{%- else -%}<div class=\"hr-save\"><span>Free U.S. shipping · 30-day returns</span></div>{%- endif -%}\n"
+          }
+        },
+        "intro": {
+          "type": "text",
+          "settings": {
+            "text": "A warm, gliding self-massage for tight spots after sitting, training or a long day. The curved metal edge heats up, vibrates, and follows your shoulders, back and legs.",
+            "text_style": "body"
+          }
+        },
+        "modes": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-fk-modes\">\n<div><b>38–46°C</b>Built-in warmth</div>\n<div><b>10.5K</b>RPM vibration</div>\n<div><b>4</b>Massage modes</div>\n<div><b>10 min</b>Auto timer</div>\n</div>\n"
+          }
+        },
+        "feat": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-feat\">\n<div>{% render 'vr-icon', name: 'sun', size: 22 %}<span>Warms as you glide</span></div>\n<div>{% render 'vr-icon', name: 'bolt', size: 22 %}<span>Vibration built in</span></div>\n<div>{% render 'vr-icon', name: 'hand', size: 22 %}<span>Curved edge, easy grip</span></div>\n<div>{% render 'vr-icon', name: 'battery', size: 22 %}<span>USB-C rechargeable</span></div>\n</div>\n"
+          }
+        },
+        "swatches": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign cur = product.selected_or_first_available_variant -%}\n<p class=\"hr-lbl\">Color: <span data-hr-cname>{{ cur.option1 }}</span></p>\n<div class=\"hr-sw\" role=\"radiogroup\" aria-label=\"Color\">\n{%- for v in product.variants -%}\n<button type=\"button\" class=\"hr-sw__o{% if v.id == cur.id %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" role=\"radio\" aria-checked=\"{% if v.id == cur.id %}true{% else %}false{% endif %}\"{% unless v.available %} data-sold{% endunless %}>\n{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 120 }}\" alt=\"\" width=\"40\" height=\"40\" loading=\"lazy\">{%- endif -%}\n<span>{{ v.option1 }}<small>{% if v.option1 == 'White' %}White &amp; silver{% else %}Black &amp; silver{% endif %}{% unless v.available %} · Sold out{% endunless %}</small></span></button>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects fieldset:first-of-type input[type=radio]:checked')||document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.hr-sw__o').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false')});var n=document.querySelector('[data-hr-cname]');if(n)n.textContent=c.value}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click()}setTimeout(sync,60)}\ndocument.addEventListener('click',function(e){var k=e.target.closest('.hr-sw__o');if(k)pick(k)});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,80)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync)})();</script>\n"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "none"
+          }
+        },
+        "box": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-box\"><b>In the box</b><span>{% render 'vr-icon', name: 'check', size: 16 %}Muscle scraper</span><span>{% render 'vr-icon', name: 'check', size: 16 %}USB-C cable</span><span>{% render 'vr-icon', name: 'check', size: 16 %}Manual</span></div>\n"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "giftnote": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-gift-note\">{% render 'vr-icon', name: 'gift', size: 28 %}<div><b>A cozy gift for anyone who's always \"a little stiff\"</b>Free U.S. shipping with tracking on every order.</div></div>\n"
+          }
+        },
+        "secure": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"hr-secure\">{% render 'vr-icon', name: 'lock', size: 16 %}Secure checkout. We never see or store your card details.</p>\n<div class=\"hr-still\"><p>Still deciding?</p><div class=\"hr-still__row\">\n<div>{% render 'vr-icon', name: 'truck', size: 24 %}<b>Free U.S. shipping</b>Tracked on every order</div>\n<div>{% render 'vr-icon', name: 'return', size: 24 %}<b>30-day returns</b>See our refund policy</div>\n<div>{% render 'vr-icon', name: 'chat', size: 24 %}<b>Real support</b>A person replies</div>\n</div></div>"
+          }
+        },
+        "t_specs": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Specifications",
+            "icon": "ruler",
+            "content": "<ul><li><strong>Heat:</strong> 38–46°C (100–115°F), 3 levels</li><li><strong>Vibration:</strong> up to 10,500 RPM</li><li><strong>Modes:</strong> heat + vibration, pulse + vibration, heat + pulse + vibration, vibration only</li><li><strong>Auto timer:</strong> turns off after 10 minutes</li><li><strong>Battery:</strong> 1200 mAh · charges in 1–2 h · 100–200 min of use</li><li><strong>Charging:</strong> USB-C, 5V 1A</li><li><strong>Material:</strong> ABS + PC body, zinc-alloy scraping edge</li><li><strong>In the box:</strong> massager, USB-C cable, manual</li></ul>",
+            "page": ""
+          }
+        },
+        "t_how": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How to use",
+            "icon": "question_mark",
+            "content": "<ol><li>Fully charge before the first use.</li><li>Hold the power button to turn it on. It starts in vibration mode.</li><li>Press the M button to switch modes and pick a heat level that feels comfortable.</li><li>Glide the edge slowly along the muscle for 1–2 minutes per area. A little massage oil or lotion makes it smoother.</li></ol><p>It turns itself off after 10 minutes.</p>",
+            "page": ""
+          }
+        },
+        "t_ship": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & returns",
+            "icon": "truck",
+            "content": "<p><strong>Free U.S. shipping</strong> with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> contact us within 30 days of delivery. See our <a href=\"/policies/shipping-policy\">Shipping Policy</a> and <a href=\"/policies/refund-policy\">Refund Policy</a>.</p>",
+            "page": ""
+          }
+        },
+        "t_safety": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Safety",
+            "icon": "check_mark",
+            "content": "<p>Start on the lowest setting and keep the tool moving. Do not use the pulse mode on your neck, chest or head, over broken or irritated skin, or if you have a pacemaker or other implanted device, are pregnant, or have a heart condition. Talk to your doctor first if you have any health concerns. Not a medical device.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "hrstyle",
+        "chips",
+        "title",
+        "price",
+        "save",
+        "intro",
+        "modes",
+        "feat",
+        "swatches",
+        "variant_picker",
+        "box",
+        "buy_buttons",
+        "giftnote",
+        "secure",
+        "t_specs",
+        "t_how",
+        "t_ship",
+        "t_safety"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 28,
+        "padding_bottom": 36
+      }
+    },
+    "mq": {
+      "type": "ns-hr-marquee",
+      "blocks": {
+        "m1": {
+          "type": "item",
+          "settings": {
+            "icon": "sun",
+            "text": "Warms up to 46°C"
+          }
+        },
+        "m2": {
+          "type": "item",
+          "settings": {
+            "icon": "sparkle",
+            "text": "10,500 RPM vibration"
+          }
+        },
+        "m3": {
+          "type": "item",
+          "settings": {
+            "icon": "hand",
+            "text": "Curved metal edge"
+          }
+        },
+        "m4": {
+          "type": "item",
+          "settings": {
+            "icon": "clock",
+            "text": "10-minute auto timer"
+          }
+        },
+        "m5": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "text": "Free U.S. shipping"
+          }
+        },
+        "m6": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "text": "30-day returns"
+          }
+        }
+      },
+      "block_order": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6"
+      ],
+      "settings": {}
+    },
+    "stiff": {
+      "type": "ns-hr-split",
+      "blocks": {
+        "p1": {
+          "type": "point",
+          "settings": {
+            "text": "Hips and lower back after sitting"
+          }
+        },
+        "p2": {
+          "type": "point",
+          "settings": {
+            "text": "Calves and thighs after a workout or a long walk"
+          }
+        },
+        "p3": {
+          "type": "point",
+          "settings": {
+            "text": "Shoulders after a day at the desk"
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "settings": {
+        "bg": "cream",
+        "flip": false,
+        "fallback_n": 3,
+        "eyebrow": "Sound familiar?",
+        "heading": "Sat down for a while. <em>Stood up stiff.</em>",
+        "text": "<p>After a long drive, a desk day or a movie on the couch, those first few steps can feel slow and tight. Then it happens again first thing in the morning.</p><p>The Warm Glide gives you a cozy, easy way to unwind those spots at home, in a few minutes, right from the couch.</p>",
+        "btn_label": "Get yours",
+        "btn_link": ""
+      }
+    },
+    "feats": {
+      "type": "ns-hr-gift",
+      "blocks": {
+        "f1": {
+          "type": "card",
+          "settings": {
+            "icon": "hand",
+            "title": "Contoured metal edge",
+            "text": "Curved to follow your shoulders, back and legs for a smooth, controlled glide."
+          }
+        },
+        "f2": {
+          "type": "card",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Built-in warmth",
+            "text": "Heats to 38–46°C in 3 levels, so every stroke feels cozy instead of cold."
+          }
+        },
+        "f3": {
+          "type": "card",
+          "settings": {
+            "icon": "leaf",
+            "title": "10,500 RPM vibration",
+            "text": "A steady hum that helps you settle into each stroke."
+          }
+        },
+        "f4": {
+          "type": "card",
+          "settings": {
+            "icon": "clock",
+            "title": "Smart 10-minute timer",
+            "text": "Turns itself off, so you can relax without watching the clock."
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "settings": {
+        "bg": "white",
+        "eyebrow": "Meet the Warm Glide",
+        "heading": "Four things in <em>one hand</em>",
+        "text": "<p>Warmth, vibration and a curved edge, so a few minutes do more than a heating pad alone.</p>",
+        "btn_label": ""
+      }
+    },
+    "steps": {
+      "type": "ns-hr-steps",
+      "blocks": {
+        "s1": {
+          "type": "step",
+          "settings": {
+            "n": 3,
+            "title": "Charge it up",
+            "text": "Give it a full charge over USB-C. One charge lasts 100–200 minutes."
+          }
+        },
+        "s2": {
+          "type": "step",
+          "settings": {
+            "n": 2,
+            "title": "Pick your mode",
+            "text": "Choose heat, vibration or both, and start on the lowest level."
+          }
+        },
+        "s3": {
+          "type": "step",
+          "settings": {
+            "n": 1,
+            "title": "Glide slowly",
+            "text": "Move the edge along the muscle for 1–2 minutes per spot. A little lotion helps."
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "settings": {
+        "bg": "cream",
+        "eyebrow": "How it works",
+        "heading": "Warm. Glide. <em>Unwind.</em>",
+        "text": "<p>Three simple steps you can do on the couch while you watch TV.</p>"
+      }
+    },
+    "cmp": {
+      "type": "ns-hr-compare",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "bad": "Warmth stays in one place",
+            "good": "Warmth you glide right along the tight spot"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "bad": "No edge to work along the muscle",
+            "good": "Curved metal edge follows your body"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "bad": "No vibration",
+            "good": "10,500 RPM vibration built in"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "bad": "Plugged into the wall",
+            "good": "Cordless, charges over USB-C"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "bad": "Easy to forget it is on",
+            "good": "Turns itself off after 10 minutes"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "settings": {
+        "bg": "white",
+        "eyebrow": "Already have a heating pad?",
+        "heading": "Warmth that sits still vs. <em>warmth you can move</em>",
+        "text": "<p>Tap through and see the difference.</p>",
+        "bad_title": "Heating pad",
+        "good_title": "Warm Glide",
+        "image_n": 4,
+        "badge": "The upgrade",
+        "btn_label": "Get the Warm Glide"
+      }
+    },
+    "zones": {
+      "type": "ns-hr-ritual",
+      "blocks": {
+        "z1": {
+          "type": "step",
+          "settings": {
+            "icon": "sun",
+            "tag": "Upper body",
+            "title": "Shoulders & arms",
+            "text": "After a long day at the desk or carrying bags."
+          }
+        },
+        "z2": {
+          "type": "step",
+          "settings": {
+            "icon": "leaf",
+            "tag": "Core",
+            "title": "Lower back & hips",
+            "text": "When you stand up stiff after sitting."
+          }
+        },
+        "z3": {
+          "type": "step",
+          "settings": {
+            "icon": "bolt",
+            "tag": "Legs",
+            "title": "Thighs & calves",
+            "text": "After a workout, a run or a day on your feet."
+          }
+        },
+        "z4": {
+          "type": "step",
+          "settings": {
+            "icon": "heart",
+            "tag": "Together",
+            "title": "Partner massage",
+            "text": "Glide it along their back while they relax."
+          }
+        }
+      },
+      "block_order": [
+        "z1",
+        "z2",
+        "z3",
+        "z4"
+      ],
+      "settings": {
+        "eyebrow": "Where to use it",
+        "heading": "Shoulders to calves. <em>One tool.</em>",
+        "text": "<p>The curved edge fits big muscles and smaller spots alike.</p>",
+        "btn_label": "Get yours"
+      }
+    },
+    "video": {
+      "type": "ns-hr-video",
+      "settings": {
+        "bg": "white",
+        "eyebrow": "",
+        "heading": "See it in action",
+        "text": "<p>Warmth, vibration and a smooth glide.</p>",
+        "autoplay": true,
+        "wide": false,
+        "fallback_n": 5
+      }
+    },
+    "gift": {
+      "type": "ns-hr-gift",
+      "blocks": {
+        "g1": {
+          "type": "card",
+          "settings": {
+            "icon": "clock",
+            "title": "Desk workers",
+            "text": "A warm few minutes on the shoulders after a day of screens."
+          }
+        },
+        "g2": {
+          "type": "card",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Gym & runners",
+            "text": "A cozy cool-down for calves and thighs."
+          }
+        },
+        "g3": {
+          "type": "card",
+          "settings": {
+            "icon": "heart",
+            "title": "Parents",
+            "text": "Ten minutes of me-time on the couch, cordless and quiet."
+          }
+        },
+        "g4": {
+          "type": "card",
+          "settings": {
+            "icon": "gift",
+            "title": "Mom & Dad",
+            "text": "An easy-to-use gift: one button, a mode button and an auto timer."
+          }
+        }
+      },
+      "block_order": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "settings": {
+        "bg": "cream",
+        "eyebrow": "Gift guide",
+        "heading": "Made for <em>everyday stiffness</em>",
+        "text": "<p>A thoughtful gift for anyone who sits, trains or stands all day.</p>",
+        "btn_label": "Gift the Warm Glide"
+      }
+    },
+    "jdgm": {
+      "type": "apps",
+      "blocks": {
+        "jdgm_widget": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "no_reviews",
+            "max_width": 1100,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "jdgm_widget"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "faq": {
+      "type": "ns-hr-faq",
+      "blocks": {
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "q": "Will it feel like a massage gun?",
+            "a": "<p>No. A massage gun taps into the muscle. The Warm Glide is a slow, warm glide along the muscle with vibration, which many people find gentler and more relaxing.</p>"
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "q": "How hot does it get?",
+            "a": "<p>It warms to 38–46°C (100–115°F) across 3 levels. Start on the lowest level and keep it moving.</p>"
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "q": "Do I need gel or oil?",
+            "a": "<p>No gel is needed. A little massage oil or lotion makes the glide smoother on bare skin. You can also use it over thin clothing.</p>"
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "q": "How long does the battery last?",
+            "a": "<p>A full charge takes 1–2 hours over USB-C and gives about 100–200 minutes of use. Each session turns off automatically after 10 minutes.</p>"
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "q": "Where should I not use it?",
+            "a": "<p>Do not use the pulse mode on your neck, chest or head, or over broken skin. Skip it if you have a pacemaker or other implanted device, are pregnant, or have a heart condition, and check with your doctor if you have any health concerns. It is a comfort device, not a medical device.</p>"
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "q": "How do returns work?",
+            "a": "<p>Contact us within 30 days of delivery. See our <a href=\"/policies/refund-policy\">Refund Policy</a> for details.</p>"
+          }
+        },
+        "q7": {
+          "type": "qa",
+          "settings": {
+            "q": "How long does shipping take?",
+            "a": "<p>U.S. shipping is free and tracked. Delivery estimates are shown at checkout. See our <a href=\"/policies/shipping-policy\">Shipping Policy</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7"
+      ],
+      "settings": {
+        "bg": "cream",
+        "eyebrow": "FAQ",
+        "heading": "Questions before you choose?",
+        "text": ""
+      }
+    },
+    "trust": {
+      "type": "ns-hr-trust",
+      "blocks": {
+        "a": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free U.S. shipping",
+            "text": "Tracked on every order"
+          }
+        },
+        "b": {
+          "type": "item",
+          "settings": {
+            "icon": "chat",
+            "title": "Real human support",
+            "text": "Email us and a person replies"
+          }
+        },
+        "c": {
+          "type": "item",
+          "settings": {
+            "icon": "lock",
+            "title": "Secure payment",
+            "text": "Processed securely at checkout"
+          }
+        },
+        "d": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "See our refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "settings": {
+        "bg": "sage"
+      }
+    },
+    "sticky": {
+      "type": "vr-sticky-atc",
+      "settings": {
+        "enable": true,
+        "label": "Add to cart"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "mq",
+    "stiff",
+    "feats",
+    "steps",
+    "cmp",
+    "zones",
+    "video",
+    "gift",
+    "jdgm",
+    "faq",
+    "trust",
+    "sticky"
+  ]
+}
