@@ -11,7 +11,8 @@
       <div class="hr-step" data-hr-reveal style="transition-delay:{{ forloop.index0 | times: 120 }}ms" {{ block.shopify_attributes }}>
         <div class="hr-step__img">
           {%- assign n = block.settings.n | minus: 1 -%}
-          {%- if block.settings.image != blank -%}{{ block.settings.image | image_url: width: 700 | image_tag: loading: 'lazy', alt: block.settings.title, sizes: '(min-width: 750px) 33vw, 90vw' }}
+          {%- if block.settings.video != blank -%}{{ block.settings.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, preload: 'metadata', image_size: '700x' }}
+          {%- elsif block.settings.image != blank -%}{{ block.settings.image | image_url: width: 700 | image_tag: loading: 'lazy', alt: block.settings.title, sizes: '(min-width: 750px) 33vw, 90vw' }}
           {%- elsif product.images[n] -%}{{ product.images[n] | image_url: width: 700 | image_tag: loading: 'lazy', alt: block.settings.title, sizes: '(min-width: 750px) 33vw, 90vw' }}{%- endif -%}
           <span class="hr-step__n">{{ forloop.index }}</span>
         </div>
@@ -30,6 +31,7 @@
     { "type": "text", "id": "heading", "label": "Heading", "default": "Set up in 3 steps" },
     { "type": "richtext", "id": "text", "label": "Text" } ],
   "blocks": [ { "type": "step", "name": "Step", "settings": [
+    { "type": "video", "id": "video", "label": "Video (autoplays, muted, loops)" },
     { "type": "image_picker", "id": "image", "label": "Image" },
     { "type": "range", "id": "n", "label": "Product image when no image is set", "min": 1, "max": 12, "step": 1, "default": 1 },
     { "type": "text", "id": "title", "label": "Title", "default": "Step" },
