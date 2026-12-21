@@ -1,7 +1,7 @@
 {%- comment -%} Muted autoplay video that starts when scrolled into view (mobile-safe). Params: video, sound (bool: show tap-for-sound button), poster_w {%- endcomment -%}
 {%- assign src = nil -%}{%- assign best_h = 0 -%}{%- assign small = nil -%}
-{%- for s in video.sources -%}{%- if s.mime_type == 'video/mp4' -%}
-  {%- if s.height <= 720 and s.height > best_h -%}{%- assign src = s -%}{%- assign best_h = s.height -%}{%- endif -%}
+{%- for s in video.sources -%}{%- if s.mime_type == 'video/mp4' -%}{%- assign sh = s.height -%}{%- if s.width < sh -%}{%- assign sh = s.width -%}{%- endif -%}
+  {%- if sh <= 720 and sh > best_h -%}{%- assign src = s -%}{%- assign best_h = sh -%}{%- endif -%}
   {%- if small == nil or s.height < small.height -%}{%- assign small = s -%}{%- endif -%}
 {%- endif -%}{%- endfor -%}
 {%- if src == nil -%}{%- assign src = small -%}{%- endif -%}
