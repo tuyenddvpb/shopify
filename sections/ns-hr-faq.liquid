@@ -1,12 +1,12 @@
 {% render 'ns-hr-head' %}
 <section class="hr hr--{{ section.settings.bg }} hr__pad">
   <div class="hr__wrap">
-    <div class="hr__head">
+    <div class="hr__head" data-hr-reveal>
       {%- if section.settings.eyebrow != blank -%}<p class="hr__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
       <h2 class="hr__h">{{ section.settings.heading }}</h2>
       {%- if section.settings.text != blank -%}<div class="hr__p">{{ section.settings.text }}</div>{%- endif -%}
     </div>
-    <div class="hr-faq">
+    <div class="hr-faq" data-hr-reveal>
       {%- for block in section.blocks -%}<details {{ block.shopify_attributes }}><summary>{{ block.settings.q }}</summary><div class="hr-faq__a">{{ block.settings.a }}</div></details>{%- endfor -%}
     </div>
   </div>

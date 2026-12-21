@@ -1,0 +1,17 @@
+{% render 'ns-hr-head' %}
+<div class="hr hr-mq" aria-label="Highlights">
+  <div class="hr-mq__track">
+    {%- for i in (1..2) -%}
+      {%- for block in section.blocks -%}
+        <span class="hr-mq__item"{% if i == 2 %} aria-hidden="true"{% endif %} {{ block.shopify_attributes }}>{% render 'vr-icon', name: block.settings.icon, size: 18 %}{{ block.settings.text }}</span>
+      {%- endfor -%}
+    {%- endfor -%}
+  </div>
+</div>
+{% schema %}
+{ "name": "HR Marquee", "tag": "div",
+  "blocks": [ { "type": "item", "name": "Item", "settings": [
+    { "type": "select", "id": "icon", "label": "Icon", "default": "sparkle", "options": [ {"value":"sparkle","label":"Sparkle"},{"value":"heart","label":"Heart"},{"value":"truck","label":"Truck"},{"value":"return","label":"Return"},{"value":"box","label":"Box"},{"value":"hand","label":"Hand"},{"value":"gift","label":"Gift"},{"value":"leaf","label":"Leaf"},{"value":"clock","label":"Clock"} ] },
+    { "type": "text", "id": "text", "label": "Text", "default": "Highlight" } ] } ],
+  "presets": [ { "name": "HR Marquee" } ] }
+{% endschema %}

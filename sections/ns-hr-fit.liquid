@@ -1,0 +1,51 @@
+{% render 'ns-hr-head' %}
+<section class="hr hr--{{ section.settings.bg }} hr__pad">
+  <div class="hr__wrap hr-fit" data-hr-fit>
+    <div class="hr-fit__vis" data-hr-reveal>
+      <svg viewBox="0 0 420 262" role="img" aria-label="Diagram of the headrest beside a mattress">
+        <rect x="0" y="240" width="420" height="22" fill="#E3DED4"/>
+        <rect x="24" y="205" width="310" height="35" rx="6" fill="#D8CBB6"/>
+        <rect data-mat x="24" y="115" width="296" height="90" rx="12" fill="#fff" stroke="#CFC6B8" stroke-width="2"/>
+        <rect data-sheet x="24" y="115" width="296" height="10" rx="5" fill="#E7EEE6"/>
+        <rect x="168" y="201" width="196" height="5" rx="2" fill="#22302A"/>
+        <rect data-post x="350" y="100" width="6" height="104" rx="3" fill="#9AA39D"/>
+        <path data-neck d="M286 104 L326 90" stroke="#C9826B" stroke-width="15" stroke-linecap="round" fill="none"/>
+        <rect data-body x="58" y="93" width="234" height="24" rx="12" fill="#C9826B"/>
+        <circle data-head cx="338" cy="80" r="14" fill="#C9826B"/>
+        <rect data-cr x="314" y="92" width="76" height="14" rx="7" fill="#4E6B56"/>
+        <g data-tag><rect x="358" y="0" width="58" height="24" rx="12" fill="#22302A"/><text data-tagt x="387" y="16" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" font-family="DM Sans,sans-serif">11 in</text></g>
+      </svg>
+      <p class="hr-fit__status" data-status aria-live="polite"></p>
+    </div>
+    <div class="hr-fit__ctl" data-hr-reveal>
+      {%- if section.settings.eyebrow != blank -%}<p class="hr__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 class="hr__h">{{ section.settings.heading }}</h2>
+      {%- if section.settings.text != blank -%}<div class="hr__p">{{ section.settings.text }}</div>{%- endif -%}
+      <div class="hr-fit__row"><label for="hrM-{{ section.id }}">Your mattress thickness</label><output data-om>10 in</output></div>
+      <input id="hrM-{{ section.id }}" class="hr-range" type="range" min="6" max="16" step="0.5" value="10" data-m>
+      <div class="hr-fit__row"><label for="hrC-{{ section.id }}">Cradle height</label><output data-oc>11.5 in</output></div>
+      <input id="hrC-{{ section.id }}" class="hr-range" type="range" min="5.5" max="17.7" step="0.1" value="11.5" data-c>
+      <ul class="hr-fit__facts"><li><b>5.5–17.7 in</b><span>Height range</span></li><li><b>16.9 × 10.6 in</b><span>Base size</span></li><li><b>Angle lever</b><span>Tilt the cradle</span></li></ul>
+      {%- if section.settings.note != blank -%}<p class="hr-fit__note">{{ section.settings.note }}</p>{%- endif -%}
+    </div>
+  </div>
+</section>
+<script>(function(){var r=document.currentScript.previousElementSibling.querySelector('[data-hr-fit]');if(!r)return;var S=9,B=205,q=function(s){return r.querySelector(s)},m=q('[data-m]'),c=q('[data-c]');
+function u(){var mv=+m.value,cv=+c.value,top=B-mv*S,cy=B-cv*S,d=cv-mv;
+q('[data-mat]').setAttribute('y',top);q('[data-mat]').setAttribute('height',mv*S);q('[data-sheet]').setAttribute('y',top);
+q('[data-body]').setAttribute('y',top-24);q('[data-cr]').setAttribute('y',cy-14);q('[data-post]').setAttribute('y',cy);q('[data-post]').setAttribute('height',Math.max(0,B-cy));
+var hy=cy-14-13;q('[data-head]').setAttribute('cy',hy);q('[data-neck]').setAttribute('d','M286 '+(top-12)+' L326 '+(hy+4));
+q('[data-tag]').setAttribute('transform','translate(0,'+Math.max(0,cy-34)+')');q('[data-tagt]').textContent=cv.toFixed(1)+' in';
+q('[data-om]').textContent=mv+' in';q('[data-oc]').textContent=cv.toFixed(1)+' in';
+var s=q('[data-status]');if(d<0.5){s.className='hr-fit__status is-low';s.textContent='Cradle sits below the mattress top. Raise it a little.'}else if(d>3){s.className='hr-fit__status is-high';s.textContent='A bit high. Lower it so your neck stays level.'}else{s.className='hr-fit__status is-ok';s.textContent='Neck level with your back. Comfy setting.'}}
+m.addEventListener('input',u);c.addEventListener('input',u);u()})();</script>
+{% schema %}
+{ "name": "HR Fit checker", "tag": "div",
+  "settings": [
+    { "type": "select", "id": "bg", "label": "Background", "default": "sage", "options": [ { "value": "white", "label": "White" }, { "value": "cream", "label": "Cream" }, { "value": "sage", "label": "Sage" } ] },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Will it fit my bed?" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "note", "label": "Small note" } ],
+  "presets": [ { "name": "HR Fit checker" } ] }
+{% endschema %}

@@ -1,12 +1,12 @@
 {% render 'ns-hr-head' %}
 <section class="hr hr--{{ section.settings.bg }} hr__pad">
   <div class="hr__wrap">
-    <div class="hr__head">
+    <div class="hr__head" data-hr-reveal>
       {%- if section.settings.eyebrow != blank -%}<p class="hr__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
       <h2 class="hr__h">{{ section.settings.heading }}</h2>
       {%- if section.settings.text != blank -%}<div class="hr__p">{{ section.settings.text }}</div>{%- endif -%}
     </div>
-    <div class="hr-vid{% if section.settings.wide %} hr-vid--wide{% endif %}">
+    <div class="hr-vid{% if section.settings.wide %} hr-vid--wide{% endif %}" data-hr-reveal>
       {%- if section.settings.video != blank -%}
         {{ section.settings.video | video_tag: autoplay: section.settings.autoplay, loop: true, muted: section.settings.autoplay, playsinline: true, controls: true, image_size: '900x' }}
       {%- elsif section.settings.image != blank -%}

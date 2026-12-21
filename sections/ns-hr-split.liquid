@@ -1,7 +1,7 @@
 {% render 'ns-hr-head' %}
 <section class="hr hr--{{ section.settings.bg }} hr__pad">
   <div class="hr__wrap hr-split{% if section.settings.flip %} hr-split--flip{% endif %}">
-    <div class="hr-split__media">
+    <div class="hr-split__media" data-hr-reveal>
       {%- if section.settings.video != blank -%}
         {{ section.settings.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, image_size: '900x' }}
       {%- elsif section.settings.image != blank -%}
@@ -12,7 +12,7 @@
         {{ hr_img | image_url: width: 1100 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 50vw, 100vw', alt: product.title }}
       {%- endif -%}
     </div>
-    <div>
+    <div data-hr-reveal>
       {%- if section.settings.eyebrow != blank -%}<p class="hr__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
       <h2 class="hr__h">{{ section.settings.heading }}</h2>
       {%- if section.settings.text != blank -%}<div class="hr__p">{{ section.settings.text }}</div>{%- endif -%}

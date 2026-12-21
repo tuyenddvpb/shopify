@@ -76,8 +76,8 @@
           "settings": {
             "heading": "Item details",
             "icon": "box",
-            "content": "<ul><li><strong>Frame:</strong> steel base with an aluminum height-adjustable post.</li><li><strong>Base size:</strong> 43 × 27 cm (16.9 × 10.6 in). Slides under your mattress.</li><li><strong>Cradle height:</strong> adjusts from 14 to 45 cm (5.5 to 17.7 in) above the base, with an angle lever.</li><li><strong>Face pillow:</strong> U-shaped foam cushion, about 30 × 7.5 cm (11.8 × 3 in), attaches with hook-and-loop strips.</li><li><strong>In the box:</strong> 1 frame with adjustable cradle and 1 face pillow.</li></ul>",
-            "page": ""
+            "page": "",
+            "content": "<ul><li><strong>Frame:</strong> steel base with an aluminum height-adjustable post.</li><li><strong>Base size:</strong> 43 × 27 cm (16.9 × 10.6 in). Slides under your mattress.</li><li><strong>Cradle height:</strong> adjusts from 14 to 45 cm (5.5 to 17.7 in) above the base, with an angle lever.</li><li><strong>Face pillow:</strong> U-shaped foam cushion, about 30 × 7.5 cm (11.8 × 3 in), attaches with hook-and-loop strips.</li><li><strong>In the box:</strong> 1 frame with adjustable cradle and 1 face pillow.</li></ul>"
           }
         },
         "t_how": {
@@ -85,8 +85,8 @@
           "settings": {
             "heading": "How to use",
             "icon": "question_mark",
-            "content": "<ol><li>Assemble the cradle on the frame until it locks in place.</li><li>Slide the base between your mattress and the bed frame or box spring so it sits flat and firm.</li><li>Set the height and angle so your neck stays level with your back.</li><li>Attach the face pillow, lie face-down and relax while your partner massages.</li></ol><p>Check your bed first: the base needs a gap under the mattress, and the cradle should reach a little above the mattress top.</p>",
-            "page": ""
+            "page": "",
+            "content": "<ol><li>Assemble the cradle on the frame until it locks in place.</li><li>Slide the base between your mattress and the bed frame or box spring so it sits flat and firm.</li><li>Set the height and angle so your neck stays level with your back.</li><li>Attach the face pillow, lie face-down and relax while your partner massages.</li></ol><p>Check your bed first: the base needs a gap under the mattress, and the cradle should reach a little above the mattress top.</p>"
           }
         },
         "t_ship": {
@@ -94,13 +94,32 @@
           "settings": {
             "heading": "Shipping & returns",
             "icon": "truck",
-            "content": "<p><strong>Free U.S. shipping</strong> with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> contact us within 30 days of delivery. See our <a href=\"/policies/shipping-policy\">Shipping Policy</a> and <a href=\"/policies/refund-policy\">Refund Policy</a>.</p>",
-            "page": ""
+            "page": "",
+            "content": "<p><strong>Free U.S. shipping</strong> with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> contact us within 30 days of delivery. See our <a href=\"/policies/shipping-policy\">Shipping Policy</a> and <a href=\"/policies/refund-policy\">Refund Policy</a>.</p>"
+          }
+        },
+        "chips": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-chips\"><span>Holiday pick</span><span>Spa night at home</span><span>Adjusts 5.5–17.7 in</span><span>Folds flat</span></div>\n"
+          }
+        },
+        "box": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-box\"><b>In the box</b><span>{% render 'vr-icon', name: 'check', size: 16 %}Adjustable frame</span><span>{% render 'vr-icon', name: 'check', size: 16 %}U-shaped face pillow</span></div>\n"
+          }
+        },
+        "giftnote": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-gift-note\">{% render 'vr-icon', name: 'gift', size: 28 %}<div><b>A gift for anyone who loves a spa day</b>Free U.S. shipping with tracking on every order.</div></div>\n"
           }
         }
       },
       "block_order": [
         "hrstyle",
+        "chips",
         "title",
         "price",
         "save",
@@ -108,7 +127,9 @@
         "feat",
         "swatches",
         "variant_picker",
+        "box",
         "buy_buttons",
+        "giftnote",
         "secure",
         "t_details",
         "t_how",
@@ -171,26 +192,13 @@
     "video": {
       "type": "ns-hr-video",
       "settings": {
-        "bg": "sage",
+        "bg": "white",
         "eyebrow": "",
         "heading": "See it in action",
         "text": "<p>How it slides under the mattress and adjusts to your height.</p>",
         "autoplay": true,
         "wide": false,
         "fallback_n": 4
-      }
-    },
-    "spa": {
-      "type": "ns-hr-split",
-      "settings": {
-        "bg": "white",
-        "flip": true,
-        "fallback_n": 3,
-        "eyebrow": "Spa night, at home",
-        "heading": "The massage-table feeling, <em>on your own bed</em>",
-        "text": "<p>Lying face-down on a regular pillow twists your neck. The open U-shaped cradle keeps your face supported and your breathing easy, the way a massage table does.</p><p>When you're done, fold the cradle down or slide the frame out and store it in a closet.</p>",
-        "btn_label": "",
-        "btn_link": ""
       }
     },
     "jdgm": {
@@ -334,13 +342,285 @@
         "enable": true,
         "label": "Add to cart"
       }
+    },
+    "mq": {
+      "type": "ns-hr-marquee",
+      "blocks": {
+        "m1": {
+          "type": "item",
+          "settings": {
+            "icon": "sparkle",
+            "text": "Spa night at home"
+          }
+        },
+        "m2": {
+          "type": "item",
+          "settings": {
+            "icon": "heart",
+            "text": "Made for partner massage"
+          }
+        },
+        "m3": {
+          "type": "item",
+          "settings": {
+            "icon": "hand",
+            "text": "Height adjusts 5.5–17.7 in"
+          }
+        },
+        "m4": {
+          "type": "item",
+          "settings": {
+            "icon": "box",
+            "text": "Folds flat to store"
+          }
+        },
+        "m5": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "text": "Free U.S. shipping"
+          }
+        },
+        "m6": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "text": "30-day returns"
+          }
+        }
+      },
+      "block_order": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6"
+      ],
+      "settings": {}
+    },
+    "cmp": {
+      "type": "ns-hr-compare",
+      "settings": {
+        "bg": "white",
+        "eyebrow": "Why not just a pillow?",
+        "heading": "Face-down on a pillow vs. <em>a real face cradle</em>",
+        "text": "<p>Tap through and see the difference your neck will feel.</p>",
+        "bad_title": "Pillow on the bed",
+        "good_title": "Nestlyday Headrest",
+        "image_n": 1,
+        "badge": "The upgrade",
+        "btn_label": "Get the headrest"
+      },
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "bad": "Neck twisted to one side",
+            "good": "Face-down with your neck straight"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "bad": "Nose squashed into the pillow",
+            "good": "Open U-shape leaves room to breathe easy"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "bad": "Partner kneels on the mattress to reach",
+            "good": "Partner works from the side of the bed"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "bad": "Shoulders bunch up toward your ears",
+            "good": "Arms and shoulders rest down, relaxed"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "bad": "A massage table is bulky to set up and store",
+            "good": "Slides under your mattress, stores in a closet"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ]
+    },
+    "fit": {
+      "type": "ns-hr-fit",
+      "settings": {
+        "bg": "sage",
+        "eyebrow": "Fit checker",
+        "heading": "Will it fit <em>my bed?</em>",
+        "text": "<p>Drag the sliders to see how the cradle lines up with your mattress. Aim for the cradle a little above the mattress top so your neck stays level.</p>",
+        "note": "Rough guide only. Make sure there is a gap between your mattress and bed base so the frame can slide in flat."
+      }
+    },
+    "steps": {
+      "type": "ns-hr-steps",
+      "settings": {
+        "bg": "white",
+        "eyebrow": "Easy setup",
+        "heading": "Ready in <em>3 simple steps</em>",
+        "text": ""
+      },
+      "blocks": {
+        "s1": {
+          "type": "step",
+          "settings": {
+            "n": 6,
+            "title": "Slide it under",
+            "text": "Push the base between your mattress and bed base. The mattress weight holds it in place."
+          }
+        },
+        "s2": {
+          "type": "step",
+          "settings": {
+            "n": 4,
+            "title": "Set height and angle",
+            "text": "Raise the cradle just above the mattress top and tilt it with the angle lever."
+          }
+        },
+        "s3": {
+          "type": "step",
+          "settings": {
+            "n": 3,
+            "title": "Lie down and relax",
+            "text": "Rest your face in the cradle and let your partner take care of the rest."
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "ritual": {
+      "type": "ns-hr-ritual",
+      "settings": {
+        "eyebrow": "Make it a ritual",
+        "heading": "Your <em>spa night</em>, step by step",
+        "text": "<p>A simple routine for slowing down together, no booking needed.</p>",
+        "btn_label": "Start your spa night"
+      },
+      "blocks": {
+        "t1": {
+          "type": "step",
+          "settings": {
+            "icon": "light",
+            "tag": "Step 1",
+            "title": "Set the mood",
+            "text": "Dim the lights, put on a slow playlist and warm a towel."
+          }
+        },
+        "t2": {
+          "type": "step",
+          "settings": {
+            "icon": "sparkle",
+            "tag": "Step 2",
+            "title": "Slide in the headrest",
+            "text": "Set the cradle just above the mattress top and attach the face pillow."
+          }
+        },
+        "t3": {
+          "type": "step",
+          "settings": {
+            "icon": "leaf",
+            "tag": "Step 3",
+            "title": "Warm the oil",
+            "text": "Rub a few drops of your favorite massage oil between your hands."
+          }
+        },
+        "t4": {
+          "type": "step",
+          "settings": {
+            "icon": "heart",
+            "tag": "Step 4",
+            "title": "Take turns",
+            "text": "Swap places so you both get a spa night."
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4"
+      ]
+    },
+    "gift": {
+      "type": "ns-hr-gift",
+      "settings": {
+        "bg": "cream",
+        "eyebrow": "Gift guide",
+        "heading": "A gift that says <em>slow down</em>",
+        "text": "<p>For anyone who would rather have a back rub than another gadget.</p>",
+        "btn_label": "Gift the headrest"
+      },
+      "blocks": {
+        "g1": {
+          "type": "card",
+          "settings": {
+            "icon": "heart",
+            "title": "For couples",
+            "text": "A screen-free way to unwind together at the end of the day."
+          }
+        },
+        "g2": {
+          "type": "card",
+          "settings": {
+            "icon": "hand",
+            "title": "For the family masseuse",
+            "text": "The one everyone asks for a back rub can work from the side of the bed, not hunched over it."
+          }
+        },
+        "g3": {
+          "type": "card",
+          "settings": {
+            "icon": "clock",
+            "title": "For long desk days",
+            "text": "A relaxing shoulder and back rub at home, no spa booking needed."
+          }
+        },
+        "g4": {
+          "type": "card",
+          "settings": {
+            "icon": "gift",
+            "title": "For spa-day lovers",
+            "text": "Brings the massage-table feeling home, then folds away."
+          }
+        }
+      },
+      "block_order": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ]
     }
   },
   "order": [
     "main",
+    "mq",
     "care",
+    "cmp",
+    "fit",
+    "steps",
+    "ritual",
     "video",
-    "spa",
+    "gift",
     "jdgm",
     "faq",
     "trust",
