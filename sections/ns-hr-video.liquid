@@ -8,7 +8,7 @@
     </div>
     <div class="hr-vid{% if section.settings.wide %} hr-vid--wide{% endif %}" data-hr-reveal>
       {%- if section.settings.video != blank -%}
-        {{ section.settings.video | video_tag: autoplay: section.settings.autoplay, loop: true, muted: section.settings.autoplay, playsinline: true, controls: true, image_size: '900x' }}
+        {% render 'ns-hr-video-el', video: section.settings.video, sound: true, poster_w: 900 %}
       {%- elsif section.settings.image != blank -%}
         {{ section.settings.image | image_url: width: 1000 | image_tag: loading: 'lazy', alt: section.settings.heading }}
       {%- elsif product.featured_image -%}

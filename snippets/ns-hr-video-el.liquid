@@ -1,0 +1,13 @@
+{%- comment -%} Muted autoplay video that starts when scrolled into view (mobile-safe). Params: video, sound (bool: show tap-for-sound button), poster_w {%- endcomment -%}
+{%- assign src = nil -%}{%- assign best_h = 0 -%}{%- assign small = nil -%}
+{%- for s in video.sources -%}{%- if s.mime_type == 'video/mp4' -%}
+  {%- if s.height <= 720 and s.height > best_h -%}{%- assign src = s -%}{%- assign best_h = s.height -%}{%- endif -%}
+  {%- if small == nil or s.height < small.height -%}{%- assign small = s -%}{%- endif -%}
+{%- endif -%}{%- endfor -%}
+{%- if src == nil -%}{%- assign src = small -%}{%- endif -%}
+<div class="hr-v">
+<video data-hr-autoplay muted playsinline webkit-playsinline loop preload="metadata" {% if sound %}controls{% endif %} poster="{{ video.preview_image | image_url: width: poster_w | default: 700 }}" aria-label="{{ video.alt | escape }}">
+  {%- if src -%}<source src="{{ src.url }}" type="video/mp4">{%- endif -%}
+</video>
+{%- if sound -%}<button type="button" class="hr-v__snd" data-hr-snd aria-label="Turn sound on"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m23 9-6 6M17 9l6 6"/></svg><span>Tap for sound</span></button>{%- endif -%}
+</div>
