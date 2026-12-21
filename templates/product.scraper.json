@@ -15,13 +15,13 @@
         "hrstyle": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "{% render 'ns-hr-head' %}<span id=\"hr-buy\" style=\"position:relative;top:-90px;display:block\"></span><style>\n[id^=\"shopify-section-template\"][id$=\"__main\"]{background:#fff}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__info-container{font-family:'DM Sans',system-ui,sans-serif;color:#1F1B18}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__title h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:clamp(30px,3.2vw,42px);line-height:1.1;letter-spacing:-.01em;color:#1F1B18}\n[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects{display:none!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price .badge{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--sale,[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--regular{font-family:'DM Sans',sans-serif;font-weight:700;font-size:30px;color:#1F1B18}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale .price-item--regular{font-weight:500;font-size:19px;color:#A89C93}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:10px}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit{background:#B5522E!important;border-color:#B5522E!important;color:#fff!important;border-radius:999px!important;font-family:'DM Sans',sans-serif;font-weight:700;letter-spacing:.03em;font-size:17px;min-height:56px;box-shadow:0 14px 30px -16px rgba(181,82,46,.9)!important}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover{background:#1F1B18!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit::after{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__accordion summary .h4{font-family:'DM Sans',sans-serif;font-weight:700;font-size:15px}\n</style>\n<style>\nhtml:root{--hr-ink:#1F1B18;--hr-muted:#6A615A;--hr-sage:#D98B5F;--hr-sage-dk:#B5522E;--hr-sage-lt:#F7E8DE;--hr-cream:#F8F4EF;--hr-line:#E8DFD6;--hr-rose:#E09A3E}\nhtml body .hr--forest{background:#1F1B18}\nhtml body .hr--forest .hr__eyebrow,html body .hr--forest .hr__h em{color:#F0B48E}\nhtml body .hr--forest .hr-btn{background:#B5522E;color:#fff!important}\nhtml body .hr-rit__ic{color:#B5522E}\nhtml body .hr-mq__item svg{color:#FFD9C2}\nhtml body .hr-chips span:first-child{background:#1F1B18;color:#fff}\n.hr-fk-modes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 18px}\n.hr-fk-modes div{background:var(--hr-cream);border-radius:12px;padding:10px 6px;text-align:center;font-size:12px;line-height:1.3;color:var(--hr-muted)}\n.hr-fk-modes b{display:block;font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:16px;white-space:nowrap;color:var(--hr-sage-dk)}\n@media (max-width:749px){.hr-fk-modes{grid-template-columns:1fr 1fr}}\n</style>\n"
+            "custom_liquid": "{% render 'ns-hr-head' %}<span id=\"hr-buy\" style=\"position:relative;top:-90px;display:block\"></span><style>\n[id^=\"shopify-section-template\"][id$=\"__main\"]{background:#fff}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__info-container{font-family:'DM Sans',system-ui,sans-serif;color:#1F1B18}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__title h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:clamp(30px,3.2vw,42px);line-height:1.1;letter-spacing:-.01em;color:#1F1B18}\n[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects{display:none!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price .badge{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--sale,[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--regular{font-family:'DM Sans',sans-serif;font-weight:700;font-size:30px;color:#1F1B18}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale .price-item--regular{font-weight:500;font-size:19px;color:#A89C93}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:10px}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit{background:#B5522E!important;border-color:#B5522E!important;color:#fff!important;border-radius:999px!important;font-family:'DM Sans',sans-serif;font-weight:700;letter-spacing:.03em;font-size:17px;min-height:56px;box-shadow:0 14px 30px -16px rgba(181,82,46,.9)!important}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover{background:#1F1B18!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit::after{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__accordion summary .h4{font-family:'DM Sans',sans-serif;font-weight:700;font-size:15px}\n</style>\n<style>\nhtml:root{--hr-ink:#1F1B18;--hr-muted:#6A615A;--hr-sage:#D98B5F;--hr-sage-dk:#B5522E;--hr-sage-lt:#F7E8DE;--hr-cream:#F8F4EF;--hr-line:#E8DFD6;--hr-rose:#E09A3E}\nhtml body .hr--forest{background:#1F1B18}\nhtml body .hr--forest .hr__eyebrow,html body .hr--forest .hr__h em{color:#F0B48E}\nhtml body .hr--forest .hr-btn{background:#B5522E;color:#fff!important}\nhtml body .hr-rit__ic{color:#B5522E}\nhtml body .hr-mq__item svg{color:#FFD9C2}\nhtml body .hr-chips span:first-child{background:#1F1B18;color:#fff}\n.hr-fk-modes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 18px}\n.hr-fk-modes div{background:var(--hr-cream);border-radius:12px;padding:10px 6px;text-align:center;font-size:12px;line-height:1.3;color:var(--hr-muted)}\n.hr-fk-modes b{display:block;font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:16px;white-space:nowrap;color:var(--hr-sage-dk)}\n@media (max-width:749px){.hr-fk-modes{grid-template-columns:1fr 1fr}}\n</style>"
           }
         },
         "chips": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<div class=\"hr-chips\"><span>Holiday pick</span><span>Warm 38–46°C</span><span>10,500 RPM</span><span>Cordless</span></div>\n"
+            "custom_liquid": "<div class=\"hr-chips\"><span>Holiday pick</span><span>Warm 38–46°C</span><span>10,500 RPM</span><span>Cordless</span></div>"
           }
         },
         "title": {
@@ -35,7 +35,7 @@
         "save": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n{%- if v.compare_at_price > v.price -%}\n<div class=\"hr-save\"><b>Save {{ v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price }}%</b><span>Holiday pricing · Free U.S. shipping</span></div>\n{%- else -%}<div class=\"hr-save\"><span>Free U.S. shipping · 30-day returns</span></div>{%- endif -%}\n"
+            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n{%- if v.compare_at_price > v.price -%}\n<div class=\"hr-save\"><b>Save {{ v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price }}%</b><span>Holiday pricing · Free U.S. shipping</span></div>\n{%- else -%}<div class=\"hr-save\"><span>Free U.S. shipping · 30-day returns</span></div>{%- endif -%}"
           }
         },
         "intro": {
@@ -48,19 +48,19 @@
         "modes": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<div class=\"hr-fk-modes\">\n<div><b>38–46°C</b>Built-in warmth</div>\n<div><b>10.5K</b>RPM vibration</div>\n<div><b>4</b>Massage modes</div>\n<div><b>10 min</b>Auto timer</div>\n</div>\n"
+            "custom_liquid": "<div class=\"hr-fk-modes\">\n<div><b>38–46°C</b>Built-in warmth</div>\n<div><b>10.5K</b>RPM vibration</div>\n<div><b>4</b>Massage modes</div>\n<div><b>10 min</b>Auto timer</div>\n</div>"
           }
         },
         "feat": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<div class=\"hr-feat\">\n<div>{% render 'vr-icon', name: 'sun', size: 22 %}<span>Warms as you glide</span></div>\n<div>{% render 'vr-icon', name: 'bolt', size: 22 %}<span>Vibration built in</span></div>\n<div>{% render 'vr-icon', name: 'hand', size: 22 %}<span>Curved edge, easy grip</span></div>\n<div>{% render 'vr-icon', name: 'battery', size: 22 %}<span>USB-C rechargeable</span></div>\n</div>\n"
+            "custom_liquid": "<div class=\"hr-feat\">\n<div>{% render 'vr-icon', name: 'sun', size: 22 %}<span>Warms as you glide</span></div>\n<div>{% render 'vr-icon', name: 'bolt', size: 22 %}<span>Vibration built in</span></div>\n<div>{% render 'vr-icon', name: 'hand', size: 22 %}<span>Curved edge, easy grip</span></div>\n<div>{% render 'vr-icon', name: 'battery', size: 22 %}<span>USB-C rechargeable</span></div>\n</div>"
           }
         },
         "swatches": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "{%- assign cur = product.selected_or_first_available_variant -%}\n<p class=\"hr-lbl\">Color: <span data-hr-cname>{{ cur.option1 }}</span></p>\n<div class=\"hr-sw\" role=\"radiogroup\" aria-label=\"Color\">\n{%- for v in product.variants -%}\n<button type=\"button\" class=\"hr-sw__o{% if v.id == cur.id %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" role=\"radio\" aria-checked=\"{% if v.id == cur.id %}true{% else %}false{% endif %}\"{% unless v.available %} data-sold{% endunless %}>\n{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 120 }}\" alt=\"\" width=\"40\" height=\"40\" loading=\"lazy\">{%- endif -%}\n<span>{{ v.option1 }}<small>{% if v.option1 == 'White' %}White &amp; silver{% else %}Black &amp; silver{% endif %}{% unless v.available %} · Sold out{% endunless %}</small></span></button>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects fieldset:first-of-type input[type=radio]:checked')||document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.hr-sw__o').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false')});var n=document.querySelector('[data-hr-cname]');if(n)n.textContent=c.value}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click()}setTimeout(sync,60)}\ndocument.addEventListener('click',function(e){var k=e.target.closest('.hr-sw__o');if(k)pick(k)});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,80)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync)})();</script>\n"
+            "custom_liquid": "{%- assign cur = product.selected_or_first_available_variant -%}\n<p class=\"hr-lbl\">Color: <span data-hr-cname>{{ cur.option1 }}</span></p>\n<div class=\"hr-sw\" role=\"radiogroup\" aria-label=\"Color\">\n{%- for v in product.variants -%}\n<button type=\"button\" class=\"hr-sw__o{% if v.id == cur.id %} is-on{% endif %}\" data-val=\"{{ v.option1 | escape }}\" role=\"radio\" aria-checked=\"{% if v.id == cur.id %}true{% else %}false{% endif %}\"{% unless v.available %} data-sold{% endunless %}>\n{%- if v.featured_image -%}<img src=\"{{ v.featured_image | image_url: width: 120 }}\" alt=\"\" width=\"40\" height=\"40\" loading=\"lazy\">{%- endif -%}\n<span>{{ v.option1 }}<small>{% if v.option1 == 'White' %}White &amp; silver{% else %}Black &amp; silver{% endif %}{% unless v.available %} · Sold out{% endunless %}</small></span></button>\n{%- endfor -%}</div>\n<script>(function(){function sync(){var c=document.querySelector('variant-selects fieldset:first-of-type input[type=radio]:checked')||document.querySelector('variant-selects input[type=radio]:checked');if(!c)return;document.querySelectorAll('.hr-sw__o').forEach(function(k){var on=k.getAttribute('data-val')===c.value;k.classList.toggle('is-on',on);k.setAttribute('aria-checked',on?'true':'false')});var n=document.querySelector('[data-hr-cname]');if(n)n.textContent=c.value}\nfunction pick(k){var v=k.getAttribute('data-val');var i=[].find.call(document.querySelectorAll('variant-selects input[type=radio]'),function(x){return x.value===v});if(i&&!i.checked){i.click()}setTimeout(sync,60)}\ndocument.addEventListener('click',function(e){var k=e.target.closest('.hr-sw__o');if(k)pick(k)});\ndocument.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))setTimeout(sync,80)});\nif(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync)})();</script>"
           }
         },
         "variant_picker": {
@@ -73,7 +73,7 @@
         "box": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<div class=\"hr-box\"><b>In the box</b><span>{% render 'vr-icon', name: 'check', size: 16 %}Muscle scraper</span><span>{% render 'vr-icon', name: 'check', size: 16 %}USB-C cable</span><span>{% render 'vr-icon', name: 'check', size: 16 %}Manual</span></div>\n"
+            "custom_liquid": "<div class=\"hr-box\"><b>In the box</b><span>{% render 'vr-icon', name: 'check', size: 16 %}Muscle scraper</span><span>{% render 'vr-icon', name: 'check', size: 16 %}USB-C cable</span><span>{% render 'vr-icon', name: 'check', size: 16 %}Manual</span></div>"
           }
         },
         "buy_buttons": {
@@ -86,7 +86,7 @@
         "giftnote": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<div class=\"hr-gift-note\">{% render 'vr-icon', name: 'gift', size: 28 %}<div><b>A cozy gift for anyone who's always \"a little stiff\"</b>Free U.S. shipping with tracking on every order.</div></div>\n"
+            "custom_liquid": "<div class=\"hr-gift-note\">{% render 'vr-icon', name: 'gift', size: 28 %}<div><b>A cozy gift for anyone who's always \"a little stiff\"</b>Free U.S. shipping with tracking on every order.</div></div>"
           }
         },
         "secure": {
@@ -475,8 +475,9 @@
         "eyebrow": "",
         "heading": "See it in action",
         "text": "<p>Warmth, vibration and a smooth glide.</p>",
-        "autoplay": true,
-        "wide": false,
+        "video": "shopify://files/videos/243d614e-65d9-458e-b8c4-df0a987d8b30-h265-hd.mp4",
+        "autoplay": false,
+        "wide": true,
         "fallback_n": 5
       }
     },
