@@ -319,6 +319,7 @@
         "s1": {
           "type": "step",
           "settings": {
+            "video": "shopify://files/videos/67cda165c8d24b5b8d13d8e75214a1e7.mp4",
             "n": 3,
             "title": "Charge it up",
             "text": "Give it a full charge over USB-C. One charge lasts 100–200 minutes."
@@ -327,6 +328,7 @@
         "s2": {
           "type": "step",
           "settings": {
+            "video": "shopify://files/videos/2b06de1588834d2784c71a9becc32546.mp4",
             "n": 2,
             "title": "Pick your mode",
             "text": "Choose heat, vibration or both, and start on the lowest level."
@@ -335,6 +337,7 @@
         "s3": {
           "type": "step",
           "settings": {
+            "video": "shopify://files/videos/c0c641550e2c48a39c40ca85945e38d6.mp4",
             "n": 1,
             "title": "Glide slowly",
             "text": "Move the edge along the muscle for 1–2 minutes per spot. A little lotion helps."
