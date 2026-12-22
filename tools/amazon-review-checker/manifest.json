@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon Review Checker",
+  "description": "Đọc review xấu Amazon theo 5 bước để đánh giá sản phẩm trước khi bán.",
+  "version": "1.0.0",
+  "permissions": ["sidePanel", "storage"],
+  "host_permissions": ["https://www.amazon.com/*"],
+  "action": { "default_title": "Amazon Review Checker" },
+  "side_panel": { "default_path": "panel.html" },
+  "background": { "service_worker": "background.js" }
+}
