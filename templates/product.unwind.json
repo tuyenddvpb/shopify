@@ -38,11 +38,23 @@
             "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n{%- if v.compare_at_price > v.price -%}\n<div class=\"hr-save\"><b>Save {{ v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price }}%</b><span>Free U.S. shipping · 30-day returns</span></div>\n{%- else -%}<div class=\"hr-save\"><span>Free U.S. shipping · 30-day returns</span></div>{%- endif -%}"
           }
         },
+        "sale": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}{%- if v.compare_at_price > v.price -%}<div class=\"hs-sale\"><small>Holiday sale</small><b>{{ v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price }}% off + free U.S. shipping</b></div>{%- endif -%}"
+          }
+        },
         "intro": {
           "type": "text",
           "settings": {
             "text": "A cordless, vibrating scalp massager with two pads of soft, rounded silicone nodes and a gentle red and blue glow. Made for ten quiet minutes at the end of your day.",
             "text_style": "body"
+          }
+        },
+        "bundle": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__info-container .price,[id^=\"shopify-section-template\"][id$=\"__main\"] .hr-save{display:none!important}\n.hs-bp{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:2px 0 16px}\n.hs-bp b{font-size:34px;font-weight:800;color:#A3283E;letter-spacing:-.01em}\n.hs-bp s{font-size:20px;color:#9C8E8E;font-weight:600}\n.hs-bp em{font-style:normal;background:#A3283E;color:#fff;font-weight:800;font-size:15px;letter-spacing:.04em;padding:7px 14px;border-radius:999px}\n.hs-bun__o{padding:22px 16px 18px!important;margin:0 0 20px!important;overflow:visible}\n.hs-bun__bdg{position:absolute;top:-12px;right:12px;display:flex;gap:6px}\n.hs-bun__bdg i{font-style:normal;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}\n.hs-bun__bdg .r{background:#A3283E;color:#fff}\n.hs-bun__bdg .y{background:#F3DFB0;color:#4A3512}\n.hs-bun__bdg .k{background:#221A1C;color:#fff}\n.hs-bun__row{display:flex;align-items:center;gap:6px}\n.hs-bun__row em{font-style:normal;background:#221A1C;color:#fff;font-size:11px;font-weight:800;letter-spacing:.04em;padding:3px 8px;border-radius:6px}\n.hs-bun__p b{font-size:21px;color:#A3283E;font-weight:800;margin-top:4px}\n.hs-bun__you{color:#A3283E;font-weight:700;font-size:15px;margin:-6px 0 4px}\n.hs-bun__o.is-on{border-color:#A3283E!important;border-width:2px!important;background:#FDF3F4!important}\n@media (max-width:420px){.hs-bun__bdg i{font-size:11px;padding:3px 8px}.hs-bun__t b{font-size:16px}}\n</style>\n{%- assign v = product.selected_or_first_available_variant -%}\n{%- assign base = v.compare_at_price | default: v.price -%}\n<div class=\"hs-bun\" data-hs-bun>\n<div class=\"hs-bp\"><b data-hs-p></b><s data-hs-c></s><em data-hs-pct></em></div>\n<p class=\"hs-bun__lbl\">Choose your bundle</p>\n{%- for q in (1..3) -%}\n{%- if q == 1 -%}{%- assign d = 0 -%}{%- elsif q == 2 -%}{%- assign d = 15 -%}{%- else -%}{%- assign d = 20 -%}{%- endif -%}\n{%- assign full = v.price | times: q -%}{%- assign off = full | times: d | divided_by: 100 -%}{%- assign tot = full | minus: off -%}\n{%- assign cmp = base | times: q -%}{%- assign scmp = cmp | minus: tot -%}{%- assign pct = scmp | times: 100 | divided_by: cmp -%}\n<label class=\"hs-bun__o{% if q == 2 %} is-on{% endif %}\" data-tot=\"{{ tot | money }}\" data-cmp=\"{% if cmp > tot %}{{ cmp | money }}{% endif %}\" data-pct=\"{% if pct > 0 %}SAVE {{ pct }}%{% endif %}\" data-you=\"{% if off > 0 %}You save {{ off | money }} with this bundle{% else %}Free U.S. shipping included{% endif %}\">\n<input type=\"radio\" name=\"hs-qty\" value=\"{{ q }}\"{% if q == 2 %} checked{% endif %}>\n<span class=\"hs-bun__bdg\">{% if off > 0 %}<i class=\"r\">Save {{ off | money }}</i>{% endif %}<i class=\"y\">Free shipping</i>{% if q == 3 %}<i class=\"k\">Best value</i>{% endif %}</span>\n<span class=\"hs-bun__dot\"></span>\n<span class=\"hs-bun__t\"><b>{% if q == 1 %}1 Unwind{% else %}{{ q }} Unwinds{% endif %}</b>{% if q > 1 %}<small>{{ tot | divided_by: q | money }} each</small>{% else %}<small>Just for you</small>{% endif %}</span>\n<span class=\"hs-bun__p\">{% if cmp > tot %}<span class=\"hs-bun__row\"><s>{{ cmp | money }}</s><em>SAVE {{ pct }}%</em></span>{% endif %}<b>{{ tot | money }}</b></span>\n</label>\n{%- endfor -%}\n<p class=\"hs-bun__you\" data-hs-you></p>\n<p class=\"hs-bun__note\">Bundle savings are applied automatically in your cart.</p>\n<input type=\"hidden\" name=\"quantity\" value=\"2\" form=\"product-form-{{ section.id }}\" data-hs-qty>\n</div>\n<script>(function(){function set(w){var r=w.querySelector('input[name=hs-qty]:checked');if(!r)return;var o=r.closest('.hs-bun__o');w.querySelectorAll('.hs-bun__o').forEach(function(x){x.classList.toggle('is-on',x===o)});w.querySelector('[data-hs-p]').textContent=o.dataset.tot;w.querySelector('[data-hs-c]').textContent=o.dataset.cmp;var e=w.querySelector('[data-hs-pct]');e.textContent=o.dataset.pct;e.style.display=o.dataset.pct?'':'none';w.querySelector('[data-hs-you]').textContent=o.dataset.you;var h=w.querySelector('[data-hs-qty]');if(h)h.value=r.value}\nfunction init(){document.querySelectorAll('[data-hs-bun]').forEach(set)}\ndocument.addEventListener('change',function(e){if(e.target.matches&&e.target.matches('[data-hs-bun] input[name=hs-qty]'))set(e.target.closest('[data-hs-bun]'))});\nif(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init)})();</script>"
           }
         },
         "modes": {
@@ -116,18 +128,6 @@
             "icon": "check_mark",
             "content": "<p>Use on dry hair and keep it away from water while charging. Do not use on broken, irritated or sunburned skin. Do not look directly into the lights. If you are pregnant, have an implanted device or any health concern, check with your doctor first. This is a personal massager for comfort and relaxation. It is not a medical device and is not intended to treat hair loss or any condition.</p>",
             "page": ""
-          }
-        },
-        "sale": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}{%- if v.compare_at_price > v.price -%}<div class=\"hs-sale\"><small>Holiday sale</small><b>{{ v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price }}% off + free U.S. shipping</b></div>{%- endif -%}"
-          }
-        },
-        "bundle": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "<style>\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__info-container .price,[id^=\"shopify-section-template\"][id$=\"__main\"] .hr-save{display:none!important}\n.hs-bp{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:2px 0 16px}\n.hs-bp b{font-size:34px;font-weight:800;color:#A3283E;letter-spacing:-.01em}\n.hs-bp s{font-size:20px;color:#9C8E8E;font-weight:600}\n.hs-bp em{font-style:normal;background:#A3283E;color:#fff;font-weight:800;font-size:15px;letter-spacing:.04em;padding:7px 14px;border-radius:999px}\n.hs-bun__o{padding:22px 16px 18px!important;margin:0 0 20px!important;overflow:visible}\n.hs-bun__bdg{position:absolute;top:-12px;right:12px;display:flex;gap:6px}\n.hs-bun__bdg i{font-style:normal;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}\n.hs-bun__bdg .r{background:#A3283E;color:#fff}\n.hs-bun__bdg .y{background:#F3DFB0;color:#4A3512}\n.hs-bun__bdg .k{background:#221A1C;color:#fff}\n.hs-bun__row{display:flex;align-items:center;gap:6px}\n.hs-bun__row em{font-style:normal;background:#221A1C;color:#fff;font-size:11px;font-weight:800;letter-spacing:.04em;padding:3px 8px;border-radius:6px}\n.hs-bun__p b{font-size:21px;color:#A3283E;font-weight:800;margin-top:4px}\n.hs-bun__you{color:#A3283E;font-weight:700;font-size:15px;margin:-6px 0 4px}\n.hs-bun__o.is-on{border-color:#A3283E!important;border-width:2px!important;background:#FDF3F4!important}\n@media (max-width:420px){.hs-bun__bdg i{font-size:11px;padding:3px 8px}.hs-bun__t b{font-size:16px}}\n</style>\n{%- assign v = product.selected_or_first_available_variant -%}\n{%- assign base = v.compare_at_price | default: v.price -%}\n<div class=\"hs-bun\" data-hs-bun>\n<div class=\"hs-bp\"><b data-hs-p></b><s data-hs-c></s><em data-hs-pct></em></div>\n<p class=\"hs-bun__lbl\">Choose your bundle</p>\n{%- for q in (1..3) -%}\n{%- if q == 1 -%}{%- assign d = 0 -%}{%- elsif q == 2 -%}{%- assign d = 15 -%}{%- else -%}{%- assign d = 20 -%}{%- endif -%}\n{%- assign full = v.price | times: q -%}{%- assign off = full | times: d | divided_by: 100 -%}{%- assign tot = full | minus: off -%}\n{%- assign cmp = base | times: q -%}{%- assign scmp = cmp | minus: tot -%}{%- assign pct = scmp | times: 100 | divided_by: cmp -%}\n<label class=\"hs-bun__o{% if q == 2 %} is-on{% endif %}\" data-tot=\"{{ tot | money }}\" data-cmp=\"{% if cmp > tot %}{{ cmp | money }}{% endif %}\" data-pct=\"{% if pct > 0 %}SAVE {{ pct }}%{% endif %}\" data-you=\"{% if off > 0 %}You save {{ off | money }} with this bundle{% else %}Free U.S. shipping included{% endif %}\">\n<input type=\"radio\" name=\"hs-qty\" value=\"{{ q }}\"{% if q == 2 %} checked{% endif %}>\n<span class=\"hs-bun__bdg\">{% if off > 0 %}<i class=\"r\">Save {{ off | money }}</i>{% endif %}<i class=\"y\">Free shipping</i>{% if q == 3 %}<i class=\"k\">Best value</i>{% endif %}</span>\n<span class=\"hs-bun__dot\"></span>\n<span class=\"hs-bun__t\"><b>{% if q == 1 %}1 Unwind{% else %}{{ q }} Unwinds{% endif %}</b>{% if q > 1 %}<small>{{ tot | divided_by: q | money }} each</small>{% else %}<small>Just for you</small>{% endif %}</span>\n<span class=\"hs-bun__p\">{% if cmp > tot %}<span class=\"hs-bun__row\"><s>{{ cmp | money }}</s><em>SAVE {{ pct }}%</em></span>{% endif %}<b>{{ tot | money }}</b></span>\n</label>\n{%- endfor -%}\n<p class=\"hs-bun__you\" data-hs-you></p>\n<p class=\"hs-bun__note\">Bundle savings are applied automatically in your cart.</p>\n<input type=\"hidden\" name=\"quantity\" value=\"2\" form=\"product-form-{{ section.id }}\" data-hs-qty>\n</div>\n<script>(function(){function set(w){var r=w.querySelector('input[name=hs-qty]:checked');if(!r)return;var o=r.closest('.hs-bun__o');w.querySelectorAll('.hs-bun__o').forEach(function(x){x.classList.toggle('is-on',x===o)});w.querySelector('[data-hs-p]').textContent=o.dataset.tot;w.querySelector('[data-hs-c]').textContent=o.dataset.cmp;var e=w.querySelector('[data-hs-pct]');e.textContent=o.dataset.pct;e.style.display=o.dataset.pct?'':'none';w.querySelector('[data-hs-you]').textContent=o.dataset.you;var h=w.querySelector('[data-hs-qty]');if(h)h.value=r.value}\nfunction init(){document.querySelectorAll('[data-hs-bun]').forEach(set)}\ndocument.addEventListener('change',function(e){if(e.target.matches&&e.target.matches('[data-hs-bun] input[name=hs-qty]'))set(e.target.closest('[data-hs-bun]'))});\nif(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init)})();</script>\n"
           }
         }
       },
@@ -312,65 +312,6 @@
         "btn_label": ""
       }
     },
-    "cmp": {
-      "type": "ns-hr-compare",
-      "blocks": {
-        "r1": {
-          "type": "row",
-          "settings": {
-            "bad": "Your hand does all the work",
-            "good": "Gentle vibration does the work for you"
-          }
-        },
-        "r2": {
-          "type": "row",
-          "settings": {
-            "bad": "Arm gets tired after a minute",
-            "good": "Just hold it and relax"
-          }
-        },
-        "r3": {
-          "type": "row",
-          "settings": {
-            "bad": "One feel, every time",
-            "good": "4 vibration levels to choose from"
-          }
-        },
-        "r4": {
-          "type": "row",
-          "settings": {
-            "bad": "No light",
-            "good": "Soft red and blue glow"
-          }
-        },
-        "r5": {
-          "type": "row",
-          "settings": {
-            "bad": "Hard plastic bristles",
-            "good": "Rounded silicone nodes"
-          }
-        }
-      },
-      "block_order": [
-        "r1",
-        "r2",
-        "r3",
-        "r4",
-        "r5"
-      ],
-      "settings": {
-        "bg": "white",
-        "eyebrow": "Still using a manual brush?",
-        "heading": "Manual brush vs. <em>the Unwind Brush</em>",
-        "text": "<p>Tap through and see the difference.</p>",
-        "bad_title": "Manual scalp brush",
-        "good_title": "Unwind Brush",
-        "image_n": 4,
-        "badge": "The upgrade",
-        "btn_label": "Get the Unwind Brush",
-        "bad_image": "shopify://shop_images/unwind-manual-brush.jpg"
-      }
-    },
     "zones": {
       "type": "ns-hr-ritual",
       "blocks": {
@@ -428,6 +369,111 @@
         "btn_label": "Get yours"
       }
     },
+    "ugc": {
+      "type": "ns-hr-ugc",
+      "blocks": {
+        "v1": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/d01bf58cef3042a4bebc1daf6f8dac61.SD-480p-0.9Mbps-102044324.mp4",
+            "caption": ""
+          }
+        },
+        "v2": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/bc0d8f09680e431286f5a7f3c7f4caaa.SD-480p-0.9Mbps-102044303.mp4",
+            "caption": ""
+          }
+        },
+        "v3": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/1b760e90e6224b3aadca3eae627df0c6.SD-480p-0.9Mbps-102044327.mp4",
+            "caption": ""
+          }
+        },
+        "v4": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/ad8cc33512b4437e9aaedb19ab3353b1.SD-480p-0.9Mbps-102044287.mp4",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "settings": {
+        "bg": "cream",
+        "eyebrow": "In real life",
+        "heading": "See the Unwind <em>in action</em>",
+        "text": "<p>Tap any video to turn the sound on.</p>",
+        "btn_label": "Get yours"
+      }
+    },
+    "cmp": {
+      "type": "ns-hr-compare",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "bad": "Your hand does all the work",
+            "good": "Gentle vibration does the work for you"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "bad": "Arm gets tired after a minute",
+            "good": "Just hold it and relax"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "bad": "One feel, every time",
+            "good": "4 vibration levels to choose from"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "bad": "No light",
+            "good": "Soft red and blue glow"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "bad": "Hard plastic bristles",
+            "good": "Rounded silicone nodes"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "settings": {
+        "bg": "white",
+        "eyebrow": "Still using a manual brush?",
+        "heading": "Manual brush vs. <em>the Unwind Brush</em>",
+        "text": "<p>Tap through and see the difference.</p>",
+        "bad_title": "Manual scalp brush",
+        "good_title": "Unwind Brush",
+        "image_n": 4,
+        "bad_image": "shopify://shop_images/unwind-manual-brush.jpg",
+        "badge": "The upgrade",
+        "btn_label": "Get the Unwind Brush"
+      }
+    },
     "gift": {
       "type": "ns-hr-gift",
       "blocks": {
@@ -435,36 +481,36 @@
           "type": "card",
           "settings": {
             "icon": "clock",
+            "image": "shopify://shop_images/unwind-gift-1.jpg",
             "title": "Busy professionals",
-            "text": "Ten calm minutes after a day of meetings and screens.",
-            "image": "shopify://shop_images/unwind-gift-1.jpg"
+            "text": "Ten calm minutes after a day of meetings and screens."
           }
         },
         "g2": {
           "type": "card",
           "settings": {
             "icon": "heart",
+            "image": "shopify://shop_images/unwind-gift-2.jpg",
             "title": "Moms & new parents",
-            "text": "A small moment of me-time once the house is quiet.",
-            "image": "shopify://shop_images/unwind-gift-2.jpg"
+            "text": "A small moment of me-time once the house is quiet."
           }
         },
         "g3": {
           "type": "card",
           "settings": {
             "icon": "leaf",
+            "image": "shopify://shop_images/unwind-gift-3.jpg",
             "title": "Self-care lovers",
-            "text": "A lovely add-on to a bath, a face mask or a book night.",
-            "image": "shopify://shop_images/unwind-gift-3.jpg"
+            "text": "A lovely add-on to a bath, a face mask or a book night."
           }
         },
         "g4": {
           "type": "card",
           "settings": {
             "icon": "gift",
+            "image": "shopify://shop_images/unwind-gift-4.jpg",
             "title": "Mom, Dad & grandparents",
-            "text": "Simple to use, with clear + and – buttons.",
-            "image": "shopify://shop_images/unwind-gift-4.jpg"
+            "text": "Simple to use, with clear + and – buttons."
           }
         }
       },
@@ -622,40 +668,6 @@
       "settings": {
         "enable": true,
         "label": "Add to cart"
-      }
-    },
-    "ugc": {
-      "type": "ns-hr-ugc",
-      "blocks": {
-        "v1": {
-          "type": "video",
-          "settings": {}
-        },
-        "v2": {
-          "type": "video",
-          "settings": {}
-        },
-        "v3": {
-          "type": "video",
-          "settings": {}
-        },
-        "v4": {
-          "type": "video",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "v1",
-        "v2",
-        "v3",
-        "v4"
-      ],
-      "settings": {
-        "bg": "cream",
-        "eyebrow": "In real life",
-        "heading": "See the Unwind <em>in action</em>",
-        "text": "<p>Tap any video to turn the sound on.</p>",
-        "btn_label": "Get yours"
       }
     }
   },
