@@ -1,0 +1,635 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "hrstyle": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'ns-hr-head' %}<span id=\"hr-buy\" style=\"position:relative;top:-90px;display:block\"></span><style>\n[id^=\"shopify-section-template\"][id$=\"__main\"]{background:#fff}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__info-container{font-family:'DM Sans',system-ui,sans-serif;color:#1F1B18}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__title h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:clamp(30px,3.2vw,42px);line-height:1.1;letter-spacing:-.01em;color:#1F1B18}\n[id^=\"shopify-section-template\"][id$=\"__main\"] variant-selects{display:none!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price .badge{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--sale,[id^=\"shopify-section-template\"][id$=\"__main\"] .price-item--regular{font-family:'DM Sans',sans-serif;font-weight:700;font-size:30px;color:#1F1B18}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale .price-item--regular{font-weight:500;font-size:19px;color:#A89C93}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .price__sale{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:10px}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit{background:#8E2236!important;border-color:#8E2236!important;color:#fff!important;border-radius:999px!important;font-family:'DM Sans',sans-serif;font-weight:700;letter-spacing:.03em;font-size:17px;min-height:56px;box-shadow:0 14px 30px -16px rgba(142,34,54,.9)!important}\nhtml.ns-holiday [id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover,[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit:hover{background:#1F1B18!important}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product-form__submit::after{display:none}\n[id^=\"shopify-section-template\"][id$=\"__main\"] .product__accordion summary .h4{font-family:'DM Sans',sans-serif;font-weight:700;font-size:15px}\n</style>\n<style>\nhtml:root{--hr-ink:#1F1B18;--hr-muted:#6A615A;--hr-sage:#C2566A;--hr-sage-dk:#8E2236;--hr-sage-lt:#F6E4E6;--hr-cream:#FAF5F2;--hr-line:#E8DFD6;--hr-rose:#C2566A}\nhtml body .hr--forest{background:#1F1B18}\nhtml body .hr--forest .hr__eyebrow,html body .hr--forest .hr__h em{color:#F2B8C2}\nhtml body .hr--forest .hr-btn{background:#8E2236;color:#fff!important}\nhtml body .hr-rit__ic{color:#8E2236}\nhtml body .hr-mq__item svg{color:#FBD3DA}\nhtml body .hr-chips span:first-child{background:#1F1B18;color:#fff}\n.hr-fk-modes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 18px}\n.hr-fk-modes div{background:var(--hr-cream);border-radius:12px;padding:10px 6px;text-align:center;font-size:12px;line-height:1.3;color:var(--hr-muted)}\n.hr-fk-modes b{display:block;font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:16px;white-space:nowrap;color:var(--hr-sage-dk)}\n@media (max-width:749px){.hr-fk-modes{grid-template-columns:1fr 1fr}}\n</style>\n<style>\n.hs-sale{background:linear-gradient(135deg,#6E1626,#A3283E);color:#fff;border-radius:16px;padding:14px 18px;margin:0 0 14px;text-align:center}\n.hs-sale small{display:block;letter-spacing:.18em;font-size:11px;font-weight:700;color:#F6C7CF;text-transform:uppercase}\n.hs-sale b{display:block;font-size:20px;letter-spacing:.02em;margin-top:2px}\n.hs-bun{margin:6px 0 18px}\n.hs-bun__lbl{font-weight:700;font-size:14px;margin:0 0 10px}\n.hs-bun__o{position:relative;display:flex;align-items:center;gap:12px;border:1.5px solid #E6DCDC;border-radius:16px;padding:16px 16px;margin:0 0 12px;cursor:pointer;background:#fff;transition:border-color .2s,background .2s}\n.hs-bun__o input{position:absolute;opacity:0;pointer-events:none}\n.hs-bun__dot{width:22px;height:22px;border-radius:50%;border:2px solid #B9AAAA;flex:none;position:relative}\n.hs-bun__o.is-on{border-color:#8E2236;background:#FCF4F5}\n.hs-bun__o.is-on .hs-bun__dot{border-color:#8E2236}\n.hs-bun__o.is-on .hs-bun__dot::after{content:'';position:absolute;inset:3px;border-radius:50%;background:#8E2236}\n.hs-bun__t{flex:1;display:flex;flex-direction:column;line-height:1.25}\n.hs-bun__t b{font-size:17px;color:#221A1C}\n.hs-bun__t small{font-size:13px;color:#6A5F60;margin-top:2px}\n.hs-bun__p{text-align:right;display:flex;flex-direction:column;align-items:flex-end;line-height:1.2}\n.hs-bun__p s{font-size:13px;color:#A39696}\n.hs-bun__p b{font-size:19px;color:#8E2236}\n.hs-bun__tag{position:absolute;top:-11px;right:14px;background:#221A1C;color:#fff;font-style:normal;font-size:11px;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.03em}\n.hs-bun__note{font-size:12.5px;color:#6A5F60;margin:-2px 0 0}\n</style>"
+          }
+        },
+        "chips": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-chips\"><span>Evening ritual</span><span>4 vibration levels</span><span>Red &amp; blue glow</span><span>Cordless</span></div>"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "save": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n{%- if v.compare_at_price > v.price -%}\n<div class=\"hr-save\"><b>Save {{ v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price }}%</b><span>Free U.S. shipping · 30-day returns</span></div>\n{%- else -%}<div class=\"hr-save\"><span>Free U.S. shipping · 30-day returns</span></div>{%- endif -%}"
+          }
+        },
+        "intro": {
+          "type": "text",
+          "settings": {
+            "text": "A cordless, vibrating scalp massager with two pads of soft, rounded silicone nodes and a gentle red and blue glow. Made for ten quiet minutes at the end of your day.",
+            "text_style": "body"
+          }
+        },
+        "modes": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-fk-modes\">\n<div><b>4</b>Vibration levels</div>\n<div><b>2</b>Massage pads</div>\n<div><b>Red + Blue</b>Soft glow</div>\n<div><b>USB</b>Rechargeable</div>\n</div>"
+          }
+        },
+        "feat": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-feat\">\n<div>{% render 'vr-icon', name: 'hand', size: 22 %}<span>Rounded silicone nodes</span></div>\n<div>{% render 'vr-icon', name: 'bolt', size: 22 %}<span>Gentle vibration</span></div>\n<div>{% render 'vr-icon', name: 'sparkle', size: 22 %}<span>Red &amp; blue light</span></div>\n<div>{% render 'vr-icon', name: 'battery', size: 22 %}<span>Cordless, USB charging</span></div>\n</div>"
+          }
+        },
+        "box": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-box\"><b>In the box</b><span>{% render 'vr-icon', name: 'check', size: 16 %}Scalp massager</span><span>{% render 'vr-icon', name: 'check', size: 16 %}USB charging cable</span><span>{% render 'vr-icon', name: 'check', size: 16 %}Manual</span></div>"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "giftnote": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"hr-gift-note\">{% render 'vr-icon', name: 'gift', size: 28 %}<div><b>A calm little gift for the person who never stops</b>Free U.S. shipping with tracking on every order.</div></div>"
+          }
+        },
+        "secure": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p class=\"hr-secure\">{% render 'vr-icon', name: 'lock', size: 16 %}Secure checkout. We never see or store your card details.</p>\n<div class=\"hr-still\"><p>Still deciding?</p><div class=\"hr-still__row\">\n<div>{% render 'vr-icon', name: 'truck', size: 24 %}<b>Free U.S. shipping</b>Tracked on every order</div>\n<div>{% render 'vr-icon', name: 'return', size: 24 %}<b>30-day returns</b>See our refund policy</div>\n<div>{% render 'vr-icon', name: 'chat', size: 24 %}<b>Real support</b>A person replies</div>\n</div></div>"
+          }
+        },
+        "t_specs": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Specifications",
+            "icon": "ruler",
+            "content": "<ul><li><strong>Massage:</strong> vibration with 4 levels</li><li><strong>Head:</strong> 2 pads of rounded silicone nodes</li><li><strong>Light:</strong> red and blue LEDs</li><li><strong>Controls:</strong> 3 buttons on the handle</li><li><strong>Power:</strong> rechargeable, USB charging</li><li><strong>Model:</strong> BK-05</li><li><strong>In the box:</strong> massager, USB cable, manual</li></ul>",
+            "page": ""
+          }
+        },
+        "t_how": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How to use",
+            "icon": "question_mark",
+            "content": "<ol><li>Fully charge before the first use.</li><li>Press the power button to turn it on, then use + and – to pick a level. Start low.</li><li>Rest the nodes on your scalp and move slowly, a few seconds per spot.</li><li>Use it for about 10 minutes, then turn it off and wipe the nodes clean.</li></ol>",
+            "page": ""
+          }
+        },
+        "t_ship": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & returns",
+            "icon": "truck",
+            "content": "<p><strong>Free U.S. shipping</strong> with tracking. Delivery estimates are shown at checkout.</p><p><strong>30-day returns:</strong> contact us within 30 days of delivery. See our <a href=\"/policies/shipping-policy\">Shipping Policy</a> and <a href=\"/policies/refund-policy\">Refund Policy</a>.</p>",
+            "page": ""
+          }
+        },
+        "t_safety": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Safety",
+            "icon": "check_mark",
+            "content": "<p>Use on dry hair and keep it away from water while charging. Do not use on broken, irritated or sunburned skin. Do not look directly into the lights. If you are pregnant, have an implanted device or any health concern, check with your doctor first. This is a personal massager for comfort and relaxation. It is not a medical device and is not intended to treat hair loss or any condition.</p>",
+            "page": ""
+          }
+        },
+        "sale": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}{%- if v.compare_at_price > v.price -%}<div class=\"hs-sale\"><small>Holiday sale</small><b>{{ v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price }}% off + free U.S. shipping</b></div>{%- endif -%}"
+          }
+        },
+        "bundle": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign v = product.selected_or_first_available_variant -%}\n{%- assign d2 = 10 -%}{%- assign d3 = 15 -%}\n<div class=\"hs-bun\" data-hs-bun>\n<p class=\"hs-bun__lbl\">Choose your bundle</p>\n{%- for q in (1..3) -%}\n{%- if q == 1 -%}{%- assign d = 0 -%}{%- elsif q == 2 -%}{%- assign d = d2 -%}{%- else -%}{%- assign d = d3 -%}{%- endif -%}\n{%- assign full = v.price | times: q -%}{%- assign off = full | times: d | divided_by: 100 -%}{%- assign tot = full | minus: off -%}\n{%- assign base = v.compare_at_price | default: v.price -%}{%- assign cmp = base | times: q -%}\n<label class=\"hs-bun__o{% if q == 1 %} is-on{% endif %}\">\n<input type=\"radio\" name=\"hs-qty\" value=\"{{ q }}\"{% if q == 1 %} checked{% endif %}>\n<span class=\"hs-bun__dot\"></span>\n<span class=\"hs-bun__t\"><b>{% if q == 1 %}1 Unwind Brush{% else %}{{ q }} Unwind Brushes{% endif %}</b><small>{% if q == 1 %}Just for you{% else %}{{ tot | divided_by: q | money }} each · extra {{ d }}% off{% endif %}</small></span>\n{%- if q == 2 -%}<em class=\"hs-bun__tag\">Keep one, gift one</em>{%- elsif q == 3 -%}<em class=\"hs-bun__tag\">Best value</em>{%- endif -%}\n<span class=\"hs-bun__p\">{% if cmp > tot %}<s>{{ cmp | money }}</s>{% endif %}<b>{{ tot | money }}</b></span>\n</label>\n{%- endfor -%}\n<p class=\"hs-bun__note\">Bundle savings are applied automatically in your cart.</p>\n<input type=\"hidden\" name=\"quantity\" value=\"1\" form=\"product-form-{{ section.id }}\" data-hs-qty>\n</div>\n<script>(function(){document.addEventListener('change',function(e){var r=e.target;if(!r.matches||!r.matches('[data-hs-bun] input[name=hs-qty]'))return;var w=r.closest('[data-hs-bun]');w.querySelectorAll('.hs-bun__o').forEach(function(o){o.classList.toggle('is-on',o.contains(r))});var h=w.querySelector('[data-hs-qty]');if(h)h.value=r.value})})();</script>"
+          }
+        }
+      },
+      "block_order": [
+        "hrstyle",
+        "chips",
+        "title",
+        "price",
+        "save",
+        "sale",
+        "intro",
+        "modes",
+        "feat",
+        "box",
+        "buy_buttons",
+        "giftnote",
+        "secure",
+        "t_specs",
+        "t_how",
+        "t_ship",
+        "t_safety"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 28,
+        "padding_bottom": 36
+      }
+    },
+    "mq": {
+      "type": "ns-hr-marquee",
+      "blocks": {
+        "m1": {
+          "type": "item",
+          "settings": {
+            "icon": "sparkle",
+            "text": "Soft red & blue glow"
+          }
+        },
+        "m2": {
+          "type": "item",
+          "settings": {
+            "icon": "bolt",
+            "text": "4 vibration levels"
+          }
+        },
+        "m3": {
+          "type": "item",
+          "settings": {
+            "icon": "hand",
+            "text": "Rounded silicone nodes"
+          }
+        },
+        "m4": {
+          "type": "item",
+          "settings": {
+            "icon": "battery",
+            "text": "Cordless & rechargeable"
+          }
+        },
+        "m5": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "text": "Free U.S. shipping"
+          }
+        },
+        "m6": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "text": "30-day returns"
+          }
+        }
+      },
+      "block_order": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6"
+      ],
+      "settings": {}
+    },
+    "stiff": {
+      "type": "ns-hr-split",
+      "blocks": {
+        "p1": {
+          "type": "point",
+          "settings": {
+            "text": "After a long day at a screen"
+          }
+        },
+        "p2": {
+          "type": "point",
+          "settings": {
+            "text": "Before bed, to slow everything down"
+          }
+        },
+        "p3": {
+          "type": "point",
+          "settings": {
+            "text": "On the couch, with a cup of tea"
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "settings": {
+        "bg": "cream",
+        "flip": true,
+        "image": "shopify://shop_images/unwind-evening.jpg",
+        "fallback_n": 3,
+        "eyebrow": "Make a little time for you",
+        "heading": "The day ends. <em>Your moment starts.</em>",
+        "text": "<p>Screens, errands, a to-do list that never ends. By evening your head feels as busy as your day was.</p><p>The Unwind Brush turns ten quiet minutes into a small ritual: a gentle hum, soft nodes, a warm glow, and nothing else to do.</p>",
+        "btn_label": "Start your ritual",
+        "btn_link": ""
+      }
+    },
+    "feats": {
+      "type": "ns-hr-gift",
+      "blocks": {
+        "f1": {
+          "type": "card",
+          "settings": {
+            "icon": "hand",
+            "title": "2 massage pads",
+            "text": "Two rows of rounded silicone nodes that feel soft on the scalp."
+          }
+        },
+        "f2": {
+          "type": "card",
+          "settings": {
+            "icon": "bolt",
+            "title": "4 vibration levels",
+            "text": "From a light hum to a stronger buzz. Pick the pace that suits you."
+          }
+        },
+        "f3": {
+          "type": "card",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Red & blue glow",
+            "text": "A soft light strip between the pads, for a calm evening mood."
+          }
+        },
+        "f4": {
+          "type": "card",
+          "settings": {
+            "icon": "battery",
+            "title": "Cordless & rechargeable",
+            "text": "Charges over USB, so you can use it anywhere in the house."
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "settings": {
+        "bg": "white",
+        "eyebrow": "Meet the Unwind Brush",
+        "heading": "Small in your hand, <em>big on calm</em>",
+        "text": "<p>Everything you need for a slow scalp massage, in one cordless brush.</p>",
+        "btn_label": ""
+      }
+    },
+    "cmp": {
+      "type": "ns-hr-compare",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "bad": "Your hand does all the work",
+            "good": "Gentle vibration does the work for you"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "bad": "Arm gets tired after a minute",
+            "good": "Just hold it and relax"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "bad": "One feel, every time",
+            "good": "4 vibration levels to choose from"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "bad": "No light",
+            "good": "Soft red and blue glow"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "bad": "Hard plastic bristles",
+            "good": "Rounded silicone nodes"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "settings": {
+        "bg": "white",
+        "eyebrow": "Still using a manual brush?",
+        "heading": "Manual brush vs. <em>the Unwind Brush</em>",
+        "text": "<p>Tap through and see the difference.</p>",
+        "bad_title": "Manual scalp brush",
+        "good_title": "Unwind Brush",
+        "image_n": 4,
+        "badge": "The upgrade",
+        "btn_label": "Get the Unwind Brush"
+      }
+    },
+    "zones": {
+      "type": "ns-hr-ritual",
+      "blocks": {
+        "z1": {
+          "type": "step",
+          "settings": {
+            "icon": "bolt",
+            "image": "shopify://shop_images/unwind-step-1.jpg",
+            "tag": "Step 1",
+            "title": "Choose your level",
+            "text": "Turn it on and pick one of 4 vibration levels. Start low."
+          }
+        },
+        "z2": {
+          "type": "step",
+          "settings": {
+            "icon": "hand",
+            "image": "shopify://shop_images/unwind-step-2.jpg",
+            "tag": "Step 2",
+            "title": "Place the pads",
+            "text": "Rest the rounded nodes gently against your scalp."
+          }
+        },
+        "z3": {
+          "type": "step",
+          "settings": {
+            "icon": "leaf",
+            "image": "shopify://shop_images/unwind-step-3.jpg",
+            "tag": "Step 3",
+            "title": "Slow down",
+            "text": "Move it slowly over your head and let the hum do the work."
+          }
+        },
+        "z4": {
+          "type": "step",
+          "settings": {
+            "icon": "heart",
+            "image": "shopify://shop_images/unwind-step-4.jpg",
+            "tag": "Step 4",
+            "title": "Make it yours",
+            "text": "Ten minutes, a cup of tea, and a little space for you."
+          }
+        }
+      },
+      "block_order": [
+        "z1",
+        "z2",
+        "z3",
+        "z4"
+      ],
+      "settings": {
+        "eyebrow": "How to use it",
+        "heading": "Your moment <em>starts here</em>",
+        "text": "<p>Four simple steps to make a scalp massage part of your everyday routine.</p>",
+        "btn_label": "Get yours"
+      }
+    },
+    "gift": {
+      "type": "ns-hr-gift",
+      "blocks": {
+        "g1": {
+          "type": "card",
+          "settings": {
+            "icon": "clock",
+            "title": "Busy professionals",
+            "text": "Ten calm minutes after a day of meetings and screens."
+          }
+        },
+        "g2": {
+          "type": "card",
+          "settings": {
+            "icon": "heart",
+            "title": "Moms & new parents",
+            "text": "A small moment of me-time once the house is quiet."
+          }
+        },
+        "g3": {
+          "type": "card",
+          "settings": {
+            "icon": "leaf",
+            "title": "Self-care lovers",
+            "text": "A lovely add-on to a bath, a face mask or a book night."
+          }
+        },
+        "g4": {
+          "type": "card",
+          "settings": {
+            "icon": "gift",
+            "title": "Mom, Dad & grandparents",
+            "text": "Simple to use, with clear + and – buttons."
+          }
+        }
+      },
+      "block_order": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "settings": {
+        "bg": "cream",
+        "eyebrow": "Gift guide",
+        "heading": "For anyone who needs <em>a pause</em>",
+        "text": "<p>An easy, thoughtful gift: three buttons, cordless, ready in minutes.</p>",
+        "btn_label": "Gift the Unwind Brush"
+      }
+    },
+    "jdgm": {
+      "type": "apps",
+      "blocks": {
+        "jdgm_widget": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "no_reviews",
+            "max_width": 1100,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "jdgm_widget"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "faq": {
+      "type": "ns-hr-faq",
+      "blocks": {
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "q": "Does the light grow hair or treat hair loss?",
+            "a": "<p>No. The Unwind Brush is a relaxation massager. The red and blue lights are there for a calm, cozy feel. We do not make any hair-growth or medical claims.</p>"
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "q": "How strong is the vibration?",
+            "a": "<p>There are 4 levels, from a light hum to a stronger buzz. Start on level 1 and move up if you like.</p>"
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "q": "Can I use it in the shower?",
+            "a": "<p>Please use it on dry hair and keep it away from water, especially while charging.</p>"
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "q": "Can I use it with hair oil?",
+            "a": "<p>Yes, you can massage over a light layer of scalp oil. Wipe the silicone nodes clean with a soft cloth afterwards.</p>"
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "q": "How do I charge it?",
+            "a": "<p>Charge it with the included USB cable before the first use. The manual shows the charging indicator.</p>"
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "q": "How do returns work?",
+            "a": "<p>Contact us within 30 days of delivery. See our <a href=\"/policies/refund-policy\">Refund Policy</a> for details.</p>"
+          }
+        },
+        "q7": {
+          "type": "qa",
+          "settings": {
+            "q": "How long does shipping take?",
+            "a": "<p>U.S. shipping is free and tracked. Delivery estimates are shown at checkout. See our <a href=\"/policies/shipping-policy\">Shipping Policy</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7"
+      ],
+      "settings": {
+        "bg": "cream",
+        "eyebrow": "FAQ",
+        "heading": "Questions before you choose?",
+        "text": ""
+      }
+    },
+    "trust": {
+      "type": "ns-hr-trust",
+      "blocks": {
+        "a": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free U.S. shipping",
+            "text": "Tracked on every order"
+          }
+        },
+        "b": {
+          "type": "item",
+          "settings": {
+            "icon": "chat",
+            "title": "Real human support",
+            "text": "Email us and a person replies"
+          }
+        },
+        "c": {
+          "type": "item",
+          "settings": {
+            "icon": "lock",
+            "title": "Secure payment",
+            "text": "Processed securely at checkout"
+          }
+        },
+        "d": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "See our refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "settings": {
+        "bg": "sage"
+      }
+    },
+    "sticky": {
+      "type": "vr-sticky-atc",
+      "settings": {
+        "enable": true,
+        "label": "Add to cart"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "mq",
+    "stiff",
+    "feats",
+    "zones",
+    "cmp",
+    "gift",
+    "jdgm",
+    "faq",
+    "trust",
+    "sticky"
+  ]
+}
