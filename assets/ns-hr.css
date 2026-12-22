@@ -191,3 +191,6 @@
 .hr-step__img .hr-v video{aspect-ratio:4/3;object-fit:cover;border-radius:22px;background:#eee}
 .hr-v__snd{position:absolute;right:12px;top:12px;display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border:0;border-radius:999px;background:rgba(20,16,14,.72);color:#fff;font:600 13px/1 'DM Sans',sans-serif;cursor:pointer;backdrop-filter:blur(4px)}
 .hr-v__snd.is-on{background:rgba(20,16,14,.45)}
+.hr-gift__img{margin:-26px -22px 18px;border-radius:22px 22px 0 0;overflow:hidden}
+.hr-gift__img img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+@media (max-width:749px){.hr-gift__img{margin:-18px -16px 14px}}

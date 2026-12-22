@@ -436,7 +436,8 @@
           "settings": {
             "icon": "clock",
             "title": "Busy professionals",
-            "text": "Ten calm minutes after a day of meetings and screens."
+            "text": "Ten calm minutes after a day of meetings and screens.",
+            "image": "shopify://shop_images/unwind-gift-1.jpg"
           }
         },
         "g2": {
@@ -444,7 +445,8 @@
           "settings": {
             "icon": "heart",
             "title": "Moms & new parents",
-            "text": "A small moment of me-time once the house is quiet."
+            "text": "A small moment of me-time once the house is quiet.",
+            "image": "shopify://shop_images/unwind-gift-2.jpg"
           }
         },
         "g3": {
@@ -452,7 +454,8 @@
           "settings": {
             "icon": "leaf",
             "title": "Self-care lovers",
-            "text": "A lovely add-on to a bath, a face mask or a book night."
+            "text": "A lovely add-on to a bath, a face mask or a book night.",
+            "image": "shopify://shop_images/unwind-gift-3.jpg"
           }
         },
         "g4": {
@@ -460,7 +463,8 @@
           "settings": {
             "icon": "gift",
             "title": "Mom, Dad & grandparents",
-            "text": "Simple to use, with clear + and – buttons."
+            "text": "Simple to use, with clear + and – buttons.",
+            "image": "shopify://shop_images/unwind-gift-4.jpg"
           }
         }
       },
@@ -619,6 +623,40 @@
         "enable": true,
         "label": "Add to cart"
       }
+    },
+    "ugc": {
+      "type": "ns-hr-ugc",
+      "blocks": {
+        "v1": {
+          "type": "video",
+          "settings": {}
+        },
+        "v2": {
+          "type": "video",
+          "settings": {}
+        },
+        "v3": {
+          "type": "video",
+          "settings": {}
+        },
+        "v4": {
+          "type": "video",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "settings": {
+        "bg": "cream",
+        "eyebrow": "In real life",
+        "heading": "See the Unwind <em>in action</em>",
+        "text": "<p>Tap any video to turn the sound on.</p>",
+        "btn_label": "Get yours"
+      }
     }
   },
   "order": [
@@ -627,6 +665,7 @@
     "stiff",
     "feats",
     "zones",
+    "ugc",
     "cmp",
     "gift",
     "jdgm",

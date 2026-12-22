@@ -9,7 +9,9 @@
     <div class="hr-gift">
       {%- for block in section.blocks -%}
       <div class="hr-gift__c" data-hr-reveal style="transition-delay:{{ forloop.index0 | times: 100 }}ms" {{ block.shopify_attributes }}>
+        {%- if block.settings.image != blank -%}<div class="hr-gift__img">{{ block.settings.image | image_url: width: 600 | image_tag: loading: 'lazy', alt: block.settings.title, sizes: '(min-width: 990px) 25vw, 50vw' }}</div>{%- else -%}
         <span class="hr-gift__ic">{% render 'vr-icon', name: block.settings.icon, size: 26 %}</span>
+        {%- endif -%}
         <h3>{{ block.settings.title }}</h3>
         <p>{{ block.settings.text }}</p>
       </div>
@@ -28,6 +30,7 @@
     { "type": "text", "id": "btn_label", "label": "Button label" } ],
   "blocks": [ { "type": "card", "name": "Card", "settings": [
     { "type": "select", "id": "icon", "label": "Icon", "default": "heart", "options": [ {"value":"heart","label":"Heart"},{"value":"hand","label":"Hand"},{"value":"clock","label":"Clock"},{"value":"gift","label":"Gift"},{"value":"sparkle","label":"Sparkle"},{"value":"leaf","label":"Leaf"} ] },
+    { "type": "image_picker", "id": "image", "label": "Image (replaces the icon)" },
     { "type": "text", "id": "title", "label": "Title", "default": "Title" },
     { "type": "textarea", "id": "text", "label": "Text" } ] } ],
   "presets": [ { "name": "HR Who it's for" } ] }

@@ -7,7 +7,7 @@
 {%- endif -%}{%- endfor -%}
 {%- if src == nil -%}{%- assign src = small -%}{%- endif -%}
 <div class="hr-v">
-<video data-hr-autoplay muted playsinline webkit-playsinline loop preload="metadata" {% if sound %}controls{% endif %} poster="{{ video.preview_image | image_url: width: poster_w | default: 700 }}" aria-label="{{ video.alt | escape }}">
+<video data-hr-autoplay muted playsinline webkit-playsinline loop preload="metadata" {% if sound and controls != false %}controls{% endif %} poster="{{ video.preview_image | image_url: width: poster_w | default: 700 }}" aria-label="{{ video.alt | escape }}">
   {%- if src -%}<source src="{{ src.url }}" type="video/mp4">{%- endif -%}
 </video>
 {%- if sound -%}<button type="button" class="hr-v__snd" data-hr-snd aria-label="Turn sound on"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m23 9-6 6M17 9l6 6"/></svg><span>Tap for sound</span></button>{%- endif -%}
