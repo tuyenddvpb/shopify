@@ -14,6 +14,7 @@
       </div>
       <div class="hr-cmp__grid">
         <div class="hr-cmp__col hr-cmp__col--bad" data-col="bad" data-hr-reveal>
+          {%- if section.settings.bad_image != blank -%}<div class="hr-cmp__img hr-cmp__img--bad">{{ section.settings.bad_image | image_url: width: 700 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 40vw, 90vw' }}</div>{%- endif -%}
           <div class="hr-cmp__top"><span class="hr-cmp__ic">{{ hr_x }}</span><h3>{{ section.settings.bad_title }}</h3></div>
           <ul>{%- for block in section.blocks -%}<li {{ block.shopify_attributes }}><span class="hr-cmp__m">{{ hr_x }}</span><span>{{ block.settings.bad }}</span></li>{%- endfor -%}</ul>
         </div>
@@ -39,6 +40,7 @@
     { "type": "text", "id": "bad_title", "label": "Left column title", "default": "Pillow on the bed" },
     { "type": "text", "id": "good_title", "label": "Right column title", "default": "Nestlyday Headrest" },
     { "type": "range", "id": "image_n", "label": "Product image for the right column", "min": 1, "max": 12, "step": 1, "default": 1 },
+    { "type": "image_picker", "id": "bad_image", "label": "Image for the left column (optional)" },
     { "type": "text", "id": "badge", "label": "Image badge", "default": "Better" },
     { "type": "text", "id": "btn_label", "label": "Button label", "default": "Get yours" } ],
   "blocks": [ { "type": "row", "name": "Row", "settings": [ { "type": "text", "id": "bad", "label": "Left (without)" }, { "type": "text", "id": "good", "label": "Right (with)" } ] } ],
