@@ -673,11 +673,11 @@
   },
   "order": [
     "main",
+    "ugc",
     "mq",
     "stiff",
     "feats",
     "zones",
-    "ugc",
     "cmp",
     "gift",
     "jdgm",
